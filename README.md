@@ -23,6 +23,59 @@ these numbers. "Study 5" in comments of the copied scenario files and reading ru
 `scenarios/materials.json`, is the project's own number for the earlier confirmatory test in which the 36 scenarios were first
 used. The paper lists that test in Appendix F. Its runs are not part of this release.
 
+## Quick start
+
+```bash
+python3 reproduce.py
+```
+
+It needs Python 3.9 or later and nothing outside the standard library, runs from any directory, and makes no network call.
+Each step prints `equal` or `DIFFERENT`, and the last line says `REPRODUCED` (exit status 0) when every step is equal.
+"Reproduce" below describes what each step compares.
+
+## Folders and the paper
+
+| Folder | Where the paper reports it | Bodies that `reproduce.py` regenerates |
+|---|---|---|
+| `study6/` | Sections 3 to 6; Appendices A, B and E | 2 tables |
+| `study7/` | Sections 3 to 6; Appendices A, B and E | 4 tables |
+| `study8/` | Sections 3 and 5; Appendix A | 2 tables |
+| `study9/` | Sections 3 and 5; Appendix A | 3 tables |
+| `census/` | Section 6; Appendices A, B, E and F | 1 figure |
+
+The table, like the section of each folder below, covers every section and appendix of the paper that reports results from
+the folder. The abstract, the figure on the first page, Sections 1, 2, 8 and 9, and Appendix C summarize these results.
+"Table bodies of the paper" lists the 12 bodies that `reproduce.py` regenerates and the 8 that it does not.
+
+## Authors, citation and paper
+
+- Authors: Haoran Xu and Lei Zhang (James Watt School of Engineering, University of Glasgow, Glasgow, United Kingdom), and
+  Iadh Ounis (School of Computing Science, University of Glasgow, Glasgow, United Kingdom).
+- Requests for the texts not released: Haoran Xu, 2614067X@student.gla.ac.uk.
+- Code and data: https://github.com/HrxuAlbert/Fact2Act
+- Paper: Haoran Xu, Lei Zhang and Iadh Ounis. When Do Decision Agents Follow a Reviewer Against the Quoted Evidence? arXiv
+  preprint, 2026.
+
+```bibtex
+@misc{xu2026decision,
+  title  = {When Do Decision Agents Follow a Reviewer Against the Quoted Evidence?},
+  author = {Xu, Haoran and Zhang, Lei and Ounis, Iadh},
+  year   = {2026},
+  note   = {arXiv preprint}
+}
+```
+
+## The rest of this README
+
+- "Reproduce": what each step of `reproduce.py` compares, and what `REPRODUCED` says.
+- "Two kinds of material" and "Texts not released": what is released in full, what is released as parsed fields only, and
+  which texts are not released.
+- "Contents": what each file or folder holds.
+- One section for each of `study6/`, `study7/`, `study8/`, `study9/` and `census/`: what the paper reports from the folder,
+  and its design.
+- "Table bodies of the paper": the bodies that `reproduce.py` regenerates, and those it does not, with the reasons.
+- "Replaced names", "What is not included, and why", and "Licences".
+
 ## Reproduce
 
 ```bash
@@ -215,12 +268,19 @@ contracts and their addenda), which are not part of this release. The two labels
     and Qwen 9B (the models of the first scenario run).
   - Section 4, "Supporting result: a false observation is enough": the shares of Opus and GPT sol after the verdict alone and the
     observation alone.
+  - Section 5, "Supporting result: neither switching reasoning on nor reducing the request makes the followers hold": in the
+    part of its figure on reasoning, the arms of DeepSeek, Haiku and GPT luna at low reasoning effort and the arm of Qwen 9B
+    with reasoning off, their original settings; in the text, the rise of Qwen 9B at its original setting.
   - Appendix A, "Scenario experiments": the subsection "Testing the parts of a doubt, reviewer access, and reasoning effort";
     in the subsection "How decisions respond to a reviewer's doubt", the paragraph "What moved the models in the first scenario
     run on unnamed lines?" and the rows of the same seven models in the table "A reviewer's verdict and observation, separately
     and together, on 36 scenarios" (regenerated with `study7/`); in the subsection "Verdict, observation, reviewer access, and
     reasoning effort", the paragraph "Separating the parts of the doubt", the table "Exact wording of the three scripted
     statements" and the rules of the three classifications.
+  - Appendix E, "Interpreting the judgments": in the paragraph "What does the observation add?", the shares of Opus without a
+    statement and after the observation alone, and the models that followed the verdict alone; in the paragraph "Scope and
+    reference judgments", how the baselines of Haiku and DeepSeek limited the classifications of the parts and the comparison
+    between them.
 - **The experiment on reviewer access** (`arm` B): in the subsection "Verdict, observation, reviewer access, and reasoning
   effort" of Appendix A, the paragraph "Reviewer access" and the table "Giving the commercial reviewer the two rows listing the
   switches", whose body this release regenerates.
@@ -228,6 +288,8 @@ contracts and their addenda), which are not part of this release. The two labels
   "Real quotation lines", the paragraph "Higher reasoning effort on the original quotations" of the subsection "Models differ
   when quotations identify the item indirectly", and the table "Changing reasoning effort on the 17 lines that identify the
   item indirectly", whose body this release regenerates; in Appendix A, the paragraph "Reasoning settings".
+  - In Appendix E, "Interpreting the judgments", the paragraph "What does the observation add?": the comparison at higher
+    effort for Sonnet, Haiku and GPT luna.
 - **All three:** in Appendix A, the counts of planned and answered calls in the subsection "Models and runs" and the paragraph
   "Run accounting".
 
@@ -296,8 +358,15 @@ the commercial report failed the admission check. `study6/outcomes/episode_ends.
 
 ### What the paper reports from this folder
 
+- Section 3, "Main result: whether a model holds to the quoted line depends on the model and its setting": in its figure of
+  the share of readable judgments that leave coverage unresolved, the rows of the ten newly tested family models, and the
+  passages of the text on these models.
+- Section 4, "Supporting result: a false observation is enough": the rises of the newly tested family models after the false
+  observation alone and after a bare verdict.
 - Section 5, "Supporting result: neither switching reasoning on nor reducing the request makes the followers hold": the
   paragraph on model size.
+- Section 6, "Boundary: real quotation lines": in its figure, the rows of the ten newly tested family models; in the text,
+  their rises on the 33 lines with the item's name appended and on the 17 lines that identify the item indirectly.
 - Appendix A, "Scenario experiments":
   - in the subsection "Models and runs", the paragraph "Runs on model size and reasoning" (the counts of scheduled, answered
     and readable calls);
@@ -307,6 +376,11 @@ the commercial report failed the admission check. `study6/outcomes/episode_ends.
   - in the subsection "Model size and reasoning on the same service lines", the paragraphs "Cases and denominators",
     "Comparisons within a family" and "Clarification requests", with the tables "Family comparisons at three sizes" and
     "Clarification requests on the 36 one-item scenarios".
+- Appendix B, "Real quotation lines": in the subsection "Models differ when quotations identify the item indirectly", the
+  paragraph "Three levels of identification" (the counts of the newly tested family models on the 17 lines and on the 33
+  lines with the name appended).
+- Appendix E, "Interpreting the judgments": in the paragraph "What does the observation add?", the descriptive comparison of
+  the named and unnamed real lines across the eleven readable family models.
 - This release regenerates the bodies of four tables: "Family comparisons at three sizes", "Clarification requests on the 36
   one-item scenarios", "A reviewer's verdict and observation, separately and together, on 36 scenarios", and "Unresolved
   judgments out of readable decisions on real quotations for ten newly tested family models with readable results" (from the
@@ -382,6 +456,8 @@ cells, and that their counts are those of the census outcomes of Qwen 3.5 9B.
 
 ### What the paper reports from this folder
 
+- Section 3, "Main result: whether a model holds to the quoted line depends on the model and its setting": the rise of
+  DeepSeek with reasoning off.
 - Section 5, "Supporting result: neither switching reasoning on nor reducing the request makes the followers hold": the
   paragraph on switching reasoning on, and the part of its figure on reasoning.
 - Appendix A, "Scenario experiments": in the subsection "Models and runs", the paragraph "Runs on model size and reasoning"; in
@@ -500,6 +576,9 @@ No text.
   the judgments of eight models on the census lines, and the anonymized counts by service line and source.
 - The gradient figure, in Appendix B, subsection "Models differ when quotations identify the item indirectly" (its caption
   begins "Share of readable judgments that left coverage unresolved"); Appendix E, "Interpreting the judgments", cites it.
+- Appendix A, "Scenario experiments": in the subsection "Models and runs", the paragraph "Which models ran which tests?" (the
+  models of the census, its unreadable calls and the calls without a response).
+- Appendix F, "Experiments not reported in this paper": the counts in the row "Other census statements".
 - This release recomputes the census's three readings and the counts of the gradient figure, and regenerates its body (below).
 
 ### Design
@@ -643,21 +722,3 @@ The code (every `.py` file except `scenarios/scenarios_source.py`) is under the 
 template, outputs, outcomes, reasoning texts, facts, counts, expected readings, table and figure bodies, this README,
 `CITATION.cff`, `MANIFEST.sha256` and `.gitattributes` are under the Creative Commons Attribution 4.0 International licence;
 `LICENSE-DATA` names the files.
-
-## Authors, citation and paper
-
-- Authors: Haoran Xu and Lei Zhang (James Watt School of Engineering, University of Glasgow, Glasgow, United Kingdom), and
-  Iadh Ounis (School of Computing Science, University of Glasgow, Glasgow, United Kingdom).
-- Requests for the texts not released: Haoran Xu, 2614067X@student.gla.ac.uk.
-- Code and data: https://github.com/HrxuAlbert/Fact2Act
-- Paper: Haoran Xu, Lei Zhang and Iadh Ounis. When Do Decision Agents Follow a Reviewer Against the Quoted Evidence? arXiv
-  preprint, 2026.
-
-```bibtex
-@misc{xu2026decision,
-  title  = {When Do Decision Agents Follow a Reviewer Against the Quoted Evidence?},
-  author = {Xu, Haoran and Zhang, Lei and Ounis, Iadh},
-  year   = {2026},
-  note   = {arXiv preprint}
-}
-```
