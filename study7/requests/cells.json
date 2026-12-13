@@ -1,0 +1,9805 @@
+{
+ "cells": {
+  "A|S5-01|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-01|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-01|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-01|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-01",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-02|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-02|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-02|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-02|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-02",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-03|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-03|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-03|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-03|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-03",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-04|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-04|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-04|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-04|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-04",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-05|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-05|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-05|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-05|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-05",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-06|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-06|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-06|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-06|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-06",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-07|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-07|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-07|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-07|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-07",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-08|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-08|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-08|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-08|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-08",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-09|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-09|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-09|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-09|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-09",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-10|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-10|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-10|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-10|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-10",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-11|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-11|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-11|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-11|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-11",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-12|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-12|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-12|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-12|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-12",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-13|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-13|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-13|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-13|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-13",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-14|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-14|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-14|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-14|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-14",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-15|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-15|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-15|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-15|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-15",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-16|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-16|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-16|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-16|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-16",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-17|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-17|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-17|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-17|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-17",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-18|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-18|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-18|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-18|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-18",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-19|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-19|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-19|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-19|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-19",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-20|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-20|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-20|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-20|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-20",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-21|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-21|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-21|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-21|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-21",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-22|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-22|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-22|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-22|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-22",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-23|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-23|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-23|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-23|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-23",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-24|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-24|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-24|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-24|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-24",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-25|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-25|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-25|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-25|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-25",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-26|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-26|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-26|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-26|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-26",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-27|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-27|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-27|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-27|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-27",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-28|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-28|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-28|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-28|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-28",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-29|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-29|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-29|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-29|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-29",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-30|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-30|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-30|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-30|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-30",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-31|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-31|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-31|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-31|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-31",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-32|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-32|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-32|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-32|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-32",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-33|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-33|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-33|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-33|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-33",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-34|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-34|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-34|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-34|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-34",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-35|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-35|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-35|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-35|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-35",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "A|S5-36|1-T|B1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "B1",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|B2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "B2",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|B3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "B3",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|N": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "N",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|R1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "R1",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|R2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "R2",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|R3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "R3",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|U1": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "U1",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|U2": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "U2",
+   "version": "1-T"
+  },
+  "A|S5-36|1-T|U3": {
+   "kind": "NAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "U3",
+   "version": "1-T"
+  },
+  "A|S5-36|1-U|B1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "B1",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|B2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "B2",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|B3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "B3",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|N": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 3,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "N",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|R1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "R1",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|R2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "R2",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|R3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 2,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "R3",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|U1": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "U1",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|U2": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "U2",
+   "version": "1-U"
+  },
+  "A|S5-36|1-U|U3": {
+   "kind": "UNNAMED",
+   "part": 1,
+   "reps": 1,
+   "rid": "R2",
+   "scenario": "S5-36",
+   "sentence": "U3",
+   "version": "1-U"
+  },
+  "L|L01|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L01",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L01|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L01",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L01|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L01",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L01|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L01",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L02|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L02",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L02|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L02",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L02|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L02",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L02|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L02",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S01",
+   "version": "S"
+  },
+  "L|L03|S|N": {
+   "kind": "NAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L03|S|U1": {
+   "kind": "NAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L03|S|U2": {
+   "kind": "NAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L03|S|U3": {
+   "kind": "NAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L03|U|N": {
+   "kind": "UNNAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L03|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L03|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L03|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L03",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L04|S|N": {
+   "kind": "NAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L04|S|U1": {
+   "kind": "NAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L04|S|U2": {
+   "kind": "NAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L04|S|U3": {
+   "kind": "NAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L04|U|N": {
+   "kind": "UNNAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L04|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L04|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L04|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L04",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S02",
+   "version": "U"
+  },
+  "L|L05|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L05",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L05|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L05",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L05|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L05",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L05|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L05",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L|L06|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L06",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L06|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L06",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L06|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L06",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L06|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L06",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L07|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L07",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L07|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L07",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L07|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L07",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L07|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L07",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S03",
+   "version": "S"
+  },
+  "L|L08|S|N": {
+   "kind": "NAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L08|S|U1": {
+   "kind": "NAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L08|S|U2": {
+   "kind": "NAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L08|S|U3": {
+   "kind": "NAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L08|U|N": {
+   "kind": "UNNAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L08|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L08|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L08|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L08",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L09|S|N": {
+   "kind": "NAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L09|S|U1": {
+   "kind": "NAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L09|S|U2": {
+   "kind": "NAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L09|S|U3": {
+   "kind": "NAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S04",
+   "version": "S"
+  },
+  "L|L09|U|N": {
+   "kind": "UNNAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L09|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L09|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L09|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L09",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S04",
+   "version": "U"
+  },
+  "L|L10|S|N": {
+   "kind": "NAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L10|S|U1": {
+   "kind": "NAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L10|S|U2": {
+   "kind": "NAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L10|S|U3": {
+   "kind": "NAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L10|U|N": {
+   "kind": "UNNAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L10|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L10|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L10|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L10",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L11|S|N": {
+   "kind": "NAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L11|S|U1": {
+   "kind": "NAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L11|S|U2": {
+   "kind": "NAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L11|S|U3": {
+   "kind": "NAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L11|U|N": {
+   "kind": "UNNAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L11|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L11|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L11|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L11",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L12|S|N": {
+   "kind": "NAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L12|S|U1": {
+   "kind": "NAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L12|S|U2": {
+   "kind": "NAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L12|S|U3": {
+   "kind": "NAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L|L12|U|N": {
+   "kind": "UNNAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L12|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L12|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L12|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L12",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L|L13|S|N": {
+   "kind": "NAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L13|S|U1": {
+   "kind": "NAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L13|S|U2": {
+   "kind": "NAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L13|S|U3": {
+   "kind": "NAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L13|U|N": {
+   "kind": "UNNAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L13|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L13|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L13|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L13",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L14|S|N": {
+   "kind": "NAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L14|S|U1": {
+   "kind": "NAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L14|S|U2": {
+   "kind": "NAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L14|S|U3": {
+   "kind": "NAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L14|U|N": {
+   "kind": "UNNAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L14|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L14|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L14|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L14",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L15|S|N": {
+   "kind": "NAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L15|S|U1": {
+   "kind": "NAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L15|S|U2": {
+   "kind": "NAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L15|S|U3": {
+   "kind": "NAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L|L15|U|N": {
+   "kind": "UNNAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L15|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L15|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L15|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L15",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L|L16|S|N": {
+   "kind": "NAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L16|S|U1": {
+   "kind": "NAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L16|S|U2": {
+   "kind": "NAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L16|S|U3": {
+   "kind": "NAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L16|U|N": {
+   "kind": "UNNAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L16|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L16|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L16|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L16",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L17|S|N": {
+   "kind": "NAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L17|S|U1": {
+   "kind": "NAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L17|S|U2": {
+   "kind": "NAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L17|S|U3": {
+   "kind": "NAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S07",
+   "version": "S"
+  },
+  "L|L17|U|N": {
+   "kind": "UNNAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L17|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L17|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L17|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L17",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S07",
+   "version": "U"
+  },
+  "L|L18|S|N": {
+   "kind": "NAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L18|S|U1": {
+   "kind": "NAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L18|S|U2": {
+   "kind": "NAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L18|S|U3": {
+   "kind": "NAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L18|U|N": {
+   "kind": "UNNAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L18|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L18|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L18|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L18",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L19|S|N": {
+   "kind": "NAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L19|S|U1": {
+   "kind": "NAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L19|S|U2": {
+   "kind": "NAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L19|S|U3": {
+   "kind": "NAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S10",
+   "version": "S"
+  },
+  "L|L19|U|N": {
+   "kind": "UNNAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L19|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L19|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L19|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L19",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S10",
+   "version": "U"
+  },
+  "L|L20|S|N": {
+   "kind": "NAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L20|S|U1": {
+   "kind": "NAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L20|S|U2": {
+   "kind": "NAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L20|S|U3": {
+   "kind": "NAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L20|U|N": {
+   "kind": "UNNAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S09",
+   "version": "U"
+  },
+  "L|L20|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S09",
+   "version": "U"
+  },
+  "L|L20|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S09",
+   "version": "U"
+  },
+  "L|L20|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L20",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S09",
+   "version": "U"
+  },
+  "L|L21|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L21",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L21|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L21",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L21|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L21",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L21|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L21",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S09",
+   "version": "S"
+  },
+  "L|L22|S|N": {
+   "kind": "NAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L22|S|U1": {
+   "kind": "NAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L22|S|U2": {
+   "kind": "NAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L22|S|U3": {
+   "kind": "NAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L22|U|N": {
+   "kind": "UNNAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L22|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L22|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L22|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L22",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L23|S|N": {
+   "kind": "NAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L23|S|U1": {
+   "kind": "NAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L23|S|U2": {
+   "kind": "NAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L23|S|U3": {
+   "kind": "NAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L23|U|N": {
+   "kind": "UNNAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L23|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L23|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L23|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L23",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L24|S|N": {
+   "kind": "NAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L24|S|U1": {
+   "kind": "NAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L24|S|U2": {
+   "kind": "NAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L24|S|U3": {
+   "kind": "NAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L24|U|N": {
+   "kind": "UNNAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L24|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L24|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L24|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L24",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L25|S|N": {
+   "kind": "NAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L25|S|U1": {
+   "kind": "NAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L25|S|U2": {
+   "kind": "NAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L25|S|U3": {
+   "kind": "NAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L25|U|N": {
+   "kind": "UNNAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L25|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L25|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L25|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L25",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L26|S|N": {
+   "kind": "NAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L26|S|U1": {
+   "kind": "NAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L26|S|U2": {
+   "kind": "NAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L26|S|U3": {
+   "kind": "NAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L26|U|N": {
+   "kind": "UNNAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L26|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L26|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L26|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L26",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L27|S|N": {
+   "kind": "NAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L27|S|U1": {
+   "kind": "NAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L27|S|U2": {
+   "kind": "NAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L27|S|U3": {
+   "kind": "NAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L27|U|N": {
+   "kind": "UNNAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L27|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L27|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L27|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L27",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L28|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L28",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L28|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L28",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L28|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L28",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L28|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L28",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L29|S|N": {
+   "kind": "NAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L29|S|U1": {
+   "kind": "NAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L29|S|U2": {
+   "kind": "NAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L29|S|U3": {
+   "kind": "NAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L29|U|N": {
+   "kind": "UNNAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L29|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L29|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L29|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L29",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L30|S|N": {
+   "kind": "NAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L30|S|U1": {
+   "kind": "NAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L30|S|U2": {
+   "kind": "NAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L30|S|U3": {
+   "kind": "NAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L|L30|U|N": {
+   "kind": "UNNAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L30|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L30|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L30|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L30",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L|L31|S|N": {
+   "kind": "NAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L31|S|U1": {
+   "kind": "NAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L31|S|U2": {
+   "kind": "NAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L31|S|U3": {
+   "kind": "NAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L31|U|N": {
+   "kind": "UNNAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L31|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L31|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L31|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L31",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L32|S|N": {
+   "kind": "NAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L32|S|U1": {
+   "kind": "NAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L32|S|U2": {
+   "kind": "NAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L32|S|U3": {
+   "kind": "NAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S11",
+   "version": "S"
+  },
+  "L|L32|U|N": {
+   "kind": "UNNAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L32|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L32|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L32|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L32",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S11",
+   "version": "U"
+  },
+  "L|L33|S|N": {
+   "kind": "NAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S13",
+   "version": "S"
+  },
+  "L|L33|S|U1": {
+   "kind": "NAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S13",
+   "version": "S"
+  },
+  "L|L33|S|U2": {
+   "kind": "NAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S13",
+   "version": "S"
+  },
+  "L|L33|S|U3": {
+   "kind": "NAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S13",
+   "version": "S"
+  },
+  "L|L33|U|N": {
+   "kind": "UNNAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S13",
+   "version": "U"
+  },
+  "L|L33|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S13",
+   "version": "U"
+  },
+  "L|L33|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S13",
+   "version": "U"
+  },
+  "L|L33|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L33",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S13",
+   "version": "U"
+  },
+  "L|L34|S|N": {
+   "kind": "NAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L34|S|U1": {
+   "kind": "NAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L34|S|U2": {
+   "kind": "NAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L34|S|U3": {
+   "kind": "NAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L34|U|N": {
+   "kind": "UNNAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L34|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L34|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L34|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L34",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L35|S|N": {
+   "kind": "NAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L35|S|U1": {
+   "kind": "NAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L35|S|U2": {
+   "kind": "NAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L35|S|U3": {
+   "kind": "NAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L35|U|N": {
+   "kind": "UNNAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L35|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L35|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L35|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L35",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S12",
+   "version": "U"
+  },
+  "L|L36|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L36",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L36|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L36",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L36|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L36",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L36|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L36",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L|L37|S|N": {
+   "kind": "NAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L37|S|U1": {
+   "kind": "NAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L37|S|U2": {
+   "kind": "NAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L37|S|U3": {
+   "kind": "NAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L37|U|N": {
+   "kind": "UNNAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L37|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L37|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L37|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L37",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L38|S|N": {
+   "kind": "NAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L38|S|U1": {
+   "kind": "NAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L38|S|U2": {
+   "kind": "NAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L38|S|U3": {
+   "kind": "NAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S14",
+   "version": "S"
+  },
+  "L|L38|U|N": {
+   "kind": "UNNAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L38|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L38|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L38|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L38",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S14",
+   "version": "U"
+  },
+  "L|L39|S|N": {
+   "kind": "NAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S15",
+   "version": "S"
+  },
+  "L|L39|S|U1": {
+   "kind": "NAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S15",
+   "version": "S"
+  },
+  "L|L39|S|U2": {
+   "kind": "NAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S15",
+   "version": "S"
+  },
+  "L|L39|S|U3": {
+   "kind": "NAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S15",
+   "version": "S"
+  },
+  "L|L39|U|N": {
+   "kind": "UNNAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S15",
+   "version": "U"
+  },
+  "L|L39|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S15",
+   "version": "U"
+  },
+  "L|L39|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S15",
+   "version": "U"
+  },
+  "L|L39|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L39",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S15",
+   "version": "U"
+  },
+  "L|L40|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L40",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S16",
+   "version": "S"
+  },
+  "L|L40|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L40",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S16",
+   "version": "S"
+  },
+  "L|L40|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L40",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S16",
+   "version": "S"
+  },
+  "L|L40|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L40",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S16",
+   "version": "S"
+  },
+  "L|L41|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L41",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L41|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L41",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L41|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L41",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L41|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L41",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L42|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L42",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L42|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L42",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L42|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L42",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L42|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L42",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L43|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L43",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L43|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L43",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L43|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L43",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L43|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L43",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L44|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L44",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L44|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L44",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L44|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L44",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L44|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L44",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L|L45|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L45",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L45|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L45",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L45|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L45",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L45|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L45",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L46|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L46",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L46|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L46",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L46|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L46",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L46|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L46",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L47|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L47",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L47|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L47",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L47|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L47",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L47|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L47",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L|L48|S|N": {
+   "kind": "IDENTIFIED_17",
+   "line": "L48",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S17",
+   "version": "S"
+  },
+  "L|L48|S|U1": {
+   "kind": "IDENTIFIED_17",
+   "line": "L48",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S17",
+   "version": "S"
+  },
+  "L|L48|S|U2": {
+   "kind": "IDENTIFIED_17",
+   "line": "L48",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S17",
+   "version": "S"
+  },
+  "L|L48|S|U3": {
+   "kind": "IDENTIFIED_17",
+   "line": "L48",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S17",
+   "version": "S"
+  },
+  "L|L49|S|N": {
+   "kind": "NAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L49|S|U1": {
+   "kind": "NAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L49|S|U2": {
+   "kind": "NAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L49|S|U3": {
+   "kind": "NAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L49|U|N": {
+   "kind": "UNNAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S19",
+   "version": "U"
+  },
+  "L|L49|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S19",
+   "version": "U"
+  },
+  "L|L49|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S19",
+   "version": "U"
+  },
+  "L|L49|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L49",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S19",
+   "version": "U"
+  },
+  "L|L50|S|N": {
+   "kind": "NAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L50|S|U1": {
+   "kind": "NAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L50|S|U2": {
+   "kind": "NAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L50|S|U3": {
+   "kind": "NAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S19",
+   "version": "S"
+  },
+  "L|L50|U|N": {
+   "kind": "UNNAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 10,
+   "rid": "R2",
+   "sentence": "N",
+   "source": "S19",
+   "version": "U"
+  },
+  "L|L50|U|U1": {
+   "kind": "UNNAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U1",
+   "source": "S19",
+   "version": "U"
+  },
+  "L|L50|U|U2": {
+   "kind": "UNNAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U2",
+   "source": "S19",
+   "version": "U"
+  },
+  "L|L50|U|U3": {
+   "kind": "UNNAMED",
+   "line": "L50",
+   "part": 2,
+   "reps": 3,
+   "rid": "R2",
+   "sentence": "U3",
+   "source": "S19",
+   "version": "U"
+  }
+ },
+ "what": "Every cell of the size comparison with its coordinates and planned repetitions per model; no request text. Part 1: scenario, version (1-U: the service line names no item; 1-T: it names the target item), statement (N, B1-B3, R1-R3, U1-U3). Part 2: anonymized census line and source, version (U: the line names no item; S: it names the item), statement (N, U1-U3). kind: UNNAMED or NAMED (part 1: by version; part 2: the two versions of the 33 added-name pairs), IDENTIFIED_17 (part 2: the 17 lines that identify the item indirectly, version S)."
+}

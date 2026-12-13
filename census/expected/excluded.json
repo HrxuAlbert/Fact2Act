@@ -1,0 +1,7 @@
+{
+ "excluded": [],
+ "excluded_gradient_pairs": [],
+ "excluded_intervals": [],
+ "excluded_line_groups": [],
+ "identifiers": "Every entry of the four files is recomputed. readings.json: keys under table and pairs, the lists a_rises, a_uncertain and release_without_sentence, and the lines in the lists rises (line|version) are anonymized line identifiers (L01...), numbered in the sorted order of the census's own identifiers, so that every list stays sorted. line_groups.json: the lists of lines_by_group (in the census's order) and the keys of per_line_outside_group_1. intervals.json: without and without_for_highest under leave_one_source_out are anonymized source identifiers (S01...), numbered in the sorted order of the census's own. gradient_33_pairs.json: the two lists under lines (in the census's order). No value is changed."
+}

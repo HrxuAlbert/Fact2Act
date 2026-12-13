@@ -1,0 +1,17 @@
+{
+ "bodies": {
+  "gen_tab_study9_request_body.tex": {
+   "edits": [],
+   "maker": "request_table"
+  },
+  "gen_tab_study9_setting_body.tex": {
+   "edits": [],
+   "maker": "setting_table"
+  },
+  "gen_tab_unit_split_body.tex": {
+   "edits": [],
+   "maker": "unit_split_table"
+  }
+ },
+ "what": "The table bodies of the paper that reproduce.py regenerates from the recomputed readings with the table maker's own functions (analysis/study9_tables.py), and the hand edits each body received after it was generated, applied in order; each must occur exactly once. The first line of each body is a comment and is not compared."
+}

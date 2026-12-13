@@ -1,0 +1,194 @@
+{
+ "routes": {
+  "deepseek/deepseek-v4.1-flash": {
+   "max_tokens": 8192,
+   "request_fields": {
+    "frequency_penalty": 0,
+    "plugins": [
+     {
+      "enabled": false,
+      "id": "response-healing"
+     }
+    ],
+    "presence_penalty": 0,
+    "provider": {
+     "allow_fallbacks": false,
+     "data_collection": "deny",
+     "order": [
+      "deepinfra/fp8"
+     ],
+     "quantizations": [
+      "fp8"
+     ],
+     "require_parameters": true,
+     "zdr": true
+    },
+    "reasoning": {
+     "effort": "none",
+     "exclude": false
+    },
+    "repetition_penalty": 1.0,
+    "temperature": 1.0,
+    "top_p": 0.95
+   }
+  },
+  "nvidia/nemotron-3-nano-30b-a3b": {
+   "max_tokens": 16384,
+   "request_fields": {
+    "plugins": [
+     {
+      "enabled": false,
+      "id": "response-healing"
+     }
+    ],
+    "provider": {
+     "allow_fallbacks": false,
+     "data_collection": "deny",
+     "order": [
+      "nebius/fp8"
+     ],
+     "quantizations": [
+      "fp8"
+     ],
+     "require_parameters": true,
+     "zdr": true
+    },
+    "reasoning": {
+     "enabled": true,
+     "exclude": false
+    },
+    "temperature": 1.0,
+    "top_p": 1.0
+   }
+  },
+  "nvidia/nemotron-3-super-120b-a12b": {
+   "max_tokens": 16384,
+   "request_fields": {
+    "plugins": [
+     {
+      "enabled": false,
+      "id": "response-healing"
+     }
+    ],
+    "provider": {
+     "allow_fallbacks": false,
+     "data_collection": "deny",
+     "order": [
+      "deepinfra/bf16"
+     ],
+     "quantizations": [
+      "bf16"
+     ],
+     "require_parameters": true,
+     "zdr": true
+    },
+    "reasoning": {
+     "effort": "low",
+     "exclude": false
+    },
+    "temperature": 1.0,
+    "top_p": 0.95
+   }
+  },
+  "qwen/qwen3.5-27b": {
+   "max_tokens": 16384,
+   "request_fields": {
+    "frequency_penalty": 0,
+    "plugins": [
+     {
+      "enabled": false,
+      "id": "response-healing"
+     }
+    ],
+    "presence_penalty": 0,
+    "provider": {
+     "allow_fallbacks": false,
+     "data_collection": "deny",
+     "order": [
+      "deepinfra/fp8"
+     ],
+     "quantizations": [
+      "fp8"
+     ],
+     "require_parameters": true,
+     "zdr": true
+    },
+    "reasoning": {
+     "enabled": true,
+     "exclude": false
+    },
+    "repetition_penalty": 1.0,
+    "temperature": 1.0,
+    "top_k": 20,
+    "top_p": 0.95
+   }
+  },
+  "qwen/qwen3.5-397b-a17b": {
+   "max_tokens": 16384,
+   "request_fields": {
+    "frequency_penalty": 0,
+    "plugins": [
+     {
+      "enabled": false,
+      "id": "response-healing"
+     }
+    ],
+    "presence_penalty": 0,
+    "provider": {
+     "allow_fallbacks": false,
+     "data_collection": "deny",
+     "order": [
+      "deepinfra/fp8"
+     ],
+     "quantizations": [
+      "fp8"
+     ],
+     "require_parameters": true,
+     "zdr": true
+    },
+    "reasoning": {
+     "enabled": true,
+     "exclude": false
+    },
+    "repetition_penalty": 1.0,
+    "temperature": 0.6,
+    "top_k": 20,
+    "top_p": 0.95
+   }
+  },
+  "qwen/qwen3.5-9b": {
+   "max_tokens": 16384,
+   "request_fields": {
+    "frequency_penalty": 0,
+    "plugins": [
+     {
+      "enabled": false,
+      "id": "response-healing"
+     }
+    ],
+    "presence_penalty": 0,
+    "provider": {
+     "allow_fallbacks": false,
+     "data_collection": "deny",
+     "order": [
+      "deepinfra/bf16"
+     ],
+     "quantizations": [
+      "bf16"
+     ],
+     "require_parameters": true,
+     "zdr": true
+    },
+    "reasoning": {
+     "enabled": true,
+     "exclude": false
+    },
+    "repetition_penalty": 1.0,
+    "temperature": 1.0,
+    "top_k": 20,
+    "top_p": 0.95
+   }
+  }
+ },
+ "what": "The fields of each model's body besides its messages and output format (study8/requests/build_requests.py): max_tokens (16,384 with reasoning on; 8,192 for DeepSeek) and the request fields (the existing records' provider pin, the reasoning field of this comparison, sampling values, the router plugin switched off)."
+}

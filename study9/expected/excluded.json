@@ -1,0 +1,99 @@
+{
+ "excluded": [
+  {
+   "entry": "package",
+   "reason": "the folder of the run package on the machine that ran the study"
+  },
+  {
+   "entry": "data_labels",
+   "reason": "the labels of the run's call records (model outputs rather than a rehearsal); the call records are not released"
+  },
+  {
+   "entry": "script_sha256",
+   "reason": "a digest of the working file of the reading script; the header of analysis/study9_rules.py gives the digest of the file it was copied from"
+  },
+  {
+   "entry": "study7_script_sha256",
+   "reason": "a digest of the working file of the reading script of study7/, which this one imports; the header of analysis/study7_rules.py gives it"
+  },
+  {
+   "entry": "design_sha256",
+   "reason": "digests of two files of the run package (its requests and schedule); study9/requests/ lists the digest of every request instead"
+  },
+  {
+   "entry": "supplementary/package",
+   "reason": "the folder of the package of the supplementary unit on the machine that ran the study"
+  },
+  {
+   "entry": "supplementary/design_sha256",
+   "reason": "digests of three files of the package of the supplementary unit; study9/requests/ lists the digest of every request instead"
+  },
+  {
+   "entry": "supplementary/computed_without_the_supplementary_unit",
+   "reason": "how the reading script was invoked (run procedure)"
+  },
+  {
+   "entry": "supplementary/unit_of_package_0_2_on_file",
+   "reason": "whether the first unit of Qwen 3.5 9B (package 0.2) has call records on file: run procedure; that unit is not read, and its records are not released (README)"
+  },
+  {
+   "entry": "models/*/completion/calls_recorded_after_a_resume",
+   "reason": "how many call records a process wrote after the unit was resumed: run procedure"
+  },
+  {
+   "entry": "models/*/completion/calls_read_from_attempts_jsonl_without_a_call_record",
+   "reason": "how many calls the reading script read from the attempt log for want of a call record: run procedure (the builder refuses such a call; there is none)"
+  },
+  {
+   "entry": "models/*/completion/returned_models",
+   "reason": "the model name in the provider's raw response, counted over every received response including those a call did not use; the raw responses are not released (the builder compared these names with this entry)"
+  },
+  {
+   "entry": "models/*/completion/providers",
+   "reason": "the serving provider that the raw responses name: routing"
+  },
+  {
+   "entry": "models/*/completion/interface_checks_passed",
+   "reason": "whether the unit's checks of its first calls passed: run procedure"
+  },
+  {
+   "entry": "models/*/completion/unit_ended",
+   "reason": "whether the unit has its end record: run procedure"
+  },
+  {
+   "entry": "models/*/completion/reported_cost_usd",
+   "reason": "the cost that the provider reported: cost"
+  },
+  {
+   "entry": "models/*/completion/data_labels",
+   "reason": "the label that marks the call records as model outputs rather than a rehearsal; the call records are not released"
+  }
+ ],
+ "excluded_unit_split": [
+  {
+   "entry": "status",
+   "reason": "a sentence that describes the result as post hoc and reported without a rule; the README says so"
+  },
+  {
+   "entry": "addendum",
+   "reason": "the path of a design document of the study, which is not part of this release"
+  },
+  {
+   "entry": "script_sha256",
+   "reason": "a digest of the working file of the script of the unit split; the header of analysis/study9_unit_split.py gives the digest of the file it was copied from"
+  },
+  {
+   "entry": "study9_script_sha256",
+   "reason": "a digest recorded for the first version of the Study 9 reading script, which the script of the unit split imports; it is not the digest of that file as it is now, and is not used (README)"
+  },
+  {
+   "entry": "study7_script_sha256",
+   "reason": "a digest of the working file of the reading script of study7/; the header of analysis/study7_rules.py gives it"
+  },
+  {
+   "entry": "requests_sha256",
+   "reason": "the digest of the run package's requests of the test of the two parts of a doubt; study6/requests/ lists the digest of every request instead"
+  }
+ ],
+ "identifiers": "No key names real material; no value is changed."
+}

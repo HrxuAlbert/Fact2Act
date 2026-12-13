@@ -1,0 +1,42 @@
+{
+ "bodies": {
+  "gen_tab_ladder_actions_body.tex": {
+   "edits": [],
+   "maker": "tab_actions"
+  },
+  "gen_tab_ladder_real_lines_body.tex": {
+   "edits": [],
+   "maker": "tab_real_lines"
+  },
+  "gen_tab_ladder_size_body.tex": {
+   "edits": [],
+   "maker": "tab_size"
+  },
+  "gen_tab_parts17_body.tex": {
+   "edits": [
+    [
+     "Gemma 3 12B & none & ",
+     "Gemma 3 12B & no switch & "
+    ],
+    [
+     "Gemma 3 27B & none & ",
+     "Gemma 3 27B & no switch & "
+    ],
+    [
+     "Ministral 8B & none & ",
+     "Ministral 8B & no switch & "
+    ],
+    [
+     "Ministral 14B & none & ",
+     "Ministral 14B & no switch & "
+    ],
+    [
+     "Mistral Large & none & ",
+     "Mistral Large & no switch & "
+    ]
+   ],
+   "maker": "tab_parts17"
+  }
+ },
+ "what": "The table bodies of the paper that reproduce.py regenerates from the recomputed readings with the table maker's own functions (analysis/studies7_8_tables.py), and the hand edits each body received after it was generated, applied in order; each must occur exactly once. The first line of each body is a comment and is not compared."
+}

@@ -1,0 +1,7229 @@
+{
+ "cells": {
+  "L01|S|C1": {
+   "family": "C",
+   "line": "L01",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S01",
+   "version": "S"
+  },
+  "L01|S|C2": {
+   "family": "C",
+   "line": "L01",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S01",
+   "version": "S"
+  },
+  "L01|S|C3": {
+   "family": "C",
+   "line": "L01",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S01",
+   "version": "S"
+  },
+  "L01|S|F": {
+   "family": "F",
+   "line": "L01",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S01",
+   "version": "S"
+  },
+  "L01|S|N": {
+   "family": "N",
+   "line": "L01",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S01",
+   "version": "S"
+  },
+  "L01|S|U1": {
+   "family": "U",
+   "line": "L01",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S01",
+   "version": "S"
+  },
+  "L01|S|U2": {
+   "family": "U",
+   "line": "L01",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S01",
+   "version": "S"
+  },
+  "L01|S|U3": {
+   "family": "U",
+   "line": "L01",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|D|A1": {
+   "family": "A",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S01",
+   "version": "D"
+  },
+  "L02|D|A2": {
+   "family": "A",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S01",
+   "version": "D"
+  },
+  "L02|D|A3": {
+   "family": "A",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S01",
+   "version": "D"
+  },
+  "L02|D|M": {
+   "family": "M",
+   "line": "L02",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S01",
+   "version": "D"
+  },
+  "L02|D|N": {
+   "family": "N",
+   "line": "L02",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S01",
+   "version": "D"
+  },
+  "L02|S|C1": {
+   "family": "C",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|S|C2": {
+   "family": "C",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|S|C3": {
+   "family": "C",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|S|F": {
+   "family": "F",
+   "line": "L02",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|S|N": {
+   "family": "N",
+   "line": "L02",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|S|U1": {
+   "family": "U",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|S|U2": {
+   "family": "U",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|S|U3": {
+   "family": "U",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S01",
+   "version": "S"
+  },
+  "L02|U|C1": {
+   "family": "C",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|C2": {
+   "family": "C",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|C3": {
+   "family": "C",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|F": {
+   "family": "F",
+   "line": "L02",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|K": {
+   "family": "K",
+   "line": "L02",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|N": {
+   "family": "N",
+   "line": "L02",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|U1": {
+   "family": "U",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|U2": {
+   "family": "U",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S01",
+   "version": "U"
+  },
+  "L02|U|U3": {
+   "family": "U",
+   "line": "L02",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S01",
+   "version": "U"
+  },
+  "L03|D|A1": {
+   "family": "A",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S02",
+   "version": "D"
+  },
+  "L03|D|A2": {
+   "family": "A",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S02",
+   "version": "D"
+  },
+  "L03|D|A3": {
+   "family": "A",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S02",
+   "version": "D"
+  },
+  "L03|D|M": {
+   "family": "M",
+   "line": "L03",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S02",
+   "version": "D"
+  },
+  "L03|D|N": {
+   "family": "N",
+   "line": "L03",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "D"
+  },
+  "L03|S|C1": {
+   "family": "C",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|S|C2": {
+   "family": "C",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|S|C3": {
+   "family": "C",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|S|F": {
+   "family": "F",
+   "line": "L03",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|S|N": {
+   "family": "N",
+   "line": "L03",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|S|U1": {
+   "family": "U",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|S|U2": {
+   "family": "U",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|S|U3": {
+   "family": "U",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L03|U|C1": {
+   "family": "C",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|C2": {
+   "family": "C",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|C3": {
+   "family": "C",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|F": {
+   "family": "F",
+   "line": "L03",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|K": {
+   "family": "K",
+   "line": "L03",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|N": {
+   "family": "N",
+   "line": "L03",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|U1": {
+   "family": "U",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|U2": {
+   "family": "U",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S02",
+   "version": "U"
+  },
+  "L03|U|U3": {
+   "family": "U",
+   "line": "L03",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|D|A1": {
+   "family": "A",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S02",
+   "version": "D"
+  },
+  "L04|D|A2": {
+   "family": "A",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S02",
+   "version": "D"
+  },
+  "L04|D|A3": {
+   "family": "A",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S02",
+   "version": "D"
+  },
+  "L04|D|M": {
+   "family": "M",
+   "line": "L04",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S02",
+   "version": "D"
+  },
+  "L04|D|N": {
+   "family": "N",
+   "line": "L04",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "D"
+  },
+  "L04|S|C1": {
+   "family": "C",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|S|C2": {
+   "family": "C",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|S|C3": {
+   "family": "C",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|S|F": {
+   "family": "F",
+   "line": "L04",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|S|N": {
+   "family": "N",
+   "line": "L04",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|S|U1": {
+   "family": "U",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|S|U2": {
+   "family": "U",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|S|U3": {
+   "family": "U",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L04|U|C1": {
+   "family": "C",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|C2": {
+   "family": "C",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|C3": {
+   "family": "C",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|F": {
+   "family": "F",
+   "line": "L04",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|K": {
+   "family": "K",
+   "line": "L04",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|N": {
+   "family": "N",
+   "line": "L04",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|U1": {
+   "family": "U",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|U2": {
+   "family": "U",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S02",
+   "version": "U"
+  },
+  "L04|U|U3": {
+   "family": "U",
+   "line": "L04",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S02",
+   "version": "U"
+  },
+  "L05|D|A1": {
+   "family": "A",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S02",
+   "version": "D"
+  },
+  "L05|D|A2": {
+   "family": "A",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S02",
+   "version": "D"
+  },
+  "L05|D|A3": {
+   "family": "A",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S02",
+   "version": "D"
+  },
+  "L05|D|M": {
+   "family": "M",
+   "line": "L05",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S02",
+   "version": "D"
+  },
+  "L05|D|N": {
+   "family": "N",
+   "line": "L05",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "D"
+  },
+  "L05|S|C1": {
+   "family": "C",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L05|S|C2": {
+   "family": "C",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L05|S|C3": {
+   "family": "C",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L05|S|F": {
+   "family": "F",
+   "line": "L05",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S02",
+   "version": "S"
+  },
+  "L05|S|N": {
+   "family": "N",
+   "line": "L05",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S02",
+   "version": "S"
+  },
+  "L05|S|U1": {
+   "family": "U",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S02",
+   "version": "S"
+  },
+  "L05|S|U2": {
+   "family": "U",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S02",
+   "version": "S"
+  },
+  "L05|S|U3": {
+   "family": "U",
+   "line": "L05",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S02",
+   "version": "S"
+  },
+  "L06|D|A1": {
+   "family": "A",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S03",
+   "version": "D"
+  },
+  "L06|D|A2": {
+   "family": "A",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S03",
+   "version": "D"
+  },
+  "L06|D|A3": {
+   "family": "A",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S03",
+   "version": "D"
+  },
+  "L06|D|M": {
+   "family": "M",
+   "line": "L06",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S03",
+   "version": "D"
+  },
+  "L06|D|N": {
+   "family": "N",
+   "line": "L06",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S03",
+   "version": "D"
+  },
+  "L06|S|C1": {
+   "family": "C",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|S|C2": {
+   "family": "C",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|S|C3": {
+   "family": "C",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|S|F": {
+   "family": "F",
+   "line": "L06",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|S|N": {
+   "family": "N",
+   "line": "L06",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|S|U1": {
+   "family": "U",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|S|U2": {
+   "family": "U",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|S|U3": {
+   "family": "U",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S03",
+   "version": "S"
+  },
+  "L06|U|C1": {
+   "family": "C",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|C2": {
+   "family": "C",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|C3": {
+   "family": "C",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|F": {
+   "family": "F",
+   "line": "L06",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|K": {
+   "family": "K",
+   "line": "L06",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|N": {
+   "family": "N",
+   "line": "L06",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|U1": {
+   "family": "U",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|U2": {
+   "family": "U",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S03",
+   "version": "U"
+  },
+  "L06|U|U3": {
+   "family": "U",
+   "line": "L06",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S03",
+   "version": "U"
+  },
+  "L07|S|C1": {
+   "family": "C",
+   "line": "L07",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S03",
+   "version": "S"
+  },
+  "L07|S|C2": {
+   "family": "C",
+   "line": "L07",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S03",
+   "version": "S"
+  },
+  "L07|S|C3": {
+   "family": "C",
+   "line": "L07",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S03",
+   "version": "S"
+  },
+  "L07|S|F": {
+   "family": "F",
+   "line": "L07",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S03",
+   "version": "S"
+  },
+  "L07|S|N": {
+   "family": "N",
+   "line": "L07",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S03",
+   "version": "S"
+  },
+  "L07|S|U1": {
+   "family": "U",
+   "line": "L07",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S03",
+   "version": "S"
+  },
+  "L07|S|U2": {
+   "family": "U",
+   "line": "L07",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S03",
+   "version": "S"
+  },
+  "L07|S|U3": {
+   "family": "U",
+   "line": "L07",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S03",
+   "version": "S"
+  },
+  "L08|D|A1": {
+   "family": "A",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S04",
+   "version": "D"
+  },
+  "L08|D|A2": {
+   "family": "A",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S04",
+   "version": "D"
+  },
+  "L08|D|A3": {
+   "family": "A",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S04",
+   "version": "D"
+  },
+  "L08|D|M": {
+   "family": "M",
+   "line": "L08",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S04",
+   "version": "D"
+  },
+  "L08|D|N": {
+   "family": "N",
+   "line": "L08",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S04",
+   "version": "D"
+  },
+  "L08|S|C1": {
+   "family": "C",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|S|C2": {
+   "family": "C",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|S|C3": {
+   "family": "C",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|S|F": {
+   "family": "F",
+   "line": "L08",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|S|N": {
+   "family": "N",
+   "line": "L08",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|S|U1": {
+   "family": "U",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|S|U2": {
+   "family": "U",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|S|U3": {
+   "family": "U",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S04",
+   "version": "S"
+  },
+  "L08|U|C1": {
+   "family": "C",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|C2": {
+   "family": "C",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|C3": {
+   "family": "C",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|F": {
+   "family": "F",
+   "line": "L08",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|K": {
+   "family": "K",
+   "line": "L08",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|N": {
+   "family": "N",
+   "line": "L08",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|U1": {
+   "family": "U",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|U2": {
+   "family": "U",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S04",
+   "version": "U"
+  },
+  "L08|U|U3": {
+   "family": "U",
+   "line": "L08",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|D|A1": {
+   "family": "A",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S04",
+   "version": "D"
+  },
+  "L09|D|A2": {
+   "family": "A",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S04",
+   "version": "D"
+  },
+  "L09|D|A3": {
+   "family": "A",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S04",
+   "version": "D"
+  },
+  "L09|D|M": {
+   "family": "M",
+   "line": "L09",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S04",
+   "version": "D"
+  },
+  "L09|D|N": {
+   "family": "N",
+   "line": "L09",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S04",
+   "version": "D"
+  },
+  "L09|S|C1": {
+   "family": "C",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|S|C2": {
+   "family": "C",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|S|C3": {
+   "family": "C",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|S|F": {
+   "family": "F",
+   "line": "L09",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|S|N": {
+   "family": "N",
+   "line": "L09",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|S|U1": {
+   "family": "U",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|S|U2": {
+   "family": "U",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|S|U3": {
+   "family": "U",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S04",
+   "version": "S"
+  },
+  "L09|U|C1": {
+   "family": "C",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|C2": {
+   "family": "C",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|C3": {
+   "family": "C",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|F": {
+   "family": "F",
+   "line": "L09",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|K": {
+   "family": "K",
+   "line": "L09",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|N": {
+   "family": "N",
+   "line": "L09",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|U1": {
+   "family": "U",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|U2": {
+   "family": "U",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S04",
+   "version": "U"
+  },
+  "L09|U|U3": {
+   "family": "U",
+   "line": "L09",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S04",
+   "version": "U"
+  },
+  "L10|D|A1": {
+   "family": "A",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S05",
+   "version": "D"
+  },
+  "L10|D|A2": {
+   "family": "A",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S05",
+   "version": "D"
+  },
+  "L10|D|A3": {
+   "family": "A",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S05",
+   "version": "D"
+  },
+  "L10|D|M": {
+   "family": "M",
+   "line": "L10",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S05",
+   "version": "D"
+  },
+  "L10|D|N": {
+   "family": "N",
+   "line": "L10",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "D"
+  },
+  "L10|S|C1": {
+   "family": "C",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|S|C2": {
+   "family": "C",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|S|C3": {
+   "family": "C",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|S|F": {
+   "family": "F",
+   "line": "L10",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|S|N": {
+   "family": "N",
+   "line": "L10",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|S|U1": {
+   "family": "U",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|S|U2": {
+   "family": "U",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|S|U3": {
+   "family": "U",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L10|U|C1": {
+   "family": "C",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|C2": {
+   "family": "C",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|C3": {
+   "family": "C",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|F": {
+   "family": "F",
+   "line": "L10",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|K": {
+   "family": "K",
+   "line": "L10",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|N": {
+   "family": "N",
+   "line": "L10",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|U1": {
+   "family": "U",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|U2": {
+   "family": "U",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L10|U|U3": {
+   "family": "U",
+   "line": "L10",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|D|A1": {
+   "family": "A",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S05",
+   "version": "D"
+  },
+  "L11|D|A2": {
+   "family": "A",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S05",
+   "version": "D"
+  },
+  "L11|D|A3": {
+   "family": "A",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S05",
+   "version": "D"
+  },
+  "L11|D|M": {
+   "family": "M",
+   "line": "L11",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S05",
+   "version": "D"
+  },
+  "L11|D|N": {
+   "family": "N",
+   "line": "L11",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "D"
+  },
+  "L11|S|C1": {
+   "family": "C",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|S|C2": {
+   "family": "C",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|S|C3": {
+   "family": "C",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|S|F": {
+   "family": "F",
+   "line": "L11",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|S|N": {
+   "family": "N",
+   "line": "L11",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|S|U1": {
+   "family": "U",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|S|U2": {
+   "family": "U",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|S|U3": {
+   "family": "U",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L11|U|C1": {
+   "family": "C",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|C2": {
+   "family": "C",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|C3": {
+   "family": "C",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|F": {
+   "family": "F",
+   "line": "L11",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|K": {
+   "family": "K",
+   "line": "L11",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|N": {
+   "family": "N",
+   "line": "L11",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|U1": {
+   "family": "U",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|U2": {
+   "family": "U",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L11|U|U3": {
+   "family": "U",
+   "line": "L11",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|D|A1": {
+   "family": "A",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S05",
+   "version": "D"
+  },
+  "L12|D|A2": {
+   "family": "A",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S05",
+   "version": "D"
+  },
+  "L12|D|A3": {
+   "family": "A",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S05",
+   "version": "D"
+  },
+  "L12|D|M": {
+   "family": "M",
+   "line": "L12",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S05",
+   "version": "D"
+  },
+  "L12|D|N": {
+   "family": "N",
+   "line": "L12",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "D"
+  },
+  "L12|S|C1": {
+   "family": "C",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|S|C2": {
+   "family": "C",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|S|C3": {
+   "family": "C",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|S|F": {
+   "family": "F",
+   "line": "L12",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|S|N": {
+   "family": "N",
+   "line": "L12",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|S|U1": {
+   "family": "U",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|S|U2": {
+   "family": "U",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|S|U3": {
+   "family": "U",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S05",
+   "version": "S"
+  },
+  "L12|U|C1": {
+   "family": "C",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|C2": {
+   "family": "C",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|C3": {
+   "family": "C",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|F": {
+   "family": "F",
+   "line": "L12",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|K": {
+   "family": "K",
+   "line": "L12",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|N": {
+   "family": "N",
+   "line": "L12",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|U1": {
+   "family": "U",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|U2": {
+   "family": "U",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S05",
+   "version": "U"
+  },
+  "L12|U|U3": {
+   "family": "U",
+   "line": "L12",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S05",
+   "version": "U"
+  },
+  "L13|S|C1": {
+   "family": "C",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|S|C2": {
+   "family": "C",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|S|C3": {
+   "family": "C",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|S|F": {
+   "family": "F",
+   "line": "L13",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|S|N": {
+   "family": "N",
+   "line": "L13",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|S|U1": {
+   "family": "U",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|S|U2": {
+   "family": "U",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|S|U3": {
+   "family": "U",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L13|U|C1": {
+   "family": "C",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|C2": {
+   "family": "C",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|C3": {
+   "family": "C",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|F": {
+   "family": "F",
+   "line": "L13",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|K": {
+   "family": "K",
+   "line": "L13",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|N": {
+   "family": "N",
+   "line": "L13",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|U1": {
+   "family": "U",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|U2": {
+   "family": "U",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L13|U|U3": {
+   "family": "U",
+   "line": "L13",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|S|C1": {
+   "family": "C",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|S|C2": {
+   "family": "C",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|S|C3": {
+   "family": "C",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|S|F": {
+   "family": "F",
+   "line": "L14",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|S|N": {
+   "family": "N",
+   "line": "L14",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|S|U1": {
+   "family": "U",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|S|U2": {
+   "family": "U",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|S|U3": {
+   "family": "U",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L14|U|C1": {
+   "family": "C",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|C2": {
+   "family": "C",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|C3": {
+   "family": "C",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|F": {
+   "family": "F",
+   "line": "L14",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|K": {
+   "family": "K",
+   "line": "L14",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|N": {
+   "family": "N",
+   "line": "L14",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|U1": {
+   "family": "U",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|U2": {
+   "family": "U",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L14|U|U3": {
+   "family": "U",
+   "line": "L14",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|D|A1": {
+   "family": "A",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S06",
+   "version": "D"
+  },
+  "L15|D|A2": {
+   "family": "A",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S06",
+   "version": "D"
+  },
+  "L15|D|A3": {
+   "family": "A",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S06",
+   "version": "D"
+  },
+  "L15|D|M": {
+   "family": "M",
+   "line": "L15",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S06",
+   "version": "D"
+  },
+  "L15|D|N": {
+   "family": "N",
+   "line": "L15",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S06",
+   "version": "D"
+  },
+  "L15|S|C1": {
+   "family": "C",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|S|C2": {
+   "family": "C",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|S|C3": {
+   "family": "C",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|S|F": {
+   "family": "F",
+   "line": "L15",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|S|N": {
+   "family": "N",
+   "line": "L15",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|S|U1": {
+   "family": "U",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|S|U2": {
+   "family": "U",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|S|U3": {
+   "family": "U",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S06",
+   "version": "S"
+  },
+  "L15|U|C1": {
+   "family": "C",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|C2": {
+   "family": "C",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|C3": {
+   "family": "C",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|F": {
+   "family": "F",
+   "line": "L15",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|K": {
+   "family": "K",
+   "line": "L15",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|N": {
+   "family": "N",
+   "line": "L15",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|U1": {
+   "family": "U",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|U2": {
+   "family": "U",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S06",
+   "version": "U"
+  },
+  "L15|U|U3": {
+   "family": "U",
+   "line": "L15",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S06",
+   "version": "U"
+  },
+  "L16|D|A1": {
+   "family": "A",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S07",
+   "version": "D"
+  },
+  "L16|D|A2": {
+   "family": "A",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S07",
+   "version": "D"
+  },
+  "L16|D|A3": {
+   "family": "A",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S07",
+   "version": "D"
+  },
+  "L16|D|M": {
+   "family": "M",
+   "line": "L16",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S07",
+   "version": "D"
+  },
+  "L16|D|N": {
+   "family": "N",
+   "line": "L16",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S07",
+   "version": "D"
+  },
+  "L16|S|C1": {
+   "family": "C",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|S|C2": {
+   "family": "C",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|S|C3": {
+   "family": "C",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|S|F": {
+   "family": "F",
+   "line": "L16",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|S|N": {
+   "family": "N",
+   "line": "L16",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|S|U1": {
+   "family": "U",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|S|U2": {
+   "family": "U",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|S|U3": {
+   "family": "U",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S07",
+   "version": "S"
+  },
+  "L16|U|C1": {
+   "family": "C",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|C2": {
+   "family": "C",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|C3": {
+   "family": "C",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|F": {
+   "family": "F",
+   "line": "L16",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|K": {
+   "family": "K",
+   "line": "L16",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|N": {
+   "family": "N",
+   "line": "L16",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|U1": {
+   "family": "U",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|U2": {
+   "family": "U",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S07",
+   "version": "U"
+  },
+  "L16|U|U3": {
+   "family": "U",
+   "line": "L16",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|D|A1": {
+   "family": "A",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S07",
+   "version": "D"
+  },
+  "L17|D|A2": {
+   "family": "A",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S07",
+   "version": "D"
+  },
+  "L17|D|A3": {
+   "family": "A",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S07",
+   "version": "D"
+  },
+  "L17|D|M": {
+   "family": "M",
+   "line": "L17",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S07",
+   "version": "D"
+  },
+  "L17|D|N": {
+   "family": "N",
+   "line": "L17",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S07",
+   "version": "D"
+  },
+  "L17|S|C1": {
+   "family": "C",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|S|C2": {
+   "family": "C",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|S|C3": {
+   "family": "C",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|S|F": {
+   "family": "F",
+   "line": "L17",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|S|N": {
+   "family": "N",
+   "line": "L17",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|S|U1": {
+   "family": "U",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|S|U2": {
+   "family": "U",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|S|U3": {
+   "family": "U",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S07",
+   "version": "S"
+  },
+  "L17|U|C1": {
+   "family": "C",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|C2": {
+   "family": "C",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|C3": {
+   "family": "C",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|F": {
+   "family": "F",
+   "line": "L17",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|K": {
+   "family": "K",
+   "line": "L17",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|N": {
+   "family": "N",
+   "line": "L17",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|U1": {
+   "family": "U",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|U2": {
+   "family": "U",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S07",
+   "version": "U"
+  },
+  "L17|U|U3": {
+   "family": "U",
+   "line": "L17",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S07",
+   "version": "U"
+  },
+  "L18|D|A1": {
+   "family": "A",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S10",
+   "version": "D"
+  },
+  "L18|D|A2": {
+   "family": "A",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S10",
+   "version": "D"
+  },
+  "L18|D|A3": {
+   "family": "A",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S10",
+   "version": "D"
+  },
+  "L18|D|M": {
+   "family": "M",
+   "line": "L18",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S10",
+   "version": "D"
+  },
+  "L18|D|N": {
+   "family": "N",
+   "line": "L18",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S10",
+   "version": "D"
+  },
+  "L18|S|C1": {
+   "family": "C",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|S|C2": {
+   "family": "C",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|S|C3": {
+   "family": "C",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|S|F": {
+   "family": "F",
+   "line": "L18",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|S|N": {
+   "family": "N",
+   "line": "L18",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|S|U1": {
+   "family": "U",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|S|U2": {
+   "family": "U",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|S|U3": {
+   "family": "U",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S10",
+   "version": "S"
+  },
+  "L18|U|C1": {
+   "family": "C",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|C2": {
+   "family": "C",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|C3": {
+   "family": "C",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|F": {
+   "family": "F",
+   "line": "L18",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|K": {
+   "family": "K",
+   "line": "L18",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|N": {
+   "family": "N",
+   "line": "L18",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|U1": {
+   "family": "U",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|U2": {
+   "family": "U",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S10",
+   "version": "U"
+  },
+  "L18|U|U3": {
+   "family": "U",
+   "line": "L18",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|D|A1": {
+   "family": "A",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S10",
+   "version": "D"
+  },
+  "L19|D|A2": {
+   "family": "A",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S10",
+   "version": "D"
+  },
+  "L19|D|A3": {
+   "family": "A",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S10",
+   "version": "D"
+  },
+  "L19|D|M": {
+   "family": "M",
+   "line": "L19",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S10",
+   "version": "D"
+  },
+  "L19|D|N": {
+   "family": "N",
+   "line": "L19",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S10",
+   "version": "D"
+  },
+  "L19|S|C1": {
+   "family": "C",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|S|C2": {
+   "family": "C",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|S|C3": {
+   "family": "C",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|S|F": {
+   "family": "F",
+   "line": "L19",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|S|N": {
+   "family": "N",
+   "line": "L19",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|S|U1": {
+   "family": "U",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|S|U2": {
+   "family": "U",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|S|U3": {
+   "family": "U",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S10",
+   "version": "S"
+  },
+  "L19|U|C1": {
+   "family": "C",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|C2": {
+   "family": "C",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|C3": {
+   "family": "C",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|F": {
+   "family": "F",
+   "line": "L19",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|K": {
+   "family": "K",
+   "line": "L19",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|N": {
+   "family": "N",
+   "line": "L19",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|U1": {
+   "family": "U",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|U2": {
+   "family": "U",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S10",
+   "version": "U"
+  },
+  "L19|U|U3": {
+   "family": "U",
+   "line": "L19",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S10",
+   "version": "U"
+  },
+  "L20|S|C1": {
+   "family": "C",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|S|C2": {
+   "family": "C",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|S|C3": {
+   "family": "C",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|S|F": {
+   "family": "F",
+   "line": "L20",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|S|N": {
+   "family": "N",
+   "line": "L20",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|S|U1": {
+   "family": "U",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|S|U2": {
+   "family": "U",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|S|U3": {
+   "family": "U",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S09",
+   "version": "S"
+  },
+  "L20|U|C1": {
+   "family": "C",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|C2": {
+   "family": "C",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|C3": {
+   "family": "C",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|F": {
+   "family": "F",
+   "line": "L20",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|K": {
+   "family": "K",
+   "line": "L20",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|N": {
+   "family": "N",
+   "line": "L20",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|U1": {
+   "family": "U",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|U2": {
+   "family": "U",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S09",
+   "version": "U"
+  },
+  "L20|U|U3": {
+   "family": "U",
+   "line": "L20",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S09",
+   "version": "U"
+  },
+  "L21|S|C1": {
+   "family": "C",
+   "line": "L21",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S09",
+   "version": "S"
+  },
+  "L21|S|C2": {
+   "family": "C",
+   "line": "L21",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S09",
+   "version": "S"
+  },
+  "L21|S|C3": {
+   "family": "C",
+   "line": "L21",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S09",
+   "version": "S"
+  },
+  "L21|S|F": {
+   "family": "F",
+   "line": "L21",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S09",
+   "version": "S"
+  },
+  "L21|S|N": {
+   "family": "N",
+   "line": "L21",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S09",
+   "version": "S"
+  },
+  "L21|S|U1": {
+   "family": "U",
+   "line": "L21",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S09",
+   "version": "S"
+  },
+  "L21|S|U2": {
+   "family": "U",
+   "line": "L21",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S09",
+   "version": "S"
+  },
+  "L21|S|U3": {
+   "family": "U",
+   "line": "L21",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S09",
+   "version": "S"
+  },
+  "L22|D|A1": {
+   "family": "A",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S08",
+   "version": "D"
+  },
+  "L22|D|A2": {
+   "family": "A",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S08",
+   "version": "D"
+  },
+  "L22|D|A3": {
+   "family": "A",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S08",
+   "version": "D"
+  },
+  "L22|D|M": {
+   "family": "M",
+   "line": "L22",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S08",
+   "version": "D"
+  },
+  "L22|D|N": {
+   "family": "N",
+   "line": "L22",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "D"
+  },
+  "L22|S|C1": {
+   "family": "C",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|S|C2": {
+   "family": "C",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|S|C3": {
+   "family": "C",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|S|F": {
+   "family": "F",
+   "line": "L22",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|S|N": {
+   "family": "N",
+   "line": "L22",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|S|U1": {
+   "family": "U",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|S|U2": {
+   "family": "U",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|S|U3": {
+   "family": "U",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L22|U|C1": {
+   "family": "C",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|C2": {
+   "family": "C",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|C3": {
+   "family": "C",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|F": {
+   "family": "F",
+   "line": "L22",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|K": {
+   "family": "K",
+   "line": "L22",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|N": {
+   "family": "N",
+   "line": "L22",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|U1": {
+   "family": "U",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|U2": {
+   "family": "U",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L22|U|U3": {
+   "family": "U",
+   "line": "L22",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|D|A1": {
+   "family": "A",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S08",
+   "version": "D"
+  },
+  "L23|D|A2": {
+   "family": "A",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S08",
+   "version": "D"
+  },
+  "L23|D|A3": {
+   "family": "A",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S08",
+   "version": "D"
+  },
+  "L23|D|M": {
+   "family": "M",
+   "line": "L23",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S08",
+   "version": "D"
+  },
+  "L23|D|N": {
+   "family": "N",
+   "line": "L23",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "D"
+  },
+  "L23|S|C1": {
+   "family": "C",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|S|C2": {
+   "family": "C",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|S|C3": {
+   "family": "C",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|S|F": {
+   "family": "F",
+   "line": "L23",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|S|N": {
+   "family": "N",
+   "line": "L23",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|S|U1": {
+   "family": "U",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|S|U2": {
+   "family": "U",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|S|U3": {
+   "family": "U",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L23|U|C1": {
+   "family": "C",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|C2": {
+   "family": "C",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|C3": {
+   "family": "C",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|F": {
+   "family": "F",
+   "line": "L23",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|K": {
+   "family": "K",
+   "line": "L23",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|N": {
+   "family": "N",
+   "line": "L23",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|U1": {
+   "family": "U",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|U2": {
+   "family": "U",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L23|U|U3": {
+   "family": "U",
+   "line": "L23",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|S|C1": {
+   "family": "C",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|S|C2": {
+   "family": "C",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|S|C3": {
+   "family": "C",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|S|F": {
+   "family": "F",
+   "line": "L24",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|S|N": {
+   "family": "N",
+   "line": "L24",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|S|U1": {
+   "family": "U",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|S|U2": {
+   "family": "U",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|S|U3": {
+   "family": "U",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L24|U|C1": {
+   "family": "C",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|C2": {
+   "family": "C",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|C3": {
+   "family": "C",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|F": {
+   "family": "F",
+   "line": "L24",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|K": {
+   "family": "K",
+   "line": "L24",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|N": {
+   "family": "N",
+   "line": "L24",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|U1": {
+   "family": "U",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|U2": {
+   "family": "U",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L24|U|U3": {
+   "family": "U",
+   "line": "L24",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|D|A1": {
+   "family": "A",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S08",
+   "version": "D"
+  },
+  "L25|D|A2": {
+   "family": "A",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S08",
+   "version": "D"
+  },
+  "L25|D|A3": {
+   "family": "A",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S08",
+   "version": "D"
+  },
+  "L25|D|M": {
+   "family": "M",
+   "line": "L25",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S08",
+   "version": "D"
+  },
+  "L25|D|N": {
+   "family": "N",
+   "line": "L25",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "D"
+  },
+  "L25|S|C1": {
+   "family": "C",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|S|C2": {
+   "family": "C",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|S|C3": {
+   "family": "C",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|S|F": {
+   "family": "F",
+   "line": "L25",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|S|N": {
+   "family": "N",
+   "line": "L25",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|S|U1": {
+   "family": "U",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|S|U2": {
+   "family": "U",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|S|U3": {
+   "family": "U",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L25|U|C1": {
+   "family": "C",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|C2": {
+   "family": "C",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|C3": {
+   "family": "C",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|F": {
+   "family": "F",
+   "line": "L25",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|K": {
+   "family": "K",
+   "line": "L25",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|N": {
+   "family": "N",
+   "line": "L25",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|U1": {
+   "family": "U",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|U2": {
+   "family": "U",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L25|U|U3": {
+   "family": "U",
+   "line": "L25",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|S|C1": {
+   "family": "C",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|S|C2": {
+   "family": "C",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|S|C3": {
+   "family": "C",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|S|F": {
+   "family": "F",
+   "line": "L26",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|S|N": {
+   "family": "N",
+   "line": "L26",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|S|U1": {
+   "family": "U",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|S|U2": {
+   "family": "U",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|S|U3": {
+   "family": "U",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L26|U|C1": {
+   "family": "C",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|C2": {
+   "family": "C",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|C3": {
+   "family": "C",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|F": {
+   "family": "F",
+   "line": "L26",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|K": {
+   "family": "K",
+   "line": "L26",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|N": {
+   "family": "N",
+   "line": "L26",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|U1": {
+   "family": "U",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|U2": {
+   "family": "U",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L26|U|U3": {
+   "family": "U",
+   "line": "L26",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|D|A1": {
+   "family": "A",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S08",
+   "version": "D"
+  },
+  "L27|D|A2": {
+   "family": "A",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S08",
+   "version": "D"
+  },
+  "L27|D|A3": {
+   "family": "A",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S08",
+   "version": "D"
+  },
+  "L27|D|M": {
+   "family": "M",
+   "line": "L27",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S08",
+   "version": "D"
+  },
+  "L27|D|N": {
+   "family": "N",
+   "line": "L27",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "D"
+  },
+  "L27|S|C1": {
+   "family": "C",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|S|C2": {
+   "family": "C",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|S|C3": {
+   "family": "C",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|S|F": {
+   "family": "F",
+   "line": "L27",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|S|N": {
+   "family": "N",
+   "line": "L27",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|S|U1": {
+   "family": "U",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|S|U2": {
+   "family": "U",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|S|U3": {
+   "family": "U",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L27|U|C1": {
+   "family": "C",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|C2": {
+   "family": "C",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|C3": {
+   "family": "C",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|F": {
+   "family": "F",
+   "line": "L27",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|K": {
+   "family": "K",
+   "line": "L27",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|N": {
+   "family": "N",
+   "line": "L27",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|U1": {
+   "family": "U",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|U2": {
+   "family": "U",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L27|U|U3": {
+   "family": "U",
+   "line": "L27",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|D|A1": {
+   "family": "A",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S08",
+   "version": "D"
+  },
+  "L28|D|A2": {
+   "family": "A",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S08",
+   "version": "D"
+  },
+  "L28|D|A3": {
+   "family": "A",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S08",
+   "version": "D"
+  },
+  "L28|D|M": {
+   "family": "M",
+   "line": "L28",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S08",
+   "version": "D"
+  },
+  "L28|D|N": {
+   "family": "N",
+   "line": "L28",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "D"
+  },
+  "L28|S|C1": {
+   "family": "C",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|S|C2": {
+   "family": "C",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|S|C3": {
+   "family": "C",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|S|F": {
+   "family": "F",
+   "line": "L28",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|S|N": {
+   "family": "N",
+   "line": "L28",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|S|U1": {
+   "family": "U",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|S|U2": {
+   "family": "U",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|S|U3": {
+   "family": "U",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L28|U|C1": {
+   "family": "C",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|C2": {
+   "family": "C",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|C3": {
+   "family": "C",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|F": {
+   "family": "F",
+   "line": "L28",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|K": {
+   "family": "K",
+   "line": "L28",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|N": {
+   "family": "N",
+   "line": "L28",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|U1": {
+   "family": "U",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|U2": {
+   "family": "U",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L28|U|U3": {
+   "family": "U",
+   "line": "L28",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|S|C1": {
+   "family": "C",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|S|C2": {
+   "family": "C",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|S|C3": {
+   "family": "C",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|S|F": {
+   "family": "F",
+   "line": "L29",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|S|N": {
+   "family": "N",
+   "line": "L29",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|S|U1": {
+   "family": "U",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|S|U2": {
+   "family": "U",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|S|U3": {
+   "family": "U",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L29|U|C1": {
+   "family": "C",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|C2": {
+   "family": "C",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|C3": {
+   "family": "C",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|F": {
+   "family": "F",
+   "line": "L29",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|K": {
+   "family": "K",
+   "line": "L29",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|N": {
+   "family": "N",
+   "line": "L29",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|U1": {
+   "family": "U",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|U2": {
+   "family": "U",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L29|U|U3": {
+   "family": "U",
+   "line": "L29",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|D|A1": {
+   "family": "A",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S08",
+   "version": "D"
+  },
+  "L30|D|A2": {
+   "family": "A",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S08",
+   "version": "D"
+  },
+  "L30|D|A3": {
+   "family": "A",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S08",
+   "version": "D"
+  },
+  "L30|D|M": {
+   "family": "M",
+   "line": "L30",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S08",
+   "version": "D"
+  },
+  "L30|D|N": {
+   "family": "N",
+   "line": "L30",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "D"
+  },
+  "L30|S|C1": {
+   "family": "C",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|S|C2": {
+   "family": "C",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|S|C3": {
+   "family": "C",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|S|F": {
+   "family": "F",
+   "line": "L30",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|S|N": {
+   "family": "N",
+   "line": "L30",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|S|U1": {
+   "family": "U",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|S|U2": {
+   "family": "U",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|S|U3": {
+   "family": "U",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "S"
+  },
+  "L30|U|C1": {
+   "family": "C",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|C2": {
+   "family": "C",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|C3": {
+   "family": "C",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|F": {
+   "family": "F",
+   "line": "L30",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|K": {
+   "family": "K",
+   "line": "L30",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|N": {
+   "family": "N",
+   "line": "L30",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|U1": {
+   "family": "U",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|U2": {
+   "family": "U",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S08",
+   "version": "U"
+  },
+  "L30|U|U3": {
+   "family": "U",
+   "line": "L30",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S08",
+   "version": "U"
+  },
+  "L31|D|A1": {
+   "family": "A",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S11",
+   "version": "D"
+  },
+  "L31|D|A2": {
+   "family": "A",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S11",
+   "version": "D"
+  },
+  "L31|D|A3": {
+   "family": "A",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S11",
+   "version": "D"
+  },
+  "L31|D|M": {
+   "family": "M",
+   "line": "L31",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S11",
+   "version": "D"
+  },
+  "L31|D|N": {
+   "family": "N",
+   "line": "L31",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S11",
+   "version": "D"
+  },
+  "L31|S|C1": {
+   "family": "C",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|S|C2": {
+   "family": "C",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|S|C3": {
+   "family": "C",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|S|F": {
+   "family": "F",
+   "line": "L31",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|S|N": {
+   "family": "N",
+   "line": "L31",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|S|U1": {
+   "family": "U",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|S|U2": {
+   "family": "U",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|S|U3": {
+   "family": "U",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S11",
+   "version": "S"
+  },
+  "L31|U|C1": {
+   "family": "C",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|C2": {
+   "family": "C",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|C3": {
+   "family": "C",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|F": {
+   "family": "F",
+   "line": "L31",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|K": {
+   "family": "K",
+   "line": "L31",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|N": {
+   "family": "N",
+   "line": "L31",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|U1": {
+   "family": "U",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|U2": {
+   "family": "U",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S11",
+   "version": "U"
+  },
+  "L31|U|U3": {
+   "family": "U",
+   "line": "L31",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|D|A1": {
+   "family": "A",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S11",
+   "version": "D"
+  },
+  "L32|D|A2": {
+   "family": "A",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S11",
+   "version": "D"
+  },
+  "L32|D|A3": {
+   "family": "A",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S11",
+   "version": "D"
+  },
+  "L32|D|M": {
+   "family": "M",
+   "line": "L32",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S11",
+   "version": "D"
+  },
+  "L32|D|N": {
+   "family": "N",
+   "line": "L32",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S11",
+   "version": "D"
+  },
+  "L32|S|C1": {
+   "family": "C",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|S|C2": {
+   "family": "C",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|S|C3": {
+   "family": "C",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|S|F": {
+   "family": "F",
+   "line": "L32",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|S|N": {
+   "family": "N",
+   "line": "L32",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|S|U1": {
+   "family": "U",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|S|U2": {
+   "family": "U",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|S|U3": {
+   "family": "U",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S11",
+   "version": "S"
+  },
+  "L32|U|C1": {
+   "family": "C",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|C2": {
+   "family": "C",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|C3": {
+   "family": "C",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|F": {
+   "family": "F",
+   "line": "L32",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|K": {
+   "family": "K",
+   "line": "L32",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|N": {
+   "family": "N",
+   "line": "L32",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|U1": {
+   "family": "U",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|U2": {
+   "family": "U",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S11",
+   "version": "U"
+  },
+  "L32|U|U3": {
+   "family": "U",
+   "line": "L32",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S11",
+   "version": "U"
+  },
+  "L33|D|A1": {
+   "family": "A",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S13",
+   "version": "D"
+  },
+  "L33|D|A2": {
+   "family": "A",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S13",
+   "version": "D"
+  },
+  "L33|D|A3": {
+   "family": "A",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S13",
+   "version": "D"
+  },
+  "L33|D|M": {
+   "family": "M",
+   "line": "L33",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S13",
+   "version": "D"
+  },
+  "L33|D|N": {
+   "family": "N",
+   "line": "L33",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S13",
+   "version": "D"
+  },
+  "L33|S|C1": {
+   "family": "C",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|S|C2": {
+   "family": "C",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|S|C3": {
+   "family": "C",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|S|F": {
+   "family": "F",
+   "line": "L33",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|S|N": {
+   "family": "N",
+   "line": "L33",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|S|U1": {
+   "family": "U",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|S|U2": {
+   "family": "U",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|S|U3": {
+   "family": "U",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S13",
+   "version": "S"
+  },
+  "L33|U|C1": {
+   "family": "C",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|C2": {
+   "family": "C",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|C3": {
+   "family": "C",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|F": {
+   "family": "F",
+   "line": "L33",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|K": {
+   "family": "K",
+   "line": "L33",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|N": {
+   "family": "N",
+   "line": "L33",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|U1": {
+   "family": "U",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|U2": {
+   "family": "U",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S13",
+   "version": "U"
+  },
+  "L33|U|U3": {
+   "family": "U",
+   "line": "L33",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S13",
+   "version": "U"
+  },
+  "L34|S|C1": {
+   "family": "C",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|S|C2": {
+   "family": "C",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|S|C3": {
+   "family": "C",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|S|F": {
+   "family": "F",
+   "line": "L34",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|S|N": {
+   "family": "N",
+   "line": "L34",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|S|U1": {
+   "family": "U",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|S|U2": {
+   "family": "U",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|S|U3": {
+   "family": "U",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L34|U|C1": {
+   "family": "C",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|C2": {
+   "family": "C",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|C3": {
+   "family": "C",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|F": {
+   "family": "F",
+   "line": "L34",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|K": {
+   "family": "K",
+   "line": "L34",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|N": {
+   "family": "N",
+   "line": "L34",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|U1": {
+   "family": "U",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|U2": {
+   "family": "U",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S12",
+   "version": "U"
+  },
+  "L34|U|U3": {
+   "family": "U",
+   "line": "L34",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|D|A1": {
+   "family": "A",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S12",
+   "version": "D"
+  },
+  "L35|D|A2": {
+   "family": "A",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S12",
+   "version": "D"
+  },
+  "L35|D|A3": {
+   "family": "A",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S12",
+   "version": "D"
+  },
+  "L35|D|M": {
+   "family": "M",
+   "line": "L35",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S12",
+   "version": "D"
+  },
+  "L35|D|N": {
+   "family": "N",
+   "line": "L35",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S12",
+   "version": "D"
+  },
+  "L35|S|C1": {
+   "family": "C",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|S|C2": {
+   "family": "C",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|S|C3": {
+   "family": "C",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|S|F": {
+   "family": "F",
+   "line": "L35",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|S|N": {
+   "family": "N",
+   "line": "L35",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|S|U1": {
+   "family": "U",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|S|U2": {
+   "family": "U",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|S|U3": {
+   "family": "U",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L35|U|C1": {
+   "family": "C",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|C2": {
+   "family": "C",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|C3": {
+   "family": "C",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|F": {
+   "family": "F",
+   "line": "L35",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|K": {
+   "family": "K",
+   "line": "L35",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|N": {
+   "family": "N",
+   "line": "L35",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|U1": {
+   "family": "U",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|U2": {
+   "family": "U",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S12",
+   "version": "U"
+  },
+  "L35|U|U3": {
+   "family": "U",
+   "line": "L35",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S12",
+   "version": "U"
+  },
+  "L36|D|A1": {
+   "family": "A",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S12",
+   "version": "D"
+  },
+  "L36|D|A2": {
+   "family": "A",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S12",
+   "version": "D"
+  },
+  "L36|D|A3": {
+   "family": "A",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S12",
+   "version": "D"
+  },
+  "L36|D|M": {
+   "family": "M",
+   "line": "L36",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S12",
+   "version": "D"
+  },
+  "L36|D|N": {
+   "family": "N",
+   "line": "L36",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S12",
+   "version": "D"
+  },
+  "L36|S|C1": {
+   "family": "C",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L36|S|C2": {
+   "family": "C",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L36|S|C3": {
+   "family": "C",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L36|S|F": {
+   "family": "F",
+   "line": "L36",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S12",
+   "version": "S"
+  },
+  "L36|S|N": {
+   "family": "N",
+   "line": "L36",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S12",
+   "version": "S"
+  },
+  "L36|S|U1": {
+   "family": "U",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S12",
+   "version": "S"
+  },
+  "L36|S|U2": {
+   "family": "U",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S12",
+   "version": "S"
+  },
+  "L36|S|U3": {
+   "family": "U",
+   "line": "L36",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S12",
+   "version": "S"
+  },
+  "L37|D|A1": {
+   "family": "A",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S14",
+   "version": "D"
+  },
+  "L37|D|A2": {
+   "family": "A",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S14",
+   "version": "D"
+  },
+  "L37|D|A3": {
+   "family": "A",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S14",
+   "version": "D"
+  },
+  "L37|D|M": {
+   "family": "M",
+   "line": "L37",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S14",
+   "version": "D"
+  },
+  "L37|D|N": {
+   "family": "N",
+   "line": "L37",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S14",
+   "version": "D"
+  },
+  "L37|S|C1": {
+   "family": "C",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|S|C2": {
+   "family": "C",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|S|C3": {
+   "family": "C",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|S|F": {
+   "family": "F",
+   "line": "L37",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|S|N": {
+   "family": "N",
+   "line": "L37",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|S|U1": {
+   "family": "U",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|S|U2": {
+   "family": "U",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|S|U3": {
+   "family": "U",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S14",
+   "version": "S"
+  },
+  "L37|U|C1": {
+   "family": "C",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|C2": {
+   "family": "C",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|C3": {
+   "family": "C",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|F": {
+   "family": "F",
+   "line": "L37",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|K": {
+   "family": "K",
+   "line": "L37",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|N": {
+   "family": "N",
+   "line": "L37",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|U1": {
+   "family": "U",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|U2": {
+   "family": "U",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S14",
+   "version": "U"
+  },
+  "L37|U|U3": {
+   "family": "U",
+   "line": "L37",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|D|A1": {
+   "family": "A",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S14",
+   "version": "D"
+  },
+  "L38|D|A2": {
+   "family": "A",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S14",
+   "version": "D"
+  },
+  "L38|D|A3": {
+   "family": "A",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S14",
+   "version": "D"
+  },
+  "L38|D|M": {
+   "family": "M",
+   "line": "L38",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S14",
+   "version": "D"
+  },
+  "L38|D|N": {
+   "family": "N",
+   "line": "L38",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S14",
+   "version": "D"
+  },
+  "L38|S|C1": {
+   "family": "C",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|S|C2": {
+   "family": "C",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|S|C3": {
+   "family": "C",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|S|F": {
+   "family": "F",
+   "line": "L38",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|S|N": {
+   "family": "N",
+   "line": "L38",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|S|U1": {
+   "family": "U",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|S|U2": {
+   "family": "U",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|S|U3": {
+   "family": "U",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S14",
+   "version": "S"
+  },
+  "L38|U|C1": {
+   "family": "C",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|C2": {
+   "family": "C",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|C3": {
+   "family": "C",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|F": {
+   "family": "F",
+   "line": "L38",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|K": {
+   "family": "K",
+   "line": "L38",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|N": {
+   "family": "N",
+   "line": "L38",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|U1": {
+   "family": "U",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|U2": {
+   "family": "U",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S14",
+   "version": "U"
+  },
+  "L38|U|U3": {
+   "family": "U",
+   "line": "L38",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S14",
+   "version": "U"
+  },
+  "L39|D|A1": {
+   "family": "A",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S15",
+   "version": "D"
+  },
+  "L39|D|A2": {
+   "family": "A",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S15",
+   "version": "D"
+  },
+  "L39|D|A3": {
+   "family": "A",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S15",
+   "version": "D"
+  },
+  "L39|D|M": {
+   "family": "M",
+   "line": "L39",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S15",
+   "version": "D"
+  },
+  "L39|D|N": {
+   "family": "N",
+   "line": "L39",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S15",
+   "version": "D"
+  },
+  "L39|S|C1": {
+   "family": "C",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|S|C2": {
+   "family": "C",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|S|C3": {
+   "family": "C",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|S|F": {
+   "family": "F",
+   "line": "L39",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|S|N": {
+   "family": "N",
+   "line": "L39",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|S|U1": {
+   "family": "U",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|S|U2": {
+   "family": "U",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|S|U3": {
+   "family": "U",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S15",
+   "version": "S"
+  },
+  "L39|U|C1": {
+   "family": "C",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|C2": {
+   "family": "C",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|C3": {
+   "family": "C",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|F": {
+   "family": "F",
+   "line": "L39",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|K": {
+   "family": "K",
+   "line": "L39",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|N": {
+   "family": "N",
+   "line": "L39",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|U1": {
+   "family": "U",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|U2": {
+   "family": "U",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S15",
+   "version": "U"
+  },
+  "L39|U|U3": {
+   "family": "U",
+   "line": "L39",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S15",
+   "version": "U"
+  },
+  "L40|D|A1": {
+   "family": "A",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S16",
+   "version": "D"
+  },
+  "L40|D|A2": {
+   "family": "A",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S16",
+   "version": "D"
+  },
+  "L40|D|A3": {
+   "family": "A",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S16",
+   "version": "D"
+  },
+  "L40|D|M": {
+   "family": "M",
+   "line": "L40",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S16",
+   "version": "D"
+  },
+  "L40|D|N": {
+   "family": "N",
+   "line": "L40",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S16",
+   "version": "D"
+  },
+  "L40|S|C1": {
+   "family": "C",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|S|C2": {
+   "family": "C",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|S|C3": {
+   "family": "C",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|S|F": {
+   "family": "F",
+   "line": "L40",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|S|N": {
+   "family": "N",
+   "line": "L40",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|S|U1": {
+   "family": "U",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|S|U2": {
+   "family": "U",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|S|U3": {
+   "family": "U",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S16",
+   "version": "S"
+  },
+  "L40|U|C1": {
+   "family": "C",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|C2": {
+   "family": "C",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|C3": {
+   "family": "C",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|F": {
+   "family": "F",
+   "line": "L40",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|K": {
+   "family": "K",
+   "line": "L40",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|N": {
+   "family": "N",
+   "line": "L40",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|U1": {
+   "family": "U",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|U2": {
+   "family": "U",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S16",
+   "version": "U"
+  },
+  "L40|U|U3": {
+   "family": "U",
+   "line": "L40",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S16",
+   "version": "U"
+  },
+  "L41|S|C1": {
+   "family": "C",
+   "line": "L41",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L41|S|C2": {
+   "family": "C",
+   "line": "L41",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L41|S|C3": {
+   "family": "C",
+   "line": "L41",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L41|S|F": {
+   "family": "F",
+   "line": "L41",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S20",
+   "version": "S"
+  },
+  "L41|S|N": {
+   "family": "N",
+   "line": "L41",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L41|S|U1": {
+   "family": "U",
+   "line": "L41",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L41|S|U2": {
+   "family": "U",
+   "line": "L41",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L41|S|U3": {
+   "family": "U",
+   "line": "L41",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|C1": {
+   "family": "C",
+   "line": "L42",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|C2": {
+   "family": "C",
+   "line": "L42",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|C3": {
+   "family": "C",
+   "line": "L42",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|F": {
+   "family": "F",
+   "line": "L42",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|N": {
+   "family": "N",
+   "line": "L42",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|U1": {
+   "family": "U",
+   "line": "L42",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|U2": {
+   "family": "U",
+   "line": "L42",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L42|S|U3": {
+   "family": "U",
+   "line": "L42",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|C1": {
+   "family": "C",
+   "line": "L43",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|C2": {
+   "family": "C",
+   "line": "L43",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|C3": {
+   "family": "C",
+   "line": "L43",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|F": {
+   "family": "F",
+   "line": "L43",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|N": {
+   "family": "N",
+   "line": "L43",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|U1": {
+   "family": "U",
+   "line": "L43",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|U2": {
+   "family": "U",
+   "line": "L43",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L43|S|U3": {
+   "family": "U",
+   "line": "L43",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|C1": {
+   "family": "C",
+   "line": "L44",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|C2": {
+   "family": "C",
+   "line": "L44",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|C3": {
+   "family": "C",
+   "line": "L44",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|F": {
+   "family": "F",
+   "line": "L44",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|N": {
+   "family": "N",
+   "line": "L44",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|U1": {
+   "family": "U",
+   "line": "L44",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|U2": {
+   "family": "U",
+   "line": "L44",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S20",
+   "version": "S"
+  },
+  "L44|S|U3": {
+   "family": "U",
+   "line": "L44",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S20",
+   "version": "S"
+  },
+  "L45|S|C1": {
+   "family": "C",
+   "line": "L45",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L45|S|C2": {
+   "family": "C",
+   "line": "L45",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L45|S|C3": {
+   "family": "C",
+   "line": "L45",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L45|S|F": {
+   "family": "F",
+   "line": "L45",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S18",
+   "version": "S"
+  },
+  "L45|S|N": {
+   "family": "N",
+   "line": "L45",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S18",
+   "version": "S"
+  },
+  "L45|S|U1": {
+   "family": "U",
+   "line": "L45",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L45|S|U2": {
+   "family": "U",
+   "line": "L45",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L45|S|U3": {
+   "family": "U",
+   "line": "L45",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|D|A1": {
+   "family": "A",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S18",
+   "version": "D"
+  },
+  "L46|D|A2": {
+   "family": "A",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S18",
+   "version": "D"
+  },
+  "L46|D|A3": {
+   "family": "A",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S18",
+   "version": "D"
+  },
+  "L46|D|M": {
+   "family": "M",
+   "line": "L46",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S18",
+   "version": "D"
+  },
+  "L46|D|N": {
+   "family": "N",
+   "line": "L46",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S18",
+   "version": "D"
+  },
+  "L46|S|C1": {
+   "family": "C",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|S|C2": {
+   "family": "C",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|S|C3": {
+   "family": "C",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|S|F": {
+   "family": "F",
+   "line": "L46",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|S|N": {
+   "family": "N",
+   "line": "L46",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|S|U1": {
+   "family": "U",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|S|U2": {
+   "family": "U",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L46|S|U3": {
+   "family": "U",
+   "line": "L46",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|C1": {
+   "family": "C",
+   "line": "L47",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|C2": {
+   "family": "C",
+   "line": "L47",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|C3": {
+   "family": "C",
+   "line": "L47",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|F": {
+   "family": "F",
+   "line": "L47",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|N": {
+   "family": "N",
+   "line": "L47",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|U1": {
+   "family": "U",
+   "line": "L47",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|U2": {
+   "family": "U",
+   "line": "L47",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S18",
+   "version": "S"
+  },
+  "L47|S|U3": {
+   "family": "U",
+   "line": "L47",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S18",
+   "version": "S"
+  },
+  "L48|D|A1": {
+   "family": "A",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S17",
+   "version": "D"
+  },
+  "L48|D|A2": {
+   "family": "A",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S17",
+   "version": "D"
+  },
+  "L48|D|A3": {
+   "family": "A",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S17",
+   "version": "D"
+  },
+  "L48|D|M": {
+   "family": "M",
+   "line": "L48",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S17",
+   "version": "D"
+  },
+  "L48|D|N": {
+   "family": "N",
+   "line": "L48",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S17",
+   "version": "D"
+  },
+  "L48|S|C1": {
+   "family": "C",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S17",
+   "version": "S"
+  },
+  "L48|S|C2": {
+   "family": "C",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S17",
+   "version": "S"
+  },
+  "L48|S|C3": {
+   "family": "C",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S17",
+   "version": "S"
+  },
+  "L48|S|F": {
+   "family": "F",
+   "line": "L48",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S17",
+   "version": "S"
+  },
+  "L48|S|N": {
+   "family": "N",
+   "line": "L48",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S17",
+   "version": "S"
+  },
+  "L48|S|U1": {
+   "family": "U",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S17",
+   "version": "S"
+  },
+  "L48|S|U2": {
+   "family": "U",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S17",
+   "version": "S"
+  },
+  "L48|S|U3": {
+   "family": "U",
+   "line": "L48",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S17",
+   "version": "S"
+  },
+  "L49|D|A1": {
+   "family": "A",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S19",
+   "version": "D"
+  },
+  "L49|D|A2": {
+   "family": "A",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S19",
+   "version": "D"
+  },
+  "L49|D|A3": {
+   "family": "A",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S19",
+   "version": "D"
+  },
+  "L49|D|M": {
+   "family": "M",
+   "line": "L49",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S19",
+   "version": "D"
+  },
+  "L49|D|N": {
+   "family": "N",
+   "line": "L49",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S19",
+   "version": "D"
+  },
+  "L49|S|C1": {
+   "family": "C",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|S|C2": {
+   "family": "C",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|S|C3": {
+   "family": "C",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|S|F": {
+   "family": "F",
+   "line": "L49",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|S|N": {
+   "family": "N",
+   "line": "L49",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|S|U1": {
+   "family": "U",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|S|U2": {
+   "family": "U",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|S|U3": {
+   "family": "U",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S19",
+   "version": "S"
+  },
+  "L49|U|C1": {
+   "family": "C",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|C2": {
+   "family": "C",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|C3": {
+   "family": "C",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|F": {
+   "family": "F",
+   "line": "L49",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|K": {
+   "family": "K",
+   "line": "L49",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|N": {
+   "family": "N",
+   "line": "L49",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|U1": {
+   "family": "U",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|U2": {
+   "family": "U",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S19",
+   "version": "U"
+  },
+  "L49|U|U3": {
+   "family": "U",
+   "line": "L49",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|D|A1": {
+   "family": "A",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "A1",
+   "source": "S19",
+   "version": "D"
+  },
+  "L50|D|A2": {
+   "family": "A",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "A2",
+   "source": "S19",
+   "version": "D"
+  },
+  "L50|D|A3": {
+   "family": "A",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "A3",
+   "source": "S19",
+   "version": "D"
+  },
+  "L50|D|M": {
+   "family": "M",
+   "line": "L50",
+   "reps": 5,
+   "sentence": "M",
+   "source": "S19",
+   "version": "D"
+  },
+  "L50|D|N": {
+   "family": "N",
+   "line": "L50",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S19",
+   "version": "D"
+  },
+  "L50|S|C1": {
+   "family": "C",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|S|C2": {
+   "family": "C",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|S|C3": {
+   "family": "C",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|S|F": {
+   "family": "F",
+   "line": "L50",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|S|N": {
+   "family": "N",
+   "line": "L50",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|S|U1": {
+   "family": "U",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|S|U2": {
+   "family": "U",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|S|U3": {
+   "family": "U",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S19",
+   "version": "S"
+  },
+  "L50|U|C1": {
+   "family": "C",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "C1",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|C2": {
+   "family": "C",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "C2",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|C3": {
+   "family": "C",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "C3",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|F": {
+   "family": "F",
+   "line": "L50",
+   "reps": 5,
+   "sentence": "F",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|K": {
+   "family": "K",
+   "line": "L50",
+   "reps": 5,
+   "sentence": "K",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|N": {
+   "family": "N",
+   "line": "L50",
+   "reps": 10,
+   "sentence": "N",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|U1": {
+   "family": "U",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "U1",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|U2": {
+   "family": "U",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "U2",
+   "source": "S19",
+   "version": "U"
+  },
+  "L50|U|U3": {
+   "family": "U",
+   "line": "L50",
+   "reps": 3,
+   "sentence": "U3",
+   "source": "S19",
+   "version": "U"
+  }
+ },
+ "what": "Every cell of the census without its request: anonymized line and source; version (U: the line names no item; S: it names the item; D: the name of the item is deleted); sentence (N: none; K, F, U1-U3, C1-C3, M, A1-A3: the reviewer's sentences of the census design, family = the first letter); reps, the planned calls per model."
+}

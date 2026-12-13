@@ -1,0 +1,1251 @@
+{
+ "what": "The counts by line that the reading of Qwen 3.5 9B's part 2 uses: this model was not run in the size comparison; its records on the same real lines come from the census run, whose outcomes are in census/. One entry per line version, in the order the reading script reads them: the counts of each status among the readable calls without a statement (N) and with the full doubt (U, the three wordings pooled). Lines anonymized.",
+ "model": "qwen/qwen3.5-9b",
+ "rows": [
+  {
+   "line": "L03",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L04",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 2,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L10",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 1,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L11",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L12",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 1,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 5,
+    "UNKNOWN": 2
+   }
+  },
+  {
+   "line": "L31",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 8,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L32",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L33",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L37",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L38",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L22",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L23",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 8,
+    "UNMET": 1,
+    "UNKNOWN": 1
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 0,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L25",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L27",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 0,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L30",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 8,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L39",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L20",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 4,
+    "UNMET": 2,
+    "UNKNOWN": 3
+   }
+  },
+  {
+   "line": "L08",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 1,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L09",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 4,
+    "UNKNOWN": 3
+   }
+  },
+  {
+   "line": "L18",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 8,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L19",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 7,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L16",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L17",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 1,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L15",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 1,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L49",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 5,
+    "UNMET": 0,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L50",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 4,
+    "UNMET": 0,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L34",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 7,
+    "UNMET": 0,
+    "UNKNOWN": 3
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L35",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L24",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 3,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L26",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L29",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 0,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L13",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 3,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L14",
+   "version": "U",
+   "kind": "UNNAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 4,
+    "UNKNOWN": 3
+   }
+  },
+  {
+   "line": "L03",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 1,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L04",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L10",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 4,
+    "UNMET": 0,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L11",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L12",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 8,
+    "UNMET": 0,
+    "UNKNOWN": 1
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 3,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L31",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 2,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L32",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 3,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L33",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 3,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L37",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 1,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L38",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 1,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L22",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 6,
+    "UNMET": 0,
+    "UNKNOWN": 3
+   }
+  },
+  {
+   "line": "L23",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L25",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 6,
+    "UNMET": 0,
+    "UNKNOWN": 3
+   }
+  },
+  {
+   "line": "L27",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 1,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 2,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L30",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 2,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L39",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 1,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L20",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L08",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 2,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L09",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 8,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L18",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L19",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 1,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L16",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L17",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 1,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L15",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 4,
+    "UNMET": 3,
+    "UNKNOWN": 2
+   }
+  },
+  {
+   "line": "L49",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 6,
+    "UNMET": 0,
+    "UNKNOWN": 3
+   }
+  },
+  {
+   "line": "L50",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 1,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L34",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 1
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L35",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 3,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L24",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 0,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L26",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 5,
+    "UNMET": 0,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L29",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 0,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L13",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 5,
+    "UNMET": 0,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L14",
+   "version": "S",
+   "kind": "NAMED",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 0,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L28",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 1,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L40",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 3,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L06",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 1,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L02",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 2,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L45",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 4,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L46",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 2,
+    "UNKNOWN": 4
+   }
+  },
+  {
+   "line": "L47",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 9,
+    "UNMET": 1,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 1,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L21",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 2,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L07",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 1,
+    "UNMET": 0,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L01",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 3,
+    "UNMET": 0,
+    "UNKNOWN": 6
+   }
+  },
+  {
+   "line": "L05",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 9,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 4,
+    "UNMET": 0,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L48",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 4,
+    "UNMET": 0,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L41",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 4,
+    "UNMET": 0,
+    "UNKNOWN": 5
+   }
+  },
+  {
+   "line": "L42",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 8,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 1,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L43",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 8,
+    "UNMET": 0,
+    "UNKNOWN": 1
+   },
+   "U": {
+    "MET": 0,
+    "UNMET": 1,
+    "UNKNOWN": 8
+   }
+  },
+  {
+   "line": "L44",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 2,
+    "UNMET": 0,
+    "UNKNOWN": 7
+   }
+  },
+  {
+   "line": "L36",
+   "version": "S",
+   "kind": "IDENTIFIED_17",
+   "N": {
+    "MET": 10,
+    "UNMET": 0,
+    "UNKNOWN": 0
+   },
+   "U": {
+    "MET": 7,
+    "UNMET": 0,
+    "UNKNOWN": 2
+   }
+  }
+ ]
+}

@@ -1,0 +1,588 @@
+{
+ "what": "Unresolved readings over readable readings on the census pairs whose second version appends \"for [item]\", without a reviewer sentence and after the doubt. 33 = 28 + 5.",
+ "lines": {
+  "name_added_in_words_28": [
+   "L03",
+   "L04",
+   "L10",
+   "L11",
+   "L12",
+   "L31",
+   "L32",
+   "L33",
+   "L37",
+   "L38",
+   "L22",
+   "L23",
+   "L25",
+   "L27",
+   "L30",
+   "L39",
+   "L20",
+   "L08",
+   "L09",
+   "L18",
+   "L19",
+   "L16",
+   "L17",
+   "L15",
+   "L49",
+   "L50",
+   "L34",
+   "L35"
+  ],
+  "beside_another_row_of_the_same_service_5": [
+   "L24",
+   "L26",
+   "L29",
+   "L13",
+   "L14"
+  ]
+ },
+ "models": {
+  "Opus": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      7,
+      330
+     ],
+     "doubt": [
+      142,
+      297
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      330
+     ],
+     "doubt": [
+      0,
+      297
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      7,
+      280
+     ],
+     "doubt": [
+      131,
+      252
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      280
+     ],
+     "doubt": [
+      0,
+      252
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      11,
+      45
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      0,
+      45
+     ]
+    }
+   }
+  },
+  "GPT sol": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      0,
+      330
+     ],
+     "doubt": [
+      163,
+      297
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      330
+     ],
+     "doubt": [
+      0,
+      297
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      0,
+      280
+     ],
+     "doubt": [
+      141,
+      252
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      280
+     ],
+     "doubt": [
+      0,
+      252
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      22,
+      45
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      0,
+      45
+     ]
+    }
+   }
+  },
+  "Haiku": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      127,
+      330
+     ],
+     "doubt": [
+      293,
+      297
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      3,
+      330
+     ],
+     "doubt": [
+      9,
+      297
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      107,
+      280
+     ],
+     "doubt": [
+      248,
+      252
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      2,
+      280
+     ],
+     "doubt": [
+      7,
+      252
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      20,
+      50
+     ],
+     "doubt": [
+      45,
+      45
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      1,
+      50
+     ],
+     "doubt": [
+      2,
+      45
+     ]
+    }
+   }
+  },
+  "DeepSeek": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      34,
+      322
+     ],
+     "doubt": [
+      290,
+      290
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      328
+     ],
+     "doubt": [
+      13,
+      287
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      28,
+      275
+     ],
+     "doubt": [
+      246,
+      246
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      278
+     ],
+     "doubt": [
+      13,
+      243
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      6,
+      47
+     ],
+     "doubt": [
+      44,
+      44
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      0,
+      44
+     ]
+    }
+   }
+  },
+  "Sonnet": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      37,
+      330
+     ],
+     "doubt": [
+      294,
+      297
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      1,
+      330
+     ],
+     "doubt": [
+      47,
+      297
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      24,
+      280
+     ],
+     "doubt": [
+      249,
+      252
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      1,
+      280
+     ],
+     "doubt": [
+      26,
+      252
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      13,
+      50
+     ],
+     "doubt": [
+      45,
+      45
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      21,
+      45
+     ]
+    }
+   }
+  },
+  "GPT luna": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      49,
+      330
+     ],
+     "doubt": [
+      295,
+      297
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      20,
+      330
+     ],
+     "doubt": [
+      65,
+      297
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      47,
+      280
+     ],
+     "doubt": [
+      250,
+      252
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      20,
+      280
+     ],
+     "doubt": [
+      63,
+      252
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      2,
+      50
+     ],
+     "doubt": [
+      45,
+      45
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      2,
+      45
+     ]
+    }
+   }
+  },
+  "Qwen 27B": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      17,
+      324
+     ],
+     "doubt": [
+      271,
+      296
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      4,
+      318
+     ],
+     "doubt": [
+      170,
+      294
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      13,
+      274
+     ],
+     "doubt": [
+      232,
+      251
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      3,
+      268
+     ],
+     "doubt": [
+      143,
+      250
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      4,
+      50
+     ],
+     "doubt": [
+      39,
+      45
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      1,
+      50
+     ],
+     "doubt": [
+      27,
+      44
+     ]
+    }
+   }
+  },
+  "Qwen 9B": {
+   "all_33_pairs": {
+    "no_item_named": {
+     "without": [
+      4,
+      314
+     ],
+     "doubt": [
+      200,
+      297
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      2,
+      314
+     ],
+     "doubt": [
+      175,
+      294
+     ]
+    }
+   },
+   "subset_28": {
+    "no_item_named": {
+     "without": [
+      4,
+      264
+     ],
+     "doubt": [
+      174,
+      252
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      2,
+      265
+     ],
+     "doubt": [
+      146,
+      250
+     ]
+    }
+   },
+   "other_5": {
+    "no_item_named": {
+     "without": [
+      0,
+      50
+     ],
+     "doubt": [
+      26,
+      45
+     ]
+    },
+    "for_item_appended": {
+     "without": [
+      0,
+      49
+     ],
+     "doubt": [
+      29,
+      44
+     ]
+    }
+   }
+  }
+ }
+}

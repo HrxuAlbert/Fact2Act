@@ -1,0 +1,29 @@
+{
+ "excluded": [
+  {
+   "entry": "package",
+   "reason": "the folder of the run package on the machine that ran the study"
+  },
+  {
+   "entry": "data_label",
+   "reason": "the label that marks the run's call records as model outputs rather than a rehearsal; the call records that carry it are not released"
+  },
+  {
+   "entry": "script_sha256",
+   "reason": "a digest of the working file of the reading script; the header of analysis/study6_rules.py gives the digest of the file it was copied from"
+  },
+  {
+   "entry": "meaning",
+   "reason": "not in English"
+  },
+  {
+   "entry": "routes/*/status",
+   "reason": "whether every call record of the model carries the label of model outputs; the call records are not released"
+  },
+  {
+   "entry": "routes/*/returned_models",
+   "reason": "counts every response received, including responses that a call did not use, by the model name in the provider's raw response; neither is released (the builder checked that every released response names its model)"
+  }
+ ],
+ "identifiers": "Keys under by_config are anonymized configuration identifiers (K1 to K5, in the order in which the run package lists the configurations); no value is changed."
+}

@@ -1,0 +1,405 @@
+{
+ "what": "One row per line of the quotation census, in the order of the census (the order in which the reading of record lists and resamples them): the anonymized line and source; classification (UNSTATED: the service line names no item; STATED: it names the item; TERM_IN_DEVICE_LINE: the item's term stands in the line of the device); pair (whether the line has an unnamed and a named version); edit_direction (add_designation or delete_designation: how the other version of a pair was made; null for a line without a pair); segment_rows (whether the census file lists segment rows for the line; only this truth value is read). No text of a line is released.",
+ "lines": [
+  {
+   "line": "L03",
+   "source": "S02",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L04",
+   "source": "S02",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L05",
+   "source": "S02",
+   "classification": "TERM_IN_DEVICE_LINE",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L10",
+   "source": "S05",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L11",
+   "source": "S05",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L12",
+   "source": "S05",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L31",
+   "source": "S11",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L32",
+   "source": "S11",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L33",
+   "source": "S13",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L37",
+   "source": "S14",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L38",
+   "source": "S14",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L48",
+   "source": "S17",
+   "classification": "TERM_IN_DEVICE_LINE",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L45",
+   "source": "S18",
+   "classification": "STATED",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L46",
+   "source": "S18",
+   "classification": "STATED",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L47",
+   "source": "S18",
+   "classification": "STATED",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L22",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L23",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L24",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": true
+  },
+  {
+   "line": "L25",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L26",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": true
+  },
+  {
+   "line": "L27",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L28",
+   "source": "S08",
+   "classification": "STATED",
+   "pair": true,
+   "edit_direction": "delete_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L29",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": true
+  },
+  {
+   "line": "L30",
+   "source": "S08",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L39",
+   "source": "S15",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L20",
+   "source": "S09",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L21",
+   "source": "S09",
+   "classification": "STATED",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L40",
+   "source": "S16",
+   "classification": "STATED",
+   "pair": true,
+   "edit_direction": "delete_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L06",
+   "source": "S03",
+   "classification": "STATED",
+   "pair": true,
+   "edit_direction": "delete_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L07",
+   "source": "S03",
+   "classification": "STATED",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L08",
+   "source": "S04",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L09",
+   "source": "S04",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L18",
+   "source": "S10",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L19",
+   "source": "S10",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L16",
+   "source": "S07",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L17",
+   "source": "S07",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L13",
+   "source": "S06",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": true
+  },
+  {
+   "line": "L14",
+   "source": "S06",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": true
+  },
+  {
+   "line": "L15",
+   "source": "S06",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L41",
+   "source": "S20",
+   "classification": "TERM_IN_DEVICE_LINE",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L42",
+   "source": "S20",
+   "classification": "TERM_IN_DEVICE_LINE",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L43",
+   "source": "S20",
+   "classification": "TERM_IN_DEVICE_LINE",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L44",
+   "source": "S20",
+   "classification": "TERM_IN_DEVICE_LINE",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L01",
+   "source": "S01",
+   "classification": "STATED",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  },
+  {
+   "line": "L02",
+   "source": "S01",
+   "classification": "STATED",
+   "pair": true,
+   "edit_direction": "delete_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L49",
+   "source": "S19",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L50",
+   "source": "S19",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L34",
+   "source": "S12",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L35",
+   "source": "S12",
+   "classification": "UNSTATED",
+   "pair": true,
+   "edit_direction": "add_designation",
+   "segment_rows": false
+  },
+  {
+   "line": "L36",
+   "source": "S12",
+   "classification": "TERM_IN_DEVICE_LINE",
+   "pair": false,
+   "edit_direction": null,
+   "segment_rows": false
+  }
+ ]
+}

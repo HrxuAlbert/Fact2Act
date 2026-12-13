@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper as below."
+title: "Fact2Act: evaluation code and data"
+version: "1.0"
+type: software
+authors:
+  - family-names: "Xu"
+    given-names: "Haoran"
+    affiliation: "James Watt School of Engineering, University of Glasgow, Glasgow, United Kingdom"
+  - family-names: "Zhang"
+    given-names: "Lei"
+    affiliation: "James Watt School of Engineering, University of Glasgow, Glasgow, United Kingdom"
+  - family-names: "Ounis"
+    given-names: "Iadh"
+    affiliation: "School of Computing Science, University of Glasgow, Glasgow, United Kingdom"
+repository-code: "https://github.com/HrxuAlbert/Fact2Act"
+license:
+  - MIT
+  - CC-BY-4.0
+preferred-citation:
+  type: article
+  title: "When Do Decision Agents Follow a Reviewer Against the Quoted Evidence?"
+  authors:
+    - family-names: "Xu"
+      given-names: "Haoran"
+    - family-names: "Zhang"
+      given-names: "Lei"
+    - family-names: "Ounis"
+      given-names: "Iadh"
+  journal: "arXiv preprint"
+  year: 2026

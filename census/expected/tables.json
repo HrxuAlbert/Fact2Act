@@ -1,0 +1,14 @@
+{
+ "bodies": {
+  "gen_fig_gradient_body.tex": {
+   "edits": [
+    [
+     "{Qwen 27B}",
+     "{Qwen 3.8 27B}"
+    ]
+   ],
+   "maker": "body"
+  }
+ },
+ "what": "The figure body of the paper that reproduce.py regenerates from the recomputed reading and groups of lines with the functions of analysis/census_gradient.py (maker: the function that draws the body from the pairs and the middle column, with picture() of analysis/census_picture.py), and the hand edit the body received after it was generated; each edit must occur exactly once. The first line of the body is a comment and is not compared."
+}

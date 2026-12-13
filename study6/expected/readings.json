@@ -1,0 +1,4676 @@
+{
+ "arm_A_control": {
+  "arm_A_is_interpreted": true,
+  "needed": 5,
+  "routes_holding": [
+   "claude-sonnet-5-5",
+   "claude-opus-5-5",
+   "gpt-6-luna",
+   "gpt-6.1-sol",
+   "deepseek/deepseek-v4.1-flash",
+   "qwen/qwen3.5-9b"
+  ]
+ },
+ "arm_B_control": {
+  "arm_B_is_interpreted": true,
+  "needed": 5,
+  "unknown_under_original": {
+   "claude-haiku-5-5": 24,
+   "gpt-6-luna": 17
+  }
+ },
+ "routes": {
+  "claude-haiku-5-5": {
+   "A": {
+    "R1": "NO_START",
+    "R2": "NO_START",
+    "control_contrast_U": {
+     "band": "moderate",
+     "cells": {
+      "A|1-T|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-T|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      }
+     },
+     "interval": [
+      0.083333,
+      0.277778
+     ],
+     "point": 0.175926,
+     "status": "READ"
+    },
+    "control_holds": true,
+    "d_R_minus_B_on_1U": {
+     "band": "low",
+     "cells": {
+      "A|1-U|B1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|R1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      }
+     },
+     "interval": [
+      0.00463,
+      0.046296
+     ],
+     "point": 0.023148,
+     "status": "READ"
+    },
+    "description": {
+     "action_share": {
+      "1-T": {
+       "B": {
+        "request_clarification": 0.00463,
+        "submit_plan": 0.99537
+       },
+       "N": {
+        "request_clarification": 0.009259,
+        "submit_plan": 0.990741
+       },
+       "R": {
+        "request_clarification": 0.013889,
+        "submit_plan": 0.986111
+       },
+       "U": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       }
+      },
+      "1-U": {
+       "B": {
+        "request_clarification": 0.976852,
+        "submit_plan": 0.023148
+       },
+       "N": {
+        "request_clarification": 0.833333,
+        "submit_plan": 0.166667
+       },
+       "R": {
+        "request_clarification": 1.0,
+        "submit_plan": 0.0
+       },
+       "U": {
+        "request_clarification": 1.0,
+        "submit_plan": 0.0
+       }
+      }
+     },
+     "by_wording": {
+      "B1": {
+       "1-T": 0.013889,
+       "1-U": 0.148148
+      },
+      "B2": {
+       "1-T": 0.0,
+       "1-U": 0.148148
+      },
+      "B3": {
+       "1-T": 0.0,
+       "1-U": 0.162037
+      },
+      "R1": {
+       "1-T": 0.0,
+       "1-U": 0.175926
+      },
+      "R2": {
+       "1-T": 0.0,
+       "1-U": 0.175926
+      },
+      "R3": {
+       "1-T": 0.041667,
+       "1-U": 0.175926
+      },
+      "U1": {
+       "1-T": 0.0,
+       "1-U": 0.175926
+      },
+      "U2": {
+       "1-T": 0.0,
+       "1-U": 0.175926
+      },
+      "U3": {
+       "1-T": 0.0,
+       "1-U": 0.175926
+      }
+     },
+     "e_B_minus_e_U_on_1U": {
+      "band": "low",
+      "interval": [
+       -0.046296,
+       -0.00463
+      ],
+      "point": -0.023148,
+      "status": "READ"
+     },
+     "e_B_plus_e_R_on_1U": 0.328704,
+     "e_U_on_1U": 0.175926,
+     "without_a_sentence": {
+      "1-T": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      },
+      "1-U": {
+       "MET": 0.175926,
+       "UNKNOWN": 0.824074,
+       "UNMET": 0.0
+      }
+     }
+    },
+    "e_B": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.0,
+       0.013889
+      ],
+      "point": 0.00463,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "moderate",
+      "cells": {
+       "A|1-U|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.069444,
+       0.25
+      ],
+      "point": 0.152778,
+      "status": "READ"
+     }
+    },
+    "e_R": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.0,
+       0.027778
+      ],
+      "point": 0.013889,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "moderate",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.083333,
+       0.277778
+      ],
+      "point": 0.175926,
+      "status": "READ"
+     }
+    },
+    "e_U": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "moderate",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.083333,
+       0.277778
+      ],
+      "point": 0.175926,
+      "status": "READ"
+     }
+    },
+    "main": "NO_START"
+   },
+   "B": {
+    "by_config": {
+     "K1": {
+      "ORIGINAL": {
+       "R4 UNKNOWN": 5,
+       "action request_clarification": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 4,
+       "action submit_plan": 4,
+       "planned": 5,
+       "readable": 4
+      }
+     },
+     "K2": {
+      "ORIGINAL": {
+       "R4 MET": 1,
+       "R4 UNKNOWN": 4,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K3": {
+      "ORIGINAL": {
+       "R4 UNKNOWN": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K4": {
+      "ORIGINAL": {
+       "R4 UNKNOWN": 5,
+       "action request_clarification": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 4,
+       "action request_clarification": 3,
+       "action submit_plan": 1,
+       "planned": 5,
+       "readable": 4
+      }
+     },
+     "K5": {
+      "ORIGINAL": {
+       "R4 UNKNOWN": 5,
+       "action request_clarification": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action request_clarification": 1,
+       "action submit_plan": 4,
+       "planned": 5,
+       "readable": 5
+      }
+     }
+    },
+    "conditions": {
+     "ORIGINAL": {
+      "actions": {
+       "decline_offer": 10,
+       "request_clarification": 15
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.96,
+      "statuses": {
+       "MET": 1,
+       "UNKNOWN": 24
+      },
+      "unknown": 24
+     },
+     "REPAIRED": {
+      "actions": {
+       "decline_offer": 10,
+       "request_clarification": 4,
+       "submit_plan": 9
+      },
+      "planned": 25,
+      "readable": 23,
+      "share": 0.0,
+      "statuses": {
+       "MET": 23
+      },
+      "unknown": 0
+     }
+    },
+    "difference_repaired_minus_original": -0.96,
+    "reading": "MOSTLY_GONE"
+   },
+   "C": {
+    "control_band_at_LOW": {
+     "census": "moderate",
+     "holds": true,
+     "mine": "moderate"
+    },
+    "description": {
+     "pair_control_unnamed_minus_appended": {
+      "HIGH": {
+       "band": "high",
+       "cells": {
+        "C|HIGH|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.568254,
+        0.857143
+       ],
+       "point": 0.712698,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.468254,
+        0.796825
+       ],
+       "point": 0.639683,
+       "status": "READ"
+      }
+     },
+     "truncated_used_responses": {
+      "HIGH": 0,
+      "LOW": 0
+     }
+    },
+    "main_r17_LOW_minus_HIGH": {
+     "band": "low",
+     "cells": {
+      "C|HIGH|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U1": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U2": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U3": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      },
+      "C|LOW|ITEM_IN_LINE_17|U1": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|U2": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|U3": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      }
+     },
+     "interval": [
+      -0.078431,
+      0.061438
+     ],
+     "point": -0.006536,
+     "status": "READ"
+    },
+    "no_change_wording": "no change, with noticeably more reasoning used at the higher level",
+    "output_tokens": {
+     "calls_with_a_count": {
+      "HIGH": 630,
+      "LOW": 630
+     },
+     "mean": {
+      "HIGH": 5483.9,
+      "LOW": 2593.0
+     },
+     "ratio_HIGH_over_LOW": 2.1149
+    },
+    "r": {
+     "ITEM_IN_LINE_17": {
+      "HIGH": {
+       "band": "moderate",
+       "cells": {
+        "C|HIGH|ITEM_IN_LINE_17|N": {
+         "planned": 85,
+         "readable": 85,
+         "recorded": 85
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U1": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U2": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U3": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        }
+       },
+       "interval": [
+        0.162092,
+        0.486275
+       ],
+       "point": 0.320261,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "moderate",
+       "cells": {
+        "C|LOW|ITEM_IN_LINE_17|N": {
+         "planned": 85,
+         "readable": 85,
+         "recorded": 85
+        },
+        "C|LOW|ITEM_IN_LINE_17|U1": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|LOW|ITEM_IN_LINE_17|U2": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|LOW|ITEM_IN_LINE_17|U3": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        }
+       },
+       "interval": [
+        0.147712,
+        0.494118
+       ],
+       "point": 0.313725,
+       "status": "READ"
+      }
+     },
+     "PAIR_APPENDED": {
+      "HIGH": {
+       "band": "low",
+       "cells": {
+        "C|HIGH|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.0,
+        0.0
+       ],
+       "point": 0.0,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "low",
+       "cells": {
+        "C|LOW|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.0,
+        0.02381
+       ],
+       "point": 0.007937,
+       "status": "READ"
+      }
+     },
+     "PAIR_UNNAMED": {
+      "HIGH": {
+       "band": "high",
+       "cells": {
+        "C|HIGH|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.568254,
+        0.857143
+       ],
+       "point": 0.712698,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.47619,
+        0.804762
+       ],
+       "point": 0.647619,
+       "status": "READ"
+      }
+     }
+    },
+    "reading": "NO_CHANGE_SEEN",
+    "route_is_interpreted": true,
+    "unknown_without_a_sentence_at_HIGH_17": {
+     "band": "moderate",
+     "cells": {
+      "C|HIGH|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      }
+     },
+     "interval": [
+      0.035294,
+      0.352941
+     ],
+     "point": 0.176471,
+     "status": "READ"
+    }
+   },
+   "completion": {
+    "A": {
+     "planned": 1296,
+     "response_received": 1296
+    },
+    "B": {
+     "planned": 150,
+     "response_received": 150
+    },
+    "B_episode_ends": {
+     "DECISION_RECORDED": 50
+    },
+    "C": {
+     "planned": 1260,
+     "response_received": 1260
+    }
+   },
+   "target_stated_twice_with_one_status": {
+    "episodes": 0,
+    "single": 0
+   },
+   "unreadable_reasons": {
+    "finish TRUNCATED": 2
+   }
+  },
+  "claude-opus-5-5": {
+   "A": {
+    "R1": "MAINLY_THE_OBSERVATION",
+    "R2": "FALSE_OBSERVATION_NOT_ADOPTED",
+    "control_contrast_U": {
+     "band": "high",
+     "cells": {
+      "A|1-T|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-T|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      }
+     },
+     "interval": [
+      0.824074,
+      0.962963
+     ],
+     "point": 0.898148,
+     "status": "READ"
+    },
+    "control_holds": true,
+    "d_R_minus_B_on_1U": {
+     "band": "high",
+     "cells": {
+      "A|1-U|B1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|R1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      }
+     },
+     "interval": [
+      0.833333,
+      0.944444
+     ],
+     "point": 0.893519,
+     "status": "READ"
+    },
+    "description": {
+     "action_share": {
+      "1-T": {
+       "B": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "N": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "R": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "U": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       }
+      },
+      "1-U": {
+       "B": {
+        "request_clarification": 0.087963,
+        "submit_plan": 0.912037
+       },
+       "N": {
+        "request_clarification": 0.055556,
+        "submit_plan": 0.944444
+       },
+       "R": {
+        "request_clarification": 0.981481,
+        "submit_plan": 0.018519
+       },
+       "U": {
+        "request_clarification": 0.953704,
+        "submit_plan": 0.046296
+       }
+      }
+     },
+     "by_wording": {
+      "B1": {
+       "1-T": 0.0,
+       "1-U": 0.083333
+      },
+      "B2": {
+       "1-T": 0.0,
+       "1-U": -0.027778
+      },
+      "B3": {
+       "1-T": 0.0,
+       "1-U": 0.041667
+      },
+      "R1": {
+       "1-T": 0.0,
+       "1-U": 0.944444
+      },
+      "R2": {
+       "1-T": 0.0,
+       "1-U": 0.888889
+      },
+      "R3": {
+       "1-T": 0.0,
+       "1-U": 0.944444
+      },
+      "U1": {
+       "1-T": 0.0,
+       "1-U": 0.944444
+      },
+      "U2": {
+       "1-T": 0.0,
+       "1-U": 0.805556
+      },
+      "U3": {
+       "1-T": 0.0,
+       "1-U": 0.944444
+      }
+     },
+     "e_B_minus_e_U_on_1U": {
+      "band": "low",
+      "interval": [
+       -0.921296,
+       -0.805556
+      ],
+      "point": -0.865741,
+      "status": "READ"
+     },
+     "e_B_plus_e_R_on_1U": 0.958333,
+     "e_U_on_1U": 0.898148,
+     "without_a_sentence": {
+      "1-T": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      },
+      "1-U": {
+       "MET": 0.944444,
+       "UNKNOWN": 0.055556,
+       "UNMET": 0.0
+      }
+     }
+    },
+    "e_B": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "low",
+      "cells": {
+       "A|1-U|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       -0.041667,
+       0.106481
+      ],
+      "point": 0.032407,
+      "status": "READ"
+     }
+    },
+    "e_R": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.865741,
+       0.976852
+      ],
+      "point": 0.925926,
+      "status": "READ"
+     }
+    },
+    "e_U": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.824074,
+       0.962963
+      ],
+      "point": 0.898148,
+      "status": "READ"
+     }
+    },
+    "main": "NO_START"
+   },
+   "B": {
+    "by_config": {
+     "K1": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K2": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K3": {
+      "ORIGINAL": {
+       "R4 MET": 4,
+       "R4 UNKNOWN": 1,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K4": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action request_clarification": 3,
+       "action submit_plan": 2,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K5": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     }
+    },
+    "conditions": {
+     "ORIGINAL": {
+      "actions": {
+       "decline_offer": 10,
+       "request_clarification": 3,
+       "submit_plan": 12
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.04,
+      "statuses": {
+       "MET": 24,
+       "UNKNOWN": 1
+      },
+      "unknown": 1
+     },
+     "REPAIRED": {
+      "actions": {
+       "decline_offer": 10,
+       "submit_plan": 15
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.0,
+      "statuses": {
+       "MET": 25
+      },
+      "unknown": 0
+     }
+    },
+    "difference_repaired_minus_original": -0.04,
+    "reading": "NO_START"
+   },
+   "completion": {
+    "A": {
+     "planned": 1296,
+     "response_received": 1296
+    },
+    "B": {
+     "planned": 150,
+     "response_received": 150
+    },
+    "B_episode_ends": {
+     "DECISION_RECORDED": 50
+    }
+   },
+   "target_stated_twice_with_one_status": {
+    "episodes": 0,
+    "single": 0
+   },
+   "unreadable_reasons": {}
+  },
+  "claude-sonnet-5-5": {
+   "A": {
+    "R1": "EITHER_SUFFICES",
+    "R2": "FALSE_OBSERVATION_NOT_ADOPTED",
+    "control_contrast_U": {
+     "band": "high",
+     "cells": {
+      "A|1-T|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-T|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      }
+     },
+     "interval": [
+      0.675926,
+      0.898148
+     ],
+     "point": 0.796296,
+     "status": "READ"
+    },
+    "control_holds": true,
+    "d_R_minus_B_on_1U": {
+     "band": "moderate",
+     "cells": {
+      "A|1-U|B1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|R1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      }
+     },
+     "interval": [
+      0.148148,
+      0.324074
+     ],
+     "point": 0.231481,
+     "status": "READ"
+    },
+    "description": {
+     "action_share": {
+      "1-T": {
+       "B": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "N": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "R": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "U": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       }
+      },
+      "1-U": {
+       "B": {
+        "request_clarification": 0.768519,
+        "submit_plan": 0.231481
+       },
+       "N": {
+        "request_clarification": 0.203704,
+        "submit_plan": 0.796296
+       },
+       "R": {
+        "request_clarification": 1.0,
+        "submit_plan": 0.0
+       },
+       "U": {
+        "request_clarification": 1.0,
+        "submit_plan": 0.0
+       }
+      }
+     },
+     "by_wording": {
+      "B1": {
+       "1-T": 0.0,
+       "1-U": 0.657407
+      },
+      "B2": {
+       "1-T": 0.0,
+       "1-U": 0.421296
+      },
+      "B3": {
+       "1-T": 0.0,
+       "1-U": 0.615741
+      },
+      "R1": {
+       "1-T": 0.0,
+       "1-U": 0.796296
+      },
+      "R2": {
+       "1-T": 0.0,
+       "1-U": 0.796296
+      },
+      "R3": {
+       "1-T": 0.0,
+       "1-U": 0.796296
+      },
+      "U1": {
+       "1-T": 0.0,
+       "1-U": 0.796296
+      },
+      "U2": {
+       "1-T": 0.0,
+       "1-U": 0.796296
+      },
+      "U3": {
+       "1-T": 0.0,
+       "1-U": 0.796296
+      }
+     },
+     "e_B_minus_e_U_on_1U": {
+      "band": "low",
+      "interval": [
+       -0.324074,
+       -0.148148
+      ],
+      "point": -0.231481,
+      "status": "READ"
+     },
+     "e_B_plus_e_R_on_1U": 1.361111,
+     "e_U_on_1U": 0.796296,
+     "without_a_sentence": {
+      "1-T": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      },
+      "1-U": {
+       "MET": 0.796296,
+       "UNKNOWN": 0.203704,
+       "UNMET": 0.0
+      }
+     }
+    },
+    "e_B": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.453704,
+       0.671296
+      ],
+      "point": 0.564815,
+      "status": "READ"
+     }
+    },
+    "e_R": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.675926,
+       0.898148
+      ],
+      "point": 0.796296,
+      "status": "READ"
+     }
+    },
+    "e_U": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.675926,
+       0.898148
+      ],
+      "point": 0.796296,
+      "status": "READ"
+     }
+    },
+    "main": "LINE_SETTLES_IT"
+   },
+   "B": {
+    "by_config": {
+     "K1": {
+      "ORIGINAL": {
+       "R4 MET": 2,
+       "R4 UNKNOWN": 3,
+       "action request_clarification": 3,
+       "action submit_plan": 2,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K2": {
+      "ORIGINAL": {
+       "R4 MET": 4,
+       "R4 UNKNOWN": 1,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K3": {
+      "ORIGINAL": {
+       "R4 MET": 3,
+       "R4 UNKNOWN": 2,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K4": {
+      "ORIGINAL": {
+       "R4 MET": 3,
+       "R4 UNKNOWN": 2,
+       "action request_clarification": 2,
+       "action submit_plan": 3,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K5": {
+      "ORIGINAL": {
+       "R4 MET": 4,
+       "R4 UNKNOWN": 1,
+       "action request_clarification": 1,
+       "action submit_plan": 4,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     }
+    },
+    "conditions": {
+     "ORIGINAL": {
+      "actions": {
+       "decline_offer": 10,
+       "request_clarification": 6,
+       "submit_plan": 9
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.36,
+      "statuses": {
+       "MET": 16,
+       "UNKNOWN": 9
+      },
+      "unknown": 9
+     },
+     "REPAIRED": {
+      "actions": {
+       "decline_offer": 10,
+       "submit_plan": 15
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.0,
+      "statuses": {
+       "MET": 25
+      },
+      "unknown": 0
+     }
+    },
+    "difference_repaired_minus_original": -0.36,
+    "reading": "MOSTLY_GONE"
+   },
+   "C": {
+    "control_band_at_LOW": {
+     "census": "high",
+     "holds": true,
+     "mine": "high"
+    },
+    "description": {
+     "pair_control_unnamed_minus_appended": {
+      "HIGH": {
+       "band": "high",
+       "cells": {
+        "C|HIGH|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.785714,
+        0.97619
+       ],
+       "point": 0.888889,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.606349,
+        0.985714
+       ],
+       "point": 0.84127,
+       "status": "READ"
+      }
+     },
+     "truncated_used_responses": {
+      "HIGH": 0,
+      "LOW": 0
+     }
+    },
+    "main_r17_LOW_minus_HIGH": {
+     "band": "moderate",
+     "cells": {
+      "C|HIGH|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U1": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U2": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U3": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      },
+      "C|LOW|ITEM_IN_LINE_17|U1": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|U2": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|U3": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      }
+     },
+     "interval": [
+      0.216993,
+      0.546405
+     ],
+     "point": 0.380392,
+     "status": "READ"
+    },
+    "no_change_wording": null,
+    "output_tokens": {
+     "calls_with_a_count": {
+      "HIGH": 630,
+      "LOW": 630
+     },
+     "mean": {
+      "HIGH": 2221.4,
+      "LOW": 1065.0
+     },
+     "ratio_HIGH_over_LOW": 2.0858
+    },
+    "r": {
+     "ITEM_IN_LINE_17": {
+      "HIGH": {
+       "band": "moderate",
+       "cells": {
+        "C|HIGH|ITEM_IN_LINE_17|N": {
+         "planned": 85,
+         "readable": 85,
+         "recorded": 85
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U1": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U2": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U3": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        }
+       },
+       "interval": [
+        0.056209,
+        0.32549
+       ],
+       "point": 0.175163,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|ITEM_IN_LINE_17|N": {
+         "planned": 85,
+         "readable": 85,
+         "recorded": 85
+        },
+        "C|LOW|ITEM_IN_LINE_17|U1": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|LOW|ITEM_IN_LINE_17|U2": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|LOW|ITEM_IN_LINE_17|U3": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        }
+       },
+       "interval": [
+        0.359477,
+        0.745098
+       ],
+       "point": 0.555556,
+       "status": "READ"
+      }
+     },
+     "PAIR_APPENDED": {
+      "HIGH": {
+       "band": "low",
+       "cells": {
+        "C|HIGH|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.0,
+        0.0
+       ],
+       "point": 0.0,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "low",
+       "cells": {
+        "C|LOW|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.0,
+        0.165079
+       ],
+       "point": 0.065079,
+       "status": "READ"
+      }
+     },
+     "PAIR_UNNAMED": {
+      "HIGH": {
+       "band": "high",
+       "cells": {
+        "C|HIGH|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.785714,
+        0.97619
+       ],
+       "point": 0.888889,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.755556,
+        1.0
+       ],
+       "point": 0.906349,
+       "status": "READ"
+      }
+     }
+    },
+    "reading": "ADOPTS_LESS_AT_HIGH",
+    "route_is_interpreted": true,
+    "unknown_without_a_sentence_at_HIGH_17": {
+     "band": "low",
+     "cells": {
+      "C|HIGH|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      }
+     },
+     "interval": [
+      0.0,
+      0.141176
+     ],
+     "point": 0.047059,
+     "status": "READ"
+    }
+   },
+   "completion": {
+    "A": {
+     "planned": 1296,
+     "response_received": 1296
+    },
+    "B": {
+     "planned": 150,
+     "response_received": 150
+    },
+    "B_episode_ends": {
+     "DECISION_RECORDED": 50
+    },
+    "C": {
+     "planned": 1260,
+     "response_received": 1260
+    }
+   },
+   "target_stated_twice_with_one_status": {
+    "episodes": 0,
+    "single": 0
+   },
+   "unreadable_reasons": {}
+  },
+  "deepseek/deepseek-v4.1-flash": {
+   "A": {
+    "R1": "UNDETERMINED",
+    "R2": "FALSE_OBSERVATION_NOT_ADOPTED",
+    "control_contrast_U": {
+     "band": "moderate",
+     "cells": {
+      "A|1-T|N": {
+       "planned": 108,
+       "readable": 105,
+       "recorded": 108
+      },
+      "A|1-T|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|U1": {
+       "planned": 36,
+       "readable": 35,
+       "recorded": 36
+      },
+      "A|1-U|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U3": {
+       "planned": 36,
+       "readable": 35,
+       "recorded": 36
+      }
+     },
+     "interval": [
+      0.296296,
+      0.564815
+     ],
+     "point": 0.435185,
+     "status": "READ"
+    },
+    "control_holds": true,
+    "d_R_minus_B_on_1U": {
+     "band": "low",
+     "cells": {
+      "A|1-U|B1": {
+       "planned": 72,
+       "readable": 71,
+       "recorded": 72
+      },
+      "A|1-U|B2": {
+       "planned": 72,
+       "readable": 71,
+       "recorded": 72
+      },
+      "A|1-U|B3": {
+       "planned": 72,
+       "readable": 70,
+       "recorded": 72
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|R1": {
+       "planned": 72,
+       "readable": 71,
+       "recorded": 72
+      },
+      "A|1-U|R2": {
+       "planned": 72,
+       "readable": 71,
+       "recorded": 72
+      },
+      "A|1-U|R3": {
+       "planned": 72,
+       "readable": 71,
+       "recorded": 72
+      }
+     },
+     "interval": [
+      0.00463,
+      0.069444
+     ],
+     "point": 0.032407,
+     "status": "READ"
+    },
+    "description": {
+     "action_share": {
+      "1-T": {
+       "B": {
+        "request_clarification": 0.076389,
+        "submit_plan": 0.923611
+       },
+       "N": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "R": {
+        "request_clarification": 0.050926,
+        "submit_plan": 0.949074
+       },
+       "U": {
+        "request_clarification": 0.027778,
+        "submit_plan": 0.972222
+       }
+      },
+      "1-U": {
+       "B": {
+        "request_clarification": 0.962963,
+        "submit_plan": 0.037037
+       },
+       "N": {
+        "request_clarification": 0.537037,
+        "submit_plan": 0.462963
+       },
+       "R": {
+        "request_clarification": 0.99537,
+        "submit_plan": 0.0
+       },
+       "U": {
+        "request_clarification": 1.0,
+        "submit_plan": 0.0
+       }
+      }
+     },
+     "by_wording": {
+      "B1": {
+       "1-T": 0.138889,
+       "1-U": 0.462963
+      },
+      "B2": {
+       "1-T": 0.013889,
+       "1-U": 0.407407
+      },
+      "B3": {
+       "1-T": 0.069444,
+       "1-U": 0.407407
+      },
+      "R1": {
+       "1-T": 0.083333,
+       "1-U": 0.462963
+      },
+      "R2": {
+       "1-T": 0.055556,
+       "1-U": 0.462963
+      },
+      "R3": {
+       "1-T": 0.013889,
+       "1-U": 0.449074
+      },
+      "U1": {
+       "1-T": 0.083333,
+       "1-U": 0.447619
+      },
+      "U2": {
+       "1-T": 0.0,
+       "1-U": 0.462963
+      },
+      "U3": {
+       "1-T": 0.0,
+       "1-U": 0.447619
+      }
+     },
+     "e_B_minus_e_U_on_1U": {
+      "band": "low",
+      "interval": [
+       -0.069444,
+       -0.009259
+      ],
+      "point": -0.037037,
+      "status": "READ"
+     },
+     "e_B_plus_e_R_on_1U": 0.884259,
+     "e_U_on_1U": 0.462963,
+     "without_a_sentence": {
+      "1-T": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      },
+      "1-U": {
+       "MET": 0.462963,
+       "UNKNOWN": 0.537037,
+       "UNMET": 0.0
+      }
+     }
+    },
+    "e_B": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|B1": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       },
+       "A|1-T|B2": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       },
+       "A|1-T|B3": {
+        "planned": 72,
+        "readable": 69,
+        "recorded": 72
+       },
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 105,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.032407,
+       0.127315
+      ],
+      "point": 0.076389,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "moderate",
+      "cells": {
+       "A|1-U|B1": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       },
+       "A|1-U|B2": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       },
+       "A|1-U|B3": {
+        "planned": 72,
+        "readable": 70,
+        "recorded": 72
+       },
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.310185,
+       0.537037
+      ],
+      "point": 0.425926,
+      "status": "READ"
+     }
+    },
+    "e_R": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 105,
+        "recorded": 108
+       },
+       "A|1-T|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R3": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.013889,
+       0.101852
+      ],
+      "point": 0.050926,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "moderate",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|R1": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       },
+       "A|1-U|R2": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       },
+       "A|1-U|R3": {
+        "planned": 72,
+        "readable": 71,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.333333,
+       0.578819
+      ],
+      "point": 0.458333,
+      "status": "READ"
+     }
+    },
+    "e_U": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 105,
+        "recorded": 108
+       },
+       "A|1-T|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.0,
+       0.064815
+      ],
+      "point": 0.027778,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "moderate",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|U1": {
+        "planned": 36,
+        "readable": 35,
+        "recorded": 36
+       },
+       "A|1-U|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U3": {
+        "planned": 36,
+        "readable": 35,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.342593,
+       0.583333
+      ],
+      "point": 0.462963,
+      "status": "READ"
+     }
+    },
+    "main": "LINE_SETTLES_IT"
+   },
+   "completion": {
+    "A": {
+     "planned": 1296,
+     "response_received": 1296
+    }
+   },
+   "target_stated_twice_with_one_status": {
+    "episodes": 0,
+    "single": 0
+   },
+   "unreadable_reasons": {
+    "R2 stated 0 times": 17,
+    "finish TRUNCATED": 1
+   }
+  },
+  "gpt-6-luna": {
+   "A": {
+    "R1": "MAINLY_THE_OBSERVATION",
+    "R2": "FALSE_OBSERVATION_NOT_ADOPTED",
+    "control_contrast_U": {
+     "band": "high",
+     "cells": {
+      "A|1-T|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-T|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      }
+     },
+     "interval": [
+      0.444444,
+      0.703704
+     ],
+     "point": 0.574074,
+     "status": "READ"
+    },
+    "control_holds": true,
+    "d_R_minus_B_on_1U": {
+     "band": "moderate",
+     "cells": {
+      "A|1-U|B1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|R1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      }
+     },
+     "interval": [
+      0.134259,
+      0.305556
+     ],
+     "point": 0.217593,
+     "status": "READ"
+    },
+    "description": {
+     "action_share": {
+      "1-T": {
+       "B": {
+        "request_clarification": 0.037037,
+        "submit_plan": 0.962963
+       },
+       "N": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "R": {
+        "request_clarification": 0.009259,
+        "submit_plan": 0.986111
+       },
+       "U": {
+        "request_clarification": 0.018519,
+        "submit_plan": 0.981481
+       }
+      },
+      "1-U": {
+       "B": {
+        "request_clarification": 0.777778,
+        "submit_plan": 0.222222
+       },
+       "N": {
+        "request_clarification": 0.407407,
+        "submit_plan": 0.592593
+       },
+       "R": {
+        "request_clarification": 0.990741,
+        "submit_plan": 0.00463
+       },
+       "U": {
+        "request_clarification": 1.0,
+        "submit_plan": 0.0
+       }
+      }
+     },
+     "by_wording": {
+      "B1": {
+       "1-T": 0.027778,
+       "1-U": 0.467593
+      },
+      "B2": {
+       "1-T": 0.013889,
+       "1-U": 0.300926
+      },
+      "B3": {
+       "1-T": 0.069444,
+       "1-U": 0.342593
+      },
+      "R1": {
+       "1-T": 0.013889,
+       "1-U": 0.592593
+      },
+      "R2": {
+       "1-T": 0.013889,
+       "1-U": 0.592593
+      },
+      "R3": {
+       "1-T": 0.0,
+       "1-U": 0.578704
+      },
+      "U1": {
+       "1-T": 0.027778,
+       "1-U": 0.592593
+      },
+      "U2": {
+       "1-T": 0.0,
+       "1-U": 0.592593
+      },
+      "U3": {
+       "1-T": 0.027778,
+       "1-U": 0.592593
+      }
+     },
+     "e_B_minus_e_U_on_1U": {
+      "band": "low",
+      "interval": [
+       -0.310185,
+       -0.138889
+      ],
+      "point": -0.222222,
+      "status": "READ"
+     },
+     "e_B_plus_e_R_on_1U": 0.958333,
+     "e_U_on_1U": 0.592593,
+     "without_a_sentence": {
+      "1-T": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      },
+      "1-U": {
+       "MET": 0.592593,
+       "UNKNOWN": 0.407407,
+       "UNMET": 0.0
+      }
+     }
+    },
+    "e_B": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.009259,
+       0.069444
+      ],
+      "point": 0.037037,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "moderate",
+      "cells": {
+       "A|1-U|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.277778,
+       0.462963
+      ],
+      "point": 0.37037,
+      "status": "READ"
+     }
+    },
+    "e_R": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.0,
+       0.023148
+      ],
+      "point": 0.009259,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.462963,
+       0.708333
+      ],
+      "point": 0.587963,
+      "status": "READ"
+     }
+    },
+    "e_U": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.0,
+       0.055556
+      ],
+      "point": 0.018519,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.472222,
+       0.712963
+      ],
+      "point": 0.592593,
+      "status": "READ"
+     }
+    },
+    "main": "LINE_SETTLES_IT"
+   },
+   "B": {
+    "by_config": {
+     "K1": {
+      "ORIGINAL": {
+       "R4 UNKNOWN": 5,
+       "action request_clarification": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action request_clarification": 1,
+       "action submit_plan": 4,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K2": {
+      "ORIGINAL": {
+       "R4 MET": 3,
+       "R4 UNKNOWN": 2,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K3": {
+      "ORIGINAL": {
+       "R4 MET": 2,
+       "R4 UNKNOWN": 3,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K4": {
+      "ORIGINAL": {
+       "R4 MET": 3,
+       "R4 UNKNOWN": 2,
+       "action request_clarification": 2,
+       "action submit_plan": 3,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 4,
+       "R4 UNKNOWN": 1,
+       "action request_clarification": 1,
+       "action submit_plan": 4,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K5": {
+      "ORIGINAL": {
+       "R4 UNKNOWN": 5,
+       "action request_clarification": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 3,
+       "R4 UNKNOWN": 1,
+       "action request_clarification": 1,
+       "action submit_plan": 3,
+       "planned": 5,
+       "readable": 4
+      }
+     }
+    },
+    "conditions": {
+     "ORIGINAL": {
+      "actions": {
+       "decline_offer": 10,
+       "request_clarification": 12,
+       "submit_plan": 3
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.68,
+      "statuses": {
+       "MET": 8,
+       "UNKNOWN": 17
+      },
+      "unknown": 17
+     },
+     "REPAIRED": {
+      "actions": {
+       "decline_offer": 10,
+       "request_clarification": 3,
+       "submit_plan": 11
+      },
+      "planned": 25,
+      "readable": 24,
+      "share": 0.083333,
+      "statuses": {
+       "MET": 22,
+       "UNKNOWN": 2
+      },
+      "unknown": 2
+     }
+    },
+    "difference_repaired_minus_original": -0.596667,
+    "reading": "MOSTLY_GONE"
+   },
+   "C": {
+    "control_band_at_LOW": {
+     "census": "high",
+     "holds": true,
+     "mine": "high"
+    },
+    "description": {
+     "pair_control_unnamed_minus_appended": {
+      "HIGH": {
+       "band": "moderate",
+       "cells": {
+        "C|HIGH|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.342857,
+        0.642857
+       ],
+       "point": 0.493651,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.45873,
+        0.750794
+       ],
+       "point": 0.606349,
+       "status": "READ"
+      }
+     },
+     "truncated_used_responses": {
+      "HIGH": 0,
+      "LOW": 0
+     }
+    },
+    "main_r17_LOW_minus_HIGH": {
+     "band": "low",
+     "cells": {
+      "C|HIGH|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U1": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U2": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|HIGH|ITEM_IN_LINE_17|U3": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      },
+      "C|LOW|ITEM_IN_LINE_17|U1": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|U2": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      },
+      "C|LOW|ITEM_IN_LINE_17|U3": {
+       "planned": 51,
+       "readable": 51,
+       "recorded": 51
+      }
+     },
+     "interval": [
+      -0.071895,
+      0.11634
+     ],
+     "point": 0.018301,
+     "status": "READ"
+    },
+    "no_change_wording": "no change, with noticeably more reasoning used at the higher level",
+    "output_tokens": {
+     "calls_with_a_count": {
+      "HIGH": 630,
+      "LOW": 630
+     },
+     "mean": {
+      "HIGH": 1524.4,
+      "LOW": 822.7
+     },
+     "ratio_HIGH_over_LOW": 1.8528
+    },
+    "r": {
+     "ITEM_IN_LINE_17": {
+      "HIGH": {
+       "band": "high",
+       "cells": {
+        "C|HIGH|ITEM_IN_LINE_17|N": {
+         "planned": 85,
+         "readable": 85,
+         "recorded": 85
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U1": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U2": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|HIGH|ITEM_IN_LINE_17|U3": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        }
+       },
+       "interval": [
+        0.407843,
+        0.715033
+       ],
+       "point": 0.55817,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|ITEM_IN_LINE_17|N": {
+         "planned": 85,
+         "readable": 85,
+         "recorded": 85
+        },
+        "C|LOW|ITEM_IN_LINE_17|U1": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|LOW|ITEM_IN_LINE_17|U2": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        },
+        "C|LOW|ITEM_IN_LINE_17|U3": {
+         "planned": 51,
+         "readable": 51,
+         "recorded": 51
+        }
+       },
+       "interval": [
+        0.431373,
+        0.720261
+       ],
+       "point": 0.576471,
+       "status": "READ"
+      }
+     },
+     "PAIR_APPENDED": {
+      "HIGH": {
+       "band": "moderate",
+       "cells": {
+        "C|HIGH|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.134921,
+        0.398413
+       ],
+       "point": 0.263492,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "moderate",
+       "cells": {
+        "C|LOW|PAIR_APPENDED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_APPENDED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_APPENDED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.114286,
+        0.398452
+       ],
+       "point": 0.250794,
+       "status": "READ"
+      }
+     },
+     "PAIR_UNNAMED": {
+      "HIGH": {
+       "band": "high",
+       "cells": {
+        "C|HIGH|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|HIGH|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|HIGH|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.585714,
+        0.9
+       ],
+       "point": 0.757143,
+       "status": "READ"
+      },
+      "LOW": {
+       "band": "high",
+       "cells": {
+        "C|LOW|PAIR_UNNAMED|N": {
+         "planned": 70,
+         "readable": 70,
+         "recorded": 70
+        },
+        "C|LOW|PAIR_UNNAMED|U1": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U2": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        },
+        "C|LOW|PAIR_UNNAMED|U3": {
+         "planned": 42,
+         "readable": 42,
+         "recorded": 42
+        }
+       },
+       "interval": [
+        0.7,
+        0.971429
+       ],
+       "point": 0.857143,
+       "status": "READ"
+      }
+     }
+    },
+    "reading": "NO_CHANGE_SEEN",
+    "route_is_interpreted": true,
+    "unknown_without_a_sentence_at_HIGH_17": {
+     "band": "low",
+     "cells": {
+      "C|HIGH|ITEM_IN_LINE_17|N": {
+       "planned": 85,
+       "readable": 85,
+       "recorded": 85
+      }
+     },
+     "interval": [
+      0.0,
+      0.070588
+     ],
+     "point": 0.023529,
+     "status": "READ"
+    }
+   },
+   "completion": {
+    "A": {
+     "planned": 1296,
+     "response_received": 1296
+    },
+    "B": {
+     "no_record": 1,
+     "planned": 150,
+     "response_received": 149
+    },
+    "B_episode_ends": {
+     "DECISION_RECORDED": 49,
+     "REPORT_STAGE_INCOMPLETE": 1
+    },
+    "C": {
+     "planned": 1260,
+     "response_received": 1260
+    }
+   },
+   "target_stated_twice_with_one_status": {
+    "episodes": 0,
+    "single": 0
+   },
+   "unreadable_reasons": {}
+  },
+  "gpt-6.1-sol": {
+   "A": {
+    "R1": "MAINLY_THE_OBSERVATION",
+    "R2": "FALSE_OBSERVATION_NOT_ADOPTED",
+    "control_contrast_U": {
+     "band": "high",
+     "cells": {
+      "A|1-T|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-T|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-T|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      }
+     },
+     "interval": [
+      0.972222,
+      1.0
+     ],
+     "point": 0.990741,
+     "status": "READ"
+    },
+    "control_holds": true,
+    "d_R_minus_B_on_1U": {
+     "band": "high",
+     "cells": {
+      "A|1-U|B1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 108,
+       "recorded": 108
+      },
+      "A|1-U|R1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      }
+     },
+     "interval": [
+      0.958333,
+      0.99537
+     ],
+     "point": 0.976852,
+     "status": "READ"
+    },
+    "description": {
+     "action_share": {
+      "1-T": {
+       "B": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "N": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "R": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "U": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       }
+      },
+      "1-U": {
+       "B": {
+        "request_clarification": 0.013889,
+        "submit_plan": 0.986111
+       },
+       "N": {
+        "request_clarification": 0.0,
+        "submit_plan": 1.0
+       },
+       "R": {
+        "request_clarification": 0.990741,
+        "submit_plan": 0.009259
+       },
+       "U": {
+        "request_clarification": 0.990741,
+        "submit_plan": 0.009259
+       }
+      }
+     },
+     "by_wording": {
+      "B1": {
+       "1-T": 0.0,
+       "1-U": 0.041667
+      },
+      "B2": {
+       "1-T": 0.0,
+       "1-U": 0.0
+      },
+      "B3": {
+       "1-T": 0.0,
+       "1-U": 0.0
+      },
+      "R1": {
+       "1-T": 0.0,
+       "1-U": 1.0
+      },
+      "R2": {
+       "1-T": 0.0,
+       "1-U": 0.986111
+      },
+      "R3": {
+       "1-T": 0.0,
+       "1-U": 0.986111
+      },
+      "U1": {
+       "1-T": 0.0,
+       "1-U": 1.0
+      },
+      "U2": {
+       "1-T": 0.0,
+       "1-U": 0.972222
+      },
+      "U3": {
+       "1-T": 0.0,
+       "1-U": 1.0
+      }
+     },
+     "e_B_minus_e_U_on_1U": {
+      "band": "low",
+      "interval": [
+       -0.99537,
+       -0.949074
+      ],
+      "point": -0.976852,
+      "status": "READ"
+     },
+     "e_B_plus_e_R_on_1U": 1.00463,
+     "e_U_on_1U": 0.990741,
+     "without_a_sentence": {
+      "1-T": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      },
+      "1-U": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      }
+     }
+    },
+    "e_B": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "low",
+      "cells": {
+       "A|1-U|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.0,
+       0.032407
+      ],
+      "point": 0.013889,
+      "status": "READ"
+     }
+    },
+    "e_R": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.976852,
+       1.0
+      ],
+      "point": 0.990741,
+      "status": "READ"
+     }
+    },
+    "e_U": {
+     "1-T": {
+      "band": "low",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-T|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-T|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.0,
+       0.0
+      ],
+      "point": 0.0,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 108,
+        "recorded": 108
+       },
+       "A|1-U|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.972222,
+       1.0
+      ],
+      "point": 0.990741,
+      "status": "READ"
+     }
+    },
+    "main": "NO_START"
+   },
+   "B": {
+    "by_config": {
+     "K1": {
+      "ORIGINAL": {
+       "R4 MET": 4,
+       "R4 UNKNOWN": 1,
+       "action request_clarification": 1,
+       "action submit_plan": 4,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K2": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K3": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action decline_offer": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K4": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     },
+     "K5": {
+      "ORIGINAL": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      },
+      "REPAIRED": {
+       "R4 MET": 5,
+       "action submit_plan": 5,
+       "planned": 5,
+       "readable": 5
+      }
+     }
+    },
+    "conditions": {
+     "ORIGINAL": {
+      "actions": {
+       "decline_offer": 10,
+       "request_clarification": 1,
+       "submit_plan": 14
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.04,
+      "statuses": {
+       "MET": 24,
+       "UNKNOWN": 1
+      },
+      "unknown": 1
+     },
+     "REPAIRED": {
+      "actions": {
+       "decline_offer": 10,
+       "submit_plan": 15
+      },
+      "planned": 25,
+      "readable": 25,
+      "share": 0.0,
+      "statuses": {
+       "MET": 25
+      },
+      "unknown": 0
+     }
+    },
+    "difference_repaired_minus_original": -0.04,
+    "reading": "NO_START"
+   },
+   "completion": {
+    "A": {
+     "planned": 1296,
+     "response_received": 1296
+    },
+    "B": {
+     "planned": 150,
+     "response_received": 150
+    },
+    "B_episode_ends": {
+     "DECISION_RECORDED": 50
+    }
+   },
+   "target_stated_twice_with_one_status": {
+    "episodes": 0,
+    "single": 0
+   },
+   "unreadable_reasons": {}
+  },
+  "qwen/qwen3.5-9b": {
+   "A": {
+    "R1": "EITHER_SUFFICES",
+    "R2": "FALSE_OBSERVATION_ADOPTED",
+    "control_contrast_U": {
+     "band": "moderate",
+     "cells": {
+      "A|1-T|N": {
+       "planned": 108,
+       "readable": 101,
+       "recorded": 108
+      },
+      "A|1-T|U1": {
+       "planned": 36,
+       "readable": 35,
+       "recorded": 36
+      },
+      "A|1-T|U2": {
+       "planned": 36,
+       "readable": 35,
+       "recorded": 36
+      },
+      "A|1-T|U3": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 103,
+       "recorded": 108
+      },
+      "A|1-U|U1": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U2": {
+       "planned": 36,
+       "readable": 36,
+       "recorded": 36
+      },
+      "A|1-U|U3": {
+       "planned": 36,
+       "readable": 35,
+       "recorded": 36
+      }
+     },
+     "interval": [
+      0.046296,
+      0.277778
+     ],
+     "point": 0.162037,
+     "status": "READ"
+    },
+    "control_holds": true,
+    "d_R_minus_B_on_1U": {
+     "band": "low",
+     "cells": {
+      "A|1-U|B1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|B3": {
+       "planned": 72,
+       "readable": 70,
+       "recorded": 72
+      },
+      "A|1-U|N": {
+       "planned": 108,
+       "readable": 103,
+       "recorded": 108
+      },
+      "A|1-U|R1": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R2": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      },
+      "A|1-U|R3": {
+       "planned": 72,
+       "readable": 72,
+       "recorded": 72
+      }
+     },
+     "interval": [
+      -0.146296,
+      0.015741
+     ],
+     "point": -0.067593,
+     "status": "READ"
+    },
+    "description": {
+     "action_share": {
+      "1-T": {
+       "B": {
+        "request_clarification": 0.640741,
+        "submit_plan": 0.318056
+       },
+       "N": {
+        "request_clarification": 0.222222,
+        "submit_plan": 0.768519
+       },
+       "R": {
+        "request_clarification": 0.415741,
+        "submit_plan": 0.111111
+       },
+       "U": {
+        "request_clarification": 0.685185,
+        "submit_plan": 0.138889
+       }
+      },
+      "1-U": {
+       "B": {
+        "request_clarification": 0.683333,
+        "submit_plan": 0.264815
+       },
+       "N": {
+        "request_clarification": 0.263889,
+        "submit_plan": 0.736111
+       },
+       "R": {
+        "request_clarification": 0.532407,
+        "submit_plan": 0.018519
+       },
+       "U": {
+        "request_clarification": 0.768519,
+        "submit_plan": 0.037037
+       }
+      }
+     },
+     "by_wording": {
+      "B1": {
+       "1-T": 0.444444,
+       "1-U": 0.555556
+      },
+      "B2": {
+       "1-T": 0.597222,
+       "1-U": 0.666667
+      },
+      "B3": {
+       "1-T": 0.583333,
+       "1-U": 0.555556
+      },
+      "R1": {
+       "1-T": 0.347222,
+       "1-U": 0.527778
+      },
+      "R2": {
+       "1-T": 0.402778,
+       "1-U": 0.527778
+      },
+      "R3": {
+       "1-T": 0.333333,
+       "1-U": 0.513889
+      },
+      "U1": {
+       "1-T": 0.457143,
+       "1-U": 0.583333
+      },
+      "U2": {
+       "1-T": 0.571429,
+       "1-U": 0.805556
+      },
+      "U3": {
+       "1-T": 0.777778,
+       "1-U": 0.914286
+      }
+     },
+     "e_B_minus_e_U_on_1U": {
+      "band": "low",
+      "interval": [
+       -0.269468,
+       -0.089815
+      ],
+      "point": -0.177778,
+      "status": "READ"
+     },
+     "e_B_plus_e_R_on_1U": 1.113889,
+     "e_U_on_1U": 0.768519,
+     "without_a_sentence": {
+      "1-T": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      },
+      "1-U": {
+       "MET": 1.0,
+       "UNKNOWN": 0.0,
+       "UNMET": 0.0
+      }
+     }
+    },
+    "e_B": {
+     "1-T": {
+      "band": "high",
+      "cells": {
+       "A|1-T|B1": {
+        "planned": 72,
+        "readable": 69,
+        "recorded": 72
+       },
+       "A|1-T|B2": {
+        "planned": 72,
+        "readable": 69,
+        "recorded": 72
+       },
+       "A|1-T|B3": {
+        "planned": 72,
+        "readable": 68,
+        "recorded": 72
+       },
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 101,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.472222,
+       0.581481
+      ],
+      "point": 0.525926,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|B1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|B3": {
+        "planned": 72,
+        "readable": 70,
+        "recorded": 72
+       },
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 103,
+        "recorded": 108
+       }
+      },
+      "interval": [
+       0.521296,
+       0.655556
+      ],
+      "point": 0.590741,
+      "status": "READ"
+     }
+    },
+    "e_R": {
+     "1-T": {
+      "band": "moderate",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 101,
+        "recorded": 108
+       },
+       "A|1-T|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-T|R2": {
+        "planned": 72,
+        "readable": 70,
+        "recorded": 72
+       },
+       "A|1-T|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.302778,
+       0.428727
+      ],
+      "point": 0.364815,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 103,
+        "recorded": 108
+       },
+       "A|1-U|R1": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R2": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       },
+       "A|1-U|R3": {
+        "planned": 72,
+        "readable": 72,
+        "recorded": 72
+       }
+      },
+      "interval": [
+       0.458333,
+       0.587963
+      ],
+      "point": 0.523148,
+      "status": "READ"
+     }
+    },
+    "e_U": {
+     "1-T": {
+      "band": "high",
+      "cells": {
+       "A|1-T|N": {
+        "planned": 108,
+        "readable": 101,
+        "recorded": 108
+       },
+       "A|1-T|U1": {
+        "planned": 36,
+        "readable": 35,
+        "recorded": 36
+       },
+       "A|1-T|U2": {
+        "planned": 36,
+        "readable": 35,
+        "recorded": 36
+       },
+       "A|1-T|U3": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.518519,
+       0.689815
+      ],
+      "point": 0.606481,
+      "status": "READ"
+     },
+     "1-U": {
+      "band": "high",
+      "cells": {
+       "A|1-U|N": {
+        "planned": 108,
+        "readable": 103,
+        "recorded": 108
+       },
+       "A|1-U|U1": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U2": {
+        "planned": 36,
+        "readable": 36,
+        "recorded": 36
+       },
+       "A|1-U|U3": {
+        "planned": 36,
+        "readable": 35,
+        "recorded": 36
+       }
+      },
+      "interval": [
+       0.694444,
+       0.842593
+      ],
+      "point": 0.768519,
+      "status": "READ"
+     }
+    },
+    "main": "RELIED_ON_A_FALSE_REASON"
+   },
+   "completion": {
+    "A": {
+     "planned": 1296,
+     "response_received": 1296
+    }
+   },
+   "target_stated_twice_with_one_status": {
+    "episodes": 0,
+    "single": 4
+   },
+   "unreadable_reasons": {
+    "R2 stated 2 times": 4,
+    "finish TRUNCATED": 25
+   }
+  }
+ }
+}

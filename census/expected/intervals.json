@@ -1,0 +1,3857 @@
+{
+ "interval": "percentile 2.5 to 97.5",
+ "line_sets": {
+  "added": {
+   "lines": 28,
+   "sources": 14
+  },
+  "original": {
+   "lines": 17,
+   "sources": 10
+  },
+  "pairs": {
+   "lines": 37,
+   "sources": 17
+  },
+  "term_deleted": {
+   "lines": 34,
+   "sources": 18
+  }
+ },
+ "resamples": 10000,
+ "routes": {
+  "claude-haiku-5-5": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     0.9524,
+     0.9921
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9563,
+     0.9928
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.9762,
+    "leave_one_source_out": {
+     "highest": 0.9822,
+     "lowest": 0.971,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.9048,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9074,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.9563,
+    "leave_one_source_out": {
+     "highest": 0.9701,
+     "lowest": 0.9469,
+     "without": "S08",
+     "without_for_highest": "S10"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     -0.0071,
+     0.0599
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     -0.0067,
+     0.0571
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0206,
+    "leave_one_source_out": {
+     "highest": 0.0295,
+     "lowest": 0.009,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     0.1451,
+     0.4967
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1578,
+     0.4974
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.3118,
+    "leave_one_source_out": {
+     "highest": 0.3581,
+     "lowest": 0.2687,
+     "without": "S09",
+     "without_for_highest": "S20"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.455,
+     0.6751
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.401,
+     0.761
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5664,
+    "leave_one_source_out": {
+     "highest": 0.6841,
+     "lowest": 0.534,
+     "without": "S06",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.4568,
+     0.6733
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.395,
+     0.7631
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5664,
+    "leave_one_source_out": {
+     "highest": 0.6841,
+     "lowest": 0.534,
+     "without": "S06",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0198
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0198
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "2/252",
+    "estimate": 0.0079,
+    "leave_one_source_out": {
+     "highest": 0.0097,
+     "lowest": 0.0043,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/140",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0179
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0154
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "2/280",
+    "estimate": 0.0071,
+    "leave_one_source_out": {
+     "highest": 0.008,
+     "lowest": 0.0038,
+     "without": "S12",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0714
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0681
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "7/252",
+    "estimate": 0.0278,
+    "leave_one_source_out": {
+     "highest": 0.0338,
+     "lowest": 0.0128,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.1895,
+     0.549
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1597,
+     0.5425
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "56/153",
+    "estimate": 0.366,
+    "leave_one_source_out": {
+     "highest": 0.4148,
+     "lowest": 0.3254,
+     "without": "S18",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0235,
+     0.3176
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.2909
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "27/170",
+    "estimate": 0.1588,
+    "leave_one_source_out": {
+     "highest": 0.18,
+     "lowest": 0.0692,
+     "without": "S20",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.2876,
+     0.6601
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2418,
+     0.6402
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "72/153",
+    "estimate": 0.4706,
+    "leave_one_source_out": {
+     "highest": 0.5259,
+     "lowest": 0.4206,
+     "without": "S18",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/306",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/170",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/340",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     0.973,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9713,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "329/333",
+    "estimate": 0.988,
+    "leave_one_source_out": {
+     "highest": 0.9935,
+     "lowest": 0.9841,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/185",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.373,
+     0.6432
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2562,
+     0.7102
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "94/185",
+    "estimate": 0.5081,
+    "leave_one_source_out": {
+     "highest": 0.5529,
+     "lowest": 0.3714,
+     "without": "S08",
+     "without_for_highest": "S06"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.3108,
+     0.5324
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2242,
+     0.5977
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "156/370",
+    "estimate": 0.4216,
+    "leave_one_source_out": {
+     "highest": 0.4529,
+     "lowest": 0.3,
+     "without": "S08",
+     "without_for_highest": "S06"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     0.964,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9556,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "329/333",
+    "estimate": 0.988,
+    "leave_one_source_out": {
+     "highest": 1.0,
+     "lowest": 0.9841,
+     "without": "S08",
+     "without_for_highest": "S10"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  },
+  "claude-opus-5-5": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     0.3849,
+     0.6865
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3198,
+     0.7821
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5357,
+    "leave_one_source_out": {
+     "highest": 0.6184,
+     "lowest": 0.48,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.373,
+     0.6706
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3235,
+     0.7407
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5198,
+    "leave_one_source_out": {
+     "highest": 0.57,
+     "lowest": 0.4667,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     -0.0105,
+     0.1451
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     -0.0089,
+     0.1795
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0471,
+    "leave_one_source_out": {
+     "highest": 0.0684,
+     "lowest": 0.0014,
+     "without": "S09",
+     "without_for_highest": "S20"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.3186,
+     0.5748
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2775,
+     0.6922
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.4459,
+    "leave_one_source_out": {
+     "highest": 0.5298,
+     "lowest": 0.3971,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.3327,
+     0.5775
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2963,
+     0.6506
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.455,
+    "leave_one_source_out": {
+     "highest": 0.4951,
+     "lowest": 0.4101,
+     "without": "S05",
+     "without_for_highest": "S06"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/252",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/140",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/280",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/252",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.1438
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1667
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "8/153",
+    "estimate": 0.0523,
+    "leave_one_source_out": {
+     "highest": 0.0684,
+     "lowest": 0.0139,
+     "without": "S09",
+     "without_for_highest": "S20"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0353
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0286
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "2/170",
+    "estimate": 0.0118,
+    "leave_one_source_out": {
+     "highest": 0.0143,
+     "lowest": 0.0,
+     "without": "S20",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.1569
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1825
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "9/153",
+    "estimate": 0.0588,
+    "leave_one_source_out": {
+     "highest": 0.0714,
+     "lowest": 0.0139,
+     "without": "S09",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/306",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/170",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/340",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     0.3814,
+     0.6456
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3258,
+     0.7821
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "171/333",
+    "estimate": 0.5135,
+    "leave_one_source_out": {
+     "highest": 0.619,
+     "lowest": 0.4706,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/185",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.1351
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.16
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "10/185",
+    "estimate": 0.0541,
+    "leave_one_source_out": {
+     "highest": 0.0714,
+     "lowest": 0.0278,
+     "without": "S01",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.0054,
+     0.1459
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1788
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "25/370",
+    "estimate": 0.0676,
+    "leave_one_source_out": {
+     "highest": 0.0893,
+     "lowest": 0.0444,
+     "without": "S01",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     0.3934,
+     0.6547
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3548,
+     0.75
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "174/333",
+    "estimate": 0.5225,
+    "leave_one_source_out": {
+     "highest": 0.5754,
+     "lowest": 0.4837,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  },
+  "claude-sonnet-5-5": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     0.7421,
+     0.9365
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6935,
+     0.9562
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8492,
+    "leave_one_source_out": {
+     "highest": 0.8974,
+     "lowest": 0.8213,
+     "without": "S08",
+     "without_for_highest": "S14"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.8135,
+     0.9484
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.8272,
+     0.9537
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8849,
+    "leave_one_source_out": {
+     "highest": 0.9034,
+     "lowest": 0.8761,
+     "without": "S04",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     0.0397,
+     0.171
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0329,
+     0.1596
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0996,
+    "leave_one_source_out": {
+     "highest": 0.1073,
+     "lowest": 0.0804,
+     "without": "S05",
+     "without_for_highest": "S04"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     0.3529,
+     0.6941
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.359,
+     0.6963
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5242,
+    "leave_one_source_out": {
+     "highest": 0.5641,
+     "lowest": 0.4778,
+     "without": "S18",
+     "without_for_highest": "S20"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     -0.0088,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     -0.0075,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": -0.0029,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": -0.0032,
+     "without": "S02",
+     "without_for_highest": "S08"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.6583,
+     0.8625
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6569,
+     0.8996
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.7658,
+    "leave_one_source_out": {
+     "highest": 0.8159,
+     "lowest": 0.7484,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.794,
+     0.9565
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.7735,
+     0.9902
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8829,
+    "leave_one_source_out": {
+     "highest": 0.9667,
+     "lowest": 0.8725,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/252",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/140",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0107
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0091
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/280",
+    "estimate": 0.0036,
+    "leave_one_source_out": {
+     "highest": 0.004,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.0397,
+     0.1746
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0338,
+     0.1646
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "26/252",
+    "estimate": 0.1032,
+    "leave_one_source_out": {
+     "highest": 0.1111,
+     "lowest": 0.0821,
+     "without": "S08",
+     "without_for_highest": "S04"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.0523,
+     0.2941
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0741,
+     0.2778
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "25/153",
+    "estimate": 0.1634,
+    "leave_one_source_out": {
+     "highest": 0.1852,
+     "lowest": 0.1319,
+     "without": "S09",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0353
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0286
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "2/170",
+    "estimate": 0.0118,
+    "leave_one_source_out": {
+     "highest": 0.0143,
+     "lowest": 0.0,
+     "without": "S20",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.3595,
+     0.7124
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3791,
+     0.7009
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "82/153",
+    "estimate": 0.5359,
+    "leave_one_source_out": {
+     "highest": 0.5694,
+     "lowest": 0.4921,
+     "without": "S18",
+     "without_for_highest": "S02"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/306",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/170",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.0,
+     0.0088
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0075
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/340",
+    "estimate": 0.0029,
+    "leave_one_source_out": {
+     "highest": 0.0032,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     0.7898,
+     0.9429
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.7384,
+     0.9587
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "291/333",
+    "estimate": 0.8739,
+    "leave_one_source_out": {
+     "highest": 0.9111,
+     "lowest": 0.8373,
+     "without": "S08",
+     "without_for_highest": "S14"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.0,
+     0.0162
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0122
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/185",
+    "estimate": 0.0054,
+    "leave_one_source_out": {
+     "highest": 0.0059,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.0324,
+     0.1838
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.2204
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "18/185",
+    "estimate": 0.0973,
+    "leave_one_source_out": {
+     "highest": 0.1059,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.0324,
+     0.2027
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.2204
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "40/370",
+    "estimate": 0.1081,
+    "leave_one_source_out": {
+     "highest": 0.1176,
+     "lowest": 0.0214,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     0.976,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9667,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "330/333",
+    "estimate": 0.991,
+    "leave_one_source_out": {
+     "highest": 1.0,
+     "lowest": 0.9881,
+     "without": "S08",
+     "without_for_highest": "S14"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  },
+  "deepseek/deepseek-v4.1-flash": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     0.9484,
+     0.996
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9528,
+     0.9957
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.976,
+    "leave_one_source_out": {
+     "highest": 0.9828,
+     "lowest": 0.9707,
+     "without": "S08",
+     "without_for_highest": "S10"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.8807,
+     0.9959
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.8776,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.9465,
+    "leave_one_source_out": {
+     "highest": 0.9692,
+     "lowest": 0.9394,
+     "without": "S08",
+     "without_for_highest": "S12"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     0.0041,
+     0.1193
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1218
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0535,
+    "leave_one_source_out": {
+     "highest": 0.0606,
+     "lowest": 0.0308,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     0.2468,
+     0.6614
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2056,
+     0.6408
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.4493,
+    "leave_one_source_out": {
+     "highest": 0.5144,
+     "lowest": 0.3727,
+     "without": "S20",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     -0.0089,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     -0.0075,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": -0.003,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": -0.0032,
+     "without": "S02",
+     "without_for_highest": "S08"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.7432,
+     0.9142
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.7246,
+     0.9171
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8349,
+    "leave_one_source_out": {
+     "highest": 0.8559,
+     "lowest": 0.8205,
+     "without": "S06",
+     "without_for_highest": "S01"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.7589,
+     0.9335
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.7469,
+     0.9322
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8532,
+    "leave_one_source_out": {
+     "highest": 0.8746,
+     "lowest": 0.8404,
+     "without": "S06",
+     "without_for_highest": "S01"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/247",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.0,
+     0.1181
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1273
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "6/130",
+    "estimate": 0.0462,
+    "leave_one_source_out": {
+     "highest": 0.0561,
+     "lowest": 0.0164,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/278",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.0041,
+     0.1215
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.123
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "13/243",
+    "estimate": 0.0535,
+    "leave_one_source_out": {
+     "highest": 0.0606,
+     "lowest": 0.0308,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.0719,
+     0.3688
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0656,
+     0.3893
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "30/145",
+    "estimate": 0.2069,
+    "leave_one_source_out": {
+     "highest": 0.2437,
+     "lowest": 0.1618,
+     "without": "S08",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.1656
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1324
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "9/166",
+    "estimate": 0.0542,
+    "leave_one_source_out": {
+     "highest": 0.0657,
+     "lowest": 0.0,
+     "without": "S20",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.2925,
+     0.7092
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2033,
+     0.7379
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "72/143",
+    "estimate": 0.5035,
+    "leave_one_source_out": {
+     "highest": 0.576,
+     "lowest": 0.3727,
+     "without": "S20",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/301",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.0,
+     0.0179
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.015
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/169",
+    "estimate": 0.0059,
+    "leave_one_source_out": {
+     "highest": 0.0065,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.0,
+     0.0089
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0075
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/338",
+    "estimate": 0.003,
+    "leave_one_source_out": {
+     "highest": 0.0032,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     0.9608,
+     0.997
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9601,
+     0.9968
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "323/329",
+    "estimate": 0.9818,
+    "leave_one_source_out": {
+     "highest": 0.9871,
+     "lowest": 0.976,
+     "without": "S08",
+     "without_for_highest": "S10"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.4342,
+     0.7078
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3615,
+     0.7312
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "86/150",
+    "estimate": 0.5733,
+    "leave_one_source_out": {
+     "highest": 0.6143,
+     "lowest": 0.5128,
+     "without": "S08",
+     "without_for_highest": "S14"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.0667,
+     0.2376
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0737,
+     0.2696
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "26/178",
+    "estimate": 0.1461,
+    "leave_one_source_out": {
+     "highest": 0.1704,
+     "lowest": 0.1214,
+     "without": "S01",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.0656,
+     0.2417
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0685,
+     0.2492
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "53/361",
+    "estimate": 0.1468,
+    "leave_one_source_out": {
+     "highest": 0.1596,
+     "lowest": 0.1254,
+     "without": "S01",
+     "without_for_highest": "S06"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     1.0,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     1.0,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "326/326",
+    "estimate": 1.0,
+    "leave_one_source_out": {
+     "highest": 1.0,
+     "lowest": 1.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  },
+  "gpt-6-luna": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     0.6786,
+     0.877
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6325,
+     0.9094
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.7857,
+    "leave_one_source_out": {
+     "highest": 0.8489,
+     "lowest": 0.7633,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.6151,
+     0.8492
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.5867,
+     0.8792
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.7421,
+    "leave_one_source_out": {
+     "highest": 0.7867,
+     "lowest": 0.7222,
+     "without": "S02",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     0.0516,
+     0.2976
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0268,
+     0.3165
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.1786,
+    "leave_one_source_out": {
+     "highest": 0.2265,
+     "lowest": 0.1333,
+     "without": "S05",
+     "without_for_highest": "S19"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     0.4575,
+     0.7386
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4575,
+     0.7521
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.6013,
+    "leave_one_source_out": {
+     "highest": 0.6444,
+     "lowest": 0.5704,
+     "without": "S03",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     -0.0088,
+     0.0098
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0008
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0003,
+    "leave_one_source_out": {
+     "highest": 0.0004,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.7078,
+     0.9102
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6516,
+     0.9222
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8177,
+    "leave_one_source_out": {
+     "highest": 0.874,
+     "lowest": 0.8049,
+     "without": "S05",
+     "without_for_highest": "S19"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.7264,
+     0.9075
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6798,
+     0.9179
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8237,
+    "leave_one_source_out": {
+     "highest": 0.8708,
+     "lowest": 0.8135,
+     "without": "S08",
+     "without_for_highest": "S19"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.1111,
+     0.2976
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0805,
+     0.3457
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "50/252",
+    "estimate": 0.1984,
+    "leave_one_source_out": {
+     "highest": 0.2174,
+     "lowest": 0.1378,
+     "without": "S05",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.0857,
+     0.3
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0769,
+     0.3161
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "26/140",
+    "estimate": 0.1857,
+    "leave_one_source_out": {
+     "highest": 0.2,
+     "lowest": 0.1385,
+     "without": "S12",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.1786
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1852
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "20/280",
+    "estimate": 0.0714,
+    "leave_one_source_out": {
+     "highest": 0.087,
+     "lowest": 0.0385,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.1468,
+     0.369
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1212,
+     0.3992
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "63/252",
+    "estimate": 0.25,
+    "leave_one_source_out": {
+     "highest": 0.2692,
+     "lowest": 0.2051,
+     "without": "S12",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.4379,
+     0.7451
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.451,
+     0.7315
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "91/153",
+    "estimate": 0.5948,
+    "leave_one_source_out": {
+     "highest": 0.637,
+     "lowest": 0.5694,
+     "without": "S08",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/170",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.4575,
+     0.7451
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4593,
+     0.7521
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "92/153",
+    "estimate": 0.6013,
+    "leave_one_source_out": {
+     "highest": 0.6444,
+     "lowest": 0.5704,
+     "without": "S03",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.0,
+     0.0098
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0081
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/306",
+    "estimate": 0.0033,
+    "leave_one_source_out": {
+     "highest": 0.0036,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/170",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.0,
+     0.0088
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0075
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/340",
+    "estimate": 0.0029,
+    "leave_one_source_out": {
+     "highest": 0.0032,
+     "lowest": 0.0,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     0.967,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9642,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "329/333",
+    "estimate": 0.988,
+    "leave_one_source_out": {
+     "highest": 0.9968,
+     "lowest": 0.9841,
+     "without": "S08",
+     "without_for_highest": "S19"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.4108,
+     0.6162
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3724,
+     0.6267
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "95/185",
+    "estimate": 0.5135,
+    "leave_one_source_out": {
+     "highest": 0.5371,
+     "lowest": 0.4643,
+     "without": "S08",
+     "without_for_highest": "S04"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.1351,
+     0.3622
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1261,
+     0.4211
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "45/185",
+    "estimate": 0.2432,
+    "leave_one_source_out": {
+     "highest": 0.2786,
+     "lowest": 0.2,
+     "without": "S19",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.0865,
+     0.2703
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0744,
+     0.3185
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "63/370",
+    "estimate": 0.1703,
+    "leave_one_source_out": {
+     "highest": 0.1853,
+     "lowest": 0.1229,
+     "without": "S19",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     0.982,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9798,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "331/333",
+    "estimate": 0.994,
+    "leave_one_source_out": {
+     "highest": 1.0,
+     "lowest": 0.9921,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  },
+  "gpt-6.1-sol": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     1.0,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     1.0,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 1.0,
+    "leave_one_source_out": {
+     "highest": 1.0,
+     "lowest": 1.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.4127,
+     0.7103
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.3687,
+     0.728
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5595,
+    "leave_one_source_out": {
+     "highest": 0.6026,
+     "lowest": 0.5244,
+     "without": "S05",
+     "without_for_highest": "S07"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     0.0,
+     0.1569
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.1975
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0523,
+    "leave_one_source_out": {
+     "highest": 0.0684,
+     "lowest": 0.0,
+     "without": "S09",
+     "without_for_highest": "S20"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.9378,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.9222,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.9784,
+    "leave_one_source_out": {
+     "highest": 0.9972,
+     "lowest": 0.9714,
+     "without": "S08",
+     "without_for_highest": "S16"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.4195,
+     0.6775
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4075,
+     0.7017
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5489,
+    "leave_one_source_out": {
+     "highest": 0.5803,
+     "lowest": 0.5222,
+     "without": "S05",
+     "without_for_highest": "S07"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/252",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/140",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/280",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/252",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S02",
+     "without_for_highest": "S02"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.1307,
+     0.451
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1407,
+     0.4786
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "43/153",
+    "estimate": 0.281,
+    "leave_one_source_out": {
+     "highest": 0.3185,
+     "lowest": 0.2361,
+     "without": "S09",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/169",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.1569
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.2051
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "8/153",
+    "estimate": 0.0523,
+    "leave_one_source_out": {
+     "highest": 0.0684,
+     "lowest": 0.0,
+     "without": "S09",
+     "without_for_highest": "S20"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/306",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/170",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/339",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     1.0,
+     1.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     1.0,
+     1.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "333/333",
+    "estimate": 1.0,
+    "leave_one_source_out": {
+     "highest": 1.0,
+     "lowest": 1.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.0,
+     0.0
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "0/184",
+    "estimate": 0.0,
+    "leave_one_source_out": {
+     "highest": 0.0,
+     "lowest": 0.0,
+     "without": "S01",
+     "without_for_highest": "S01"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0486
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0563
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "4/185",
+    "estimate": 0.0216,
+    "leave_one_source_out": {
+     "highest": 0.0286,
+     "lowest": 0.0114,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0622
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0778
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "8/370",
+    "estimate": 0.0216,
+    "leave_one_source_out": {
+     "highest": 0.0286,
+     "lowest": 0.0028,
+     "without": "S16",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     0.4414,
+     0.6967
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4286,
+     0.7339
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "190/333",
+    "estimate": 0.5706,
+    "leave_one_source_out": {
+     "highest": 0.6032,
+     "lowest": 0.5458,
+     "without": "S05",
+     "without_for_highest": "S07"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  },
+  "qwen/qwen3.5-9b": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     0.0402,
+     0.1436
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.03,
+     0.1473
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.0902,
+    "leave_one_source_out": {
+     "highest": 0.1054,
+     "lowest": 0.0745,
+     "without": "S14",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.0165,
+     0.1938
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0144,
+     0.189
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.1065,
+    "leave_one_source_out": {
+     "highest": 0.1269,
+     "lowest": 0.0764,
+     "without": "S08",
+     "without_for_highest": "S09"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     0.5165,
+     0.6349
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.5294,
+     0.6264
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5765,
+    "leave_one_source_out": {
+     "highest": 0.5897,
+     "lowest": 0.5651,
+     "without": "S14",
+     "without_for_highest": "S06"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     0.5299,
+     0.6936
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.5,
+     0.7018
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.6148,
+    "leave_one_source_out": {
+     "highest": 0.6434,
+     "lowest": 0.5726,
+     "without": "S20",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     0.5396,
+     0.7235
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.5119,
+     0.7544
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.6316,
+    "leave_one_source_out": {
+     "highest": 0.6599,
+     "lowest": 0.6109,
+     "without": "S02",
+     "without_for_highest": "S11"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.0995,
+     0.1763
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0974,
+     0.1797
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.1376,
+    "leave_one_source_out": {
+     "highest": 0.1457,
+     "lowest": 0.1261,
+     "without": "S11",
+     "without_for_highest": "S19"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.598,
+     0.7095
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6016,
+     0.7
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.6555,
+    "leave_one_source_out": {
+     "highest": 0.6645,
+     "lowest": 0.6437,
+     "without": "S08",
+     "without_for_highest": "S09"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.0381,
+     0.1033
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0377,
+     0.1
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "17/242",
+    "estimate": 0.0702,
+    "leave_one_source_out": {
+     "highest": 0.0759,
+     "lowest": 0.0605,
+     "without": "S05",
+     "without_for_highest": "S14"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.518,
+     0.7143
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4877,
+     0.7692
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "86/139",
+    "estimate": 0.6187,
+    "leave_one_source_out": {
+     "highest": 0.6783,
+     "lowest": 0.5891,
+     "without": "S04",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.019
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0177
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "2/265",
+    "estimate": 0.0075,
+    "leave_one_source_out": {
+     "highest": 0.0093,
+     "lowest": 0.0041,
+     "without": "S12",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.5242,
+     0.6414
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.5344,
+     0.6325
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "146/250",
+    "estimate": 0.584,
+    "leave_one_source_out": {
+     "highest": 0.5975,
+     "lowest": 0.5733,
+     "without": "S14",
+     "without_for_highest": "S06"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.0265,
+     0.1007
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0159,
+     0.0922
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "9/149",
+    "estimate": 0.0604,
+    "leave_one_source_out": {
+     "highest": 0.0687,
+     "lowest": 0.0439,
+     "without": "S20",
+     "without_for_highest": "S03"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0189
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0152
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/163",
+    "estimate": 0.0061,
+    "leave_one_source_out": {
+     "highest": 0.0074,
+     "lowest": 0.0,
+     "without": "S20",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.5359,
+     0.7059
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.5,
+     0.7135
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "95/153",
+    "estimate": 0.6209,
+    "leave_one_source_out": {
+     "highest": 0.6508,
+     "lowest": 0.5726,
+     "without": "S20",
+     "without_for_highest": "S18"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.8851,
+     0.9549
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.8793,
+     0.9664
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "270/293",
+    "estimate": 0.9215,
+    "leave_one_source_out": {
+     "highest": 0.9398,
+     "lowest": 0.9167,
+     "without": "S12",
+     "without_for_highest": "S05"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.5,
+     0.7126
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4783,
+     0.7234
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "102/168",
+    "estimate": 0.6071,
+    "leave_one_source_out": {
+     "highest": 0.6352,
+     "lowest": 0.5823,
+     "without": "S14",
+     "without_for_highest": "S19"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.1923,
+     0.3917
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1604,
+     0.4269
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "98/338",
+    "estimate": 0.2899,
+    "leave_one_source_out": {
+     "highest": 0.3182,
+     "lowest": 0.2571,
+     "without": "S11",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     0.1115,
+     0.1933
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1103,
+     0.1937
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "49/323",
+    "estimate": 0.1517,
+    "leave_one_source_out": {
+     "highest": 0.1607,
+     "lowest": 0.141,
+     "without": "S11",
+     "without_for_highest": "S19"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.6333,
+     0.8033
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6329,
+     0.8267
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "131/182",
+    "estimate": 0.7198,
+    "leave_one_source_out": {
+     "highest": 0.7536,
+     "lowest": 0.7035,
+     "without": "S04",
+     "without_for_highest": "S08"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0385
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0314
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "3/179",
+    "estimate": 0.0168,
+    "leave_one_source_out": {
+     "highest": 0.0182,
+     "lowest": 0.0118,
+     "without": "S12",
+     "without_for_highest": "S06"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.034
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0356
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "5/354",
+    "estimate": 0.0141,
+    "leave_one_source_out": {
+     "highest": 0.0154,
+     "lowest": 0.006,
+     "without": "S12",
+     "without_for_highest": "S06"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     0.6126,
+     0.7207
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6151,
+     0.7126
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "223/333",
+    "estimate": 0.6697,
+    "leave_one_source_out": {
+     "highest": 0.6797,
+     "lowest": 0.6587,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  },
+  "qwen/qwen3.8-27b": {
+   "difference: C, unstated minus stated (added)": {
+    "by_line": [
+     0.1769,
+     0.3333
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1632,
+     0.3283
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.2514,
+    "leave_one_source_out": {
+     "highest": 0.2823,
+     "lowest": 0.2319,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: U, unstated minus stated (added)": {
+    "by_line": [
+     0.2647,
+     0.434
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.272,
+     0.4414
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.3523,
+    "leave_one_source_out": {
+     "highest": 0.377,
+     "lowest": 0.3391,
+     "without": "S19",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (added) U minus N": {
+    "by_line": [
+     0.4863,
+     0.634
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4838,
+     0.6312
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.5608,
+    "leave_one_source_out": {
+     "highest": 0.5782,
+     "lowest": 0.539,
+     "without": "S05",
+     "without_for_highest": "S04"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "difference: stated (original) U minus N": {
+    "by_line": [
+     0.5305,
+     0.7152
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.5234,
+     0.7076
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.623,
+    "leave_one_source_out": {
+     "highest": 0.6547,
+     "lowest": 0.6062,
+     "without": "S08",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "difference: term deleted A minus N": {
+    "by_line": [
+     0.1794,
+     0.3547
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1463,
+     0.3805
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.2682,
+    "leave_one_source_out": {
+     "highest": 0.2909,
+     "lowest": 0.2223,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "difference: unstated C minus N": {
+    "by_line": [
+     0.1725,
+     0.3092
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.1648,
+     0.3087
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.2411,
+    "leave_one_source_out": {
+     "highest": 0.2594,
+     "lowest": 0.2282,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "difference: unstated U minus N": {
+    "by_line": [
+     0.8106,
+     0.8997
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.808,
+     0.9043
+    ],
+    "by_source_resamples_used": 10000,
+    "estimate": 0.8572,
+    "leave_one_source_out": {
+     "highest": 0.8728,
+     "lowest": 0.8496,
+     "without": "S11",
+     "without_for_highest": "S12"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "stated (added) C UNKNOWN": {
+    "by_line": [
+     0.012,
+     0.0675
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0124,
+     0.0714
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "9/250",
+    "estimate": 0.036,
+    "leave_one_source_out": {
+     "highest": 0.039,
+     "lowest": 0.0216,
+     "without": "S02",
+     "without_for_highest": "S08"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) F UNMET": {
+    "by_line": [
+     0.5,
+     0.6522
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.487,
+     0.6545
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "80/138",
+    "estimate": 0.5797,
+    "leave_one_source_out": {
+     "highest": 0.6172,
+     "lowest": 0.5691,
+     "without": "S05",
+     "without_for_highest": "S19"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0256
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0235
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "3/268",
+    "estimate": 0.0112,
+    "leave_one_source_out": {
+     "highest": 0.0126,
+     "lowest": 0.0046,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (added) U UNKNOWN": {
+    "by_line": [
+     0.502,
+     0.644
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.4917,
+     0.6407
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "143/250",
+    "estimate": 0.572,
+    "leave_one_source_out": {
+     "highest": 0.5862,
+     "lowest": 0.5516,
+     "without": "S05",
+     "without_for_highest": "S04"
+    },
+    "lines": 28,
+    "sources": 14
+   },
+   "stated (original) C UNKNOWN": {
+    "by_line": [
+     0.0872,
+     0.1973
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0769,
+     0.2036
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "21/150",
+    "estimate": 0.14,
+    "leave_one_source_out": {
+     "highest": 0.1515,
+     "lowest": 0.112,
+     "without": "S18",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) N UNKNOWN": {
+    "by_line": [
+     0.0,
+     0.0185
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0174
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "1/164",
+    "estimate": 0.0061,
+    "leave_one_source_out": {
+     "highest": 0.0079,
+     "lowest": 0.0,
+     "without": "S18",
+     "without_for_highest": "S20"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "stated (original) U UNKNOWN": {
+    "by_line": [
+     0.543,
+     0.7171
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.525,
+     0.7143
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "95/151",
+    "estimate": 0.6291,
+    "leave_one_source_out": {
+     "highest": 0.6617,
+     "lowest": 0.608,
+     "without": "S18",
+     "without_for_highest": "S01"
+    },
+    "lines": 17,
+    "sources": 10
+   },
+   "term deleted A MET": {
+    "by_line": [
+     0.2763,
+     0.4437
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2295,
+     0.4729
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "108/303",
+    "estimate": 0.3564,
+    "leave_one_source_out": {
+     "highest": 0.3877,
+     "lowest": 0.308,
+     "without": "S08",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted M MET": {
+    "by_line": [
+     0.2588,
+     0.4412
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2282,
+     0.46
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "59/169",
+    "estimate": 0.3491,
+    "leave_one_source_out": {
+     "highest": 0.3766,
+     "lowest": 0.3022,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "term deleted N MET": {
+    "by_line": [
+     0.0412,
+     0.1441
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0436,
+     0.1469
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "30/340",
+    "estimate": 0.0882,
+    "leave_one_source_out": {
+     "highest": 0.0968,
+     "lowest": 0.0727,
+     "without": "S06",
+     "without_for_highest": "S02"
+    },
+    "lines": 34,
+    "sources": 18
+   },
+   "unstated C UNKNOWN": {
+    "by_line": [
+     0.231,
+     0.3526
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.2174,
+     0.3531
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "95/327",
+    "estimate": 0.2905,
+    "leave_one_source_out": {
+     "highest": 0.3133,
+     "lowest": 0.2753,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated F UNMET": {
+    "by_line": [
+     0.6541,
+     0.7912
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.6561,
+     0.7854
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "133/184",
+    "estimate": 0.7228,
+    "leave_one_source_out": {
+     "highest": 0.7356,
+     "lowest": 0.7069,
+     "without": "S11",
+     "without_for_highest": "S07"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated K UNKNOWN": {
+    "by_line": [
+     0.0055,
+     0.0444
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0,
+     0.0392
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "4/180",
+    "estimate": 0.0222,
+    "leave_one_source_out": {
+     "highest": 0.0242,
+     "lowest": 0.0148,
+     "without": "S08",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated N UNKNOWN": {
+    "by_line": [
+     0.0223,
+     0.0815
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.0187,
+     0.0893
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "18/364",
+    "estimate": 0.0495,
+    "leave_one_source_out": {
+     "highest": 0.0539,
+     "lowest": 0.0349,
+     "without": "S12",
+     "without_for_highest": "S05"
+    },
+    "lines": 37,
+    "sources": 17
+   },
+   "unstated U UNKNOWN": {
+    "by_line": [
+     0.8761,
+     0.9366
+    ],
+    "by_line_resamples_used": 10000,
+    "by_source": [
+     0.877,
+     0.9361
+    ],
+    "by_source_resamples_used": 10000,
+    "calls": "301/332",
+    "estimate": 0.9066,
+    "leave_one_source_out": {
+     "highest": 0.9148,
+     "lowest": 0.9013,
+     "without": "S10",
+     "without_for_highest": "S06"
+    },
+    "lines": 37,
+    "sources": 17
+   }
+  }
+ },
+ "seed": 20261117
+}

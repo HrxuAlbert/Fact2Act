@@ -1,0 +1,27 @@
+Data licence
+
+Copyright (c) 2026 The Fact2Act authors
+
+The data of this repository are licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). The legal
+code is at https://creativecommons.org/licenses/by/4.0/legalcode
+
+This licence covers:
+
+  scenarios/materials.json, scenarios/scenarios_source.py and scenarios/frozen_sha256.json   the authored scenarios
+  name_map.json                                                                               the replaced names
+  study6/requests/*.json, study7/requests/*.json, study8/requests/*.json,
+  study9/requests/*.json                                                                      templates, reduction, body fields, digests, cells, schedules
+  study6/outputs/, study7/outputs/, study8/outputs/, study9/outputs/                          model outputs on authored material
+  study8/reasoning/                                                                           reasoning text returned by the models
+  study6/outcomes/, study7/outcomes/                                                          parsed outcomes on real material
+  study7/inputs/                                                                              counts by line from the census run
+  study9/inputs/                                                                              facts of the received responses of earlier records
+  study6/expected/, study7/expected/, study8/expected/, study9/expected/                      the readings, counts and table bodies
+  census/lines.json, census/requests/*.json, census/outcomes/,
+  census/counts_by_line_and_source.csv, census/expected/                                      the quotation census
+  README.md, CITATION.cff, MANIFEST.sha256 and .gitattributes                                 the description and metadata files
+
+The code (every .py file except scenarios/scenarios_source.py) is licensed under the MIT licence in LICENSE.
+
+The model outputs and reasoning texts are the text that the named models returned to the requests of these studies. Their use may
+also be subject to the terms of the model providers.

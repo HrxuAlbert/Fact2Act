@@ -1,0 +1,27 @@
+{
+ "bodies": {
+  "gen_tab_study6_effort_body.tex": {
+   "edits": [
+    [
+     "One level up",
+     "Higher effort"
+    ],
+    [
+     "one level up",
+     "higher effort"
+    ]
+   ],
+   "maker": "effort"
+  },
+  "gen_tab_study6_handoff_body.tex": {
+   "edits": [
+    [
+     "Device rows added",
+     "Equipment rows added"
+    ]
+   ],
+   "maker": "handoff"
+  }
+ },
+ "what": "The table bodies of the paper that reproduce.py regenerates from the recomputed readings with the table maker's own functions (analysis/study6_tables.py), and the hand edits each body received after it was generated, applied in order; each must occur exactly once. The first line of each body is a comment and is not compared."
+}

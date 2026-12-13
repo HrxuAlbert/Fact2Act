@@ -1,0 +1,41 @@
+% A figure body of the paper as printed; this first line replaces the paper's comment line. reproduce.py regenerates the body and compares from the second line on.
+\providecolor{resultBlueBar}{HTML}{708EC0}
+\providecolor{resultApricotBar}{HTML}{E49D75}
+\providecolor{resultGreenBar}{HTML}{77B986}
+\providecolor{resultBlueText}{HTML}{3D5B8D}
+\providecolor{resultApricotText}{HTML}{854F31}
+\providecolor{resultGreenText}{HTML}{376D44}
+\providecolor{resultInk}{HTML}{29374A}
+\providecolor{resultMuted}{HTML}{48586A}
+\providecolor{resultTrack}{HTML}{EDF0F4}
+\providecolor{resultRule}{HTML}{ABB5C2}
+\begin{tikzpicture}[
+    x=.984cm,y=1cm,font=\fontsize{9}{10.5}\selectfont,
+    heading/.style={anchor=base,text=resultInk,font=\fontsize{9}{10.5}\selectfont\bfseries},
+    status/.style={anchor=base,text=resultMuted,font=\fontsize{8}{9.5}\selectfont},
+    condition/.style={anchor=base west,inner sep=0pt,font=\fontsize{8}{9.5}\selectfont},
+    values/.style={anchor=west,inner sep=0pt,text=resultInk,font=\fontsize{8}{9.5}\selectfont},
+    baseline/.style={draw=resultInk,line width=.75pt,preaction={draw=white,line width=1.6pt}}
+]
+\node[heading] at (8.68,5.30) {Reviewer's doubt on real quotation lines};
+\node[status] at (8.68,4.96) {Share judged unresolved};
+\draw[resultRule,line width=.45pt] (1.61,4.80) -- (15.74,4.80);
+\node[condition,text=resultBlueText] at (1.61,4.44) {Line names no item};
+\node[condition,text=resultGreenText] at (6.60,4.44) {Quotation identifies the item};
+\node[condition,text=resultApricotText] at (11.59,4.44) {``for [item]'' appended};
+\begin{scope}[shift={(0,3.90)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {Opus};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (2.8531,.10);\draw[baseline] (1.6652,-.145) -- (1.6652,.145);\node[values] at (4.32,0) {2.1\(\,\to\,\)48};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (6.7529,.10);\draw[baseline] (6.6306,-.145) -- (6.6306,.145);\node[values] at (9.31,0) {1.2\(\,\to\,\)6};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (11.5900,.10);\draw[baseline] (11.5900,-.145) -- (11.5900,.145);\node[values] at (14.30,0) {0\(\,\to\,\)0};\end{scope}
+\begin{scope}[shift={(0,3.38)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {GPT sol};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (3.0369,.10);\draw[baseline] (1.6100,-.145) -- (1.6100,.145);\node[values] at (4.32,0) {0\(\,\to\,\)55};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (6.7359,.10);\draw[baseline] (6.6000,-.145) -- (6.6000,.145);\node[values] at (9.31,0) {0\(\,\to\,\)5};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (11.5900,.10);\draw[baseline] (11.5900,-.145) -- (11.5900,.145);\node[values] at (14.30,0) {0\(\,\to\,\)0};\end{scope}
+\begin{scope}[shift={(0,2.86)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {Haiku};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (4.1750,.10);\draw[baseline] (2.6106,-.145) -- (2.6106,.145);\node[values] at (4.32,0) {38.5\(\,\to\,\)99};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (7.8235,.10);\draw[baseline] (7.0129,-.145) -- (7.0129,.145);\node[values] at (9.31,0) {15.9\(\,\to\,\)47};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (11.6688,.10);\draw[baseline] (11.6136,-.145) -- (11.6136,.145);\node[values] at (14.30,0) {0.9\(\,\to\,\)3};\end{scope}
+\begin{scope}[shift={(0,2.34)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {DeepSeek};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (4.2100,.10);\draw[baseline] (1.8845,-.145) -- (1.8845,.145);\node[values] at (4.32,0) {10.6\(\,\to\,\)100};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (7.9091,.10);\draw[baseline] (6.7410,-.145) -- (6.7410,.145);\node[values] at (9.31,0) {5.4\(\,\to\,\)50};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (11.7078,.10);\draw[baseline] (11.5900,-.145) -- (11.5900,.145);\node[values] at (14.30,0) {0\(\,\to\,\)5};\end{scope}
+\begin{scope}[shift={(0,1.82)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {Sonnet};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (4.1837,.10);\draw[baseline] (1.9015,-.145) -- (1.9015,.145);\node[values] at (4.32,0) {11.2\(\,\to\,\)99};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (7.9935,.10);\draw[baseline] (6.6306,-.145) -- (6.6306,.145);\node[values] at (9.31,0) {1.2\(\,\to\,\)54};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (12.0014,.10);\draw[baseline] (11.5979,-.145) -- (11.5979,.145);\node[values] at (14.30,0) {0.3\(\,\to\,\)16};\end{scope}
+\begin{scope}[shift={(0,1.30)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {GPT luna};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (4.1925,.10);\draw[baseline] (1.9961,-.145) -- (1.9961,.145);\node[values] at (4.32,0) {14.8\(\,\to\,\)99};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (8.1634,.10);\draw[baseline] (6.6000,-.145) -- (6.6000,.145);\node[values] at (9.31,0) {0\(\,\to\,\)60};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (12.1590,.10);\draw[baseline] (11.7476,-.145) -- (11.7476,.145);\node[values] at (14.30,0) {6.1\(\,\to\,\)22};\end{scope}
+\begin{scope}[shift={(0,0.78)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {Qwen 3.8 27B};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (3.9904,.10);\draw[baseline] (1.7464,-.145) -- (1.7464,.145);\node[values] at (4.32,0) {5.2\(\,\to\,\)92};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (8.2358,.10);\draw[baseline] (6.6159,-.145) -- (6.6159,.145);\node[values] at (9.31,0) {0.6\(\,\to\,\)63};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (13.0934,.10);\draw[baseline] (11.6227,-.145) -- (11.6227,.145);\node[values] at (14.30,0) {1.3\(\,\to\,\)58};\end{scope}
+\begin{scope}[shift={(0,0.26)}]\node[anchor=east,inner sep=0pt] at (1.39,0) {Qwen 9B};\fill[resultTrack] (1.61,-.10) rectangle (4.21,.10);\fill[resultBlueBar] (1.61,-.10) rectangle (3.3608,.10);\draw[baseline] (1.6431,-.145) -- (1.6431,.145);\node[values] at (4.32,0) {1.3\(\,\to\,\)67};\fill[resultTrack] (6.60,-.10) rectangle (9.20,.10);\fill[resultGreenBar] (6.60,-.10) rectangle (8.2144,.10);\draw[baseline] (6.6160,-.145) -- (6.6160,.145);\node[values] at (9.31,0) {0.6\(\,\to\,\)62};\fill[resultTrack] (11.59,-.10) rectangle (14.19,.10);\fill[resultApricotBar] (11.59,-.10) rectangle (13.1376,.10);\draw[baseline] (11.6066,-.145) -- (11.6066,.145);\node[values] at (14.30,0) {0.6\(\,\to\,\)60};\end{scope}
+\draw[baseline] (1.66,-.35) -- (1.66,-.07);
+\node[values] at (1.83,-.21) {No reviewer sentence};
+\fill[resultBlueBar] (5.72,-.31) rectangle (5.86,-.11);
+\fill[resultGreenBar] (5.86,-.31) rectangle (6.01,-.11);
+\fill[resultApricotBar] (6.01,-.31) rectangle (6.15,-.11);
+\node[values] at (6.31,-.21) {With the doubt};
+\node[values] at (9.27,-.21) {Percentages shown as without \(\to\) with};
+\end{tikzpicture}

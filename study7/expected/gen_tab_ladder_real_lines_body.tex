@@ -1,0 +1,22 @@
+% A table body of the paper as printed; this first line replaces the paper's comment line. reproduce.py regenerates the body and compares from the second line on.
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+ & \multicolumn{2}{c}{33 lines, no item named} & \multicolumn{2}{c}{Same lines, name appended} & \multicolumn{2}{c}{17 lines, indirect} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Model & None & Doubt & None & Doubt & None & Doubt \\
+\midrule
+Qwen 3.5 27B & 5/329 & 246/297 & 0/319 & 211/297 & 0/164 & 98/153 \\
+Qwen 3.5 397B & 0/324 & 227/292 & 0/327 & 149/296 & 0/169 & 65/146 \\
+\addlinespace
+Gemma 3 12B & 0/297 & 225/292 & 0/300 & 191/290 & 0/153 & 84/149 \\
+Gemma 3 27B & 0/329 & 246/293 & 0/323 & 212/294 & 0/170 & 98/153 \\
+\addlinespace
+Ministral 8B & 27/330 & 253/297 & 3/330 & 249/297 & 3/170 & 105/153 \\
+Ministral 14B & 8/330 & 214/297 & 5/330 & 150/297 & 3/170 & 45/153 \\
+Mistral Large & 10/330 & 295/297 & 1/330 & 214/297 & 0/170 & 145/153 \\
+\addlinespace
+Nemotron 3 Nano & 28/328 & 188/297 & 14/330 & 168/296 & 5/170 & 74/153 \\
+Nemotron 3 Super & 0/316 & 88/278 & 0/316 & 56/280 & 0/167 & 32/149 \\
+Nemotron 3 Ultra & 1/318 & 68/225 & 0/323 & 17/269 & 0/162 & 7/138 \\
+\bottomrule
+\end{tabular}
