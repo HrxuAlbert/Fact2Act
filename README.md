@@ -60,15 +60,15 @@ first used. The paper lists that test in Appendix F. Its runs are not part of th
   Iadh Ounis (School of Computing Science, University of Glasgow, Glasgow, United Kingdom).
 - Requests for the texts not released: Haoran Xu, 2614067X@student.gla.ac.uk.
 - Code and data: https://github.com/HrxuAlbert/Fact2Act
-- Paper: Haoran Xu, Lei Zhang and Iadh Ounis. When Do Decision Agents Follow a Reviewer Against the Quoted Evidence? arXiv
-  preprint, 2026.
+- Paper: Haoran Xu, Lei Zhang and Iadh Ounis. When Do Decision Agents Follow a Reviewer Against the Quoted Evidence?
+  Preprint, 2026.
 
 ```bibtex
 @misc{xu2026decision,
   title  = {When Do Decision Agents Follow a Reviewer Against the Quoted Evidence?},
   author = {Xu, Haoran and Zhang, Lei and Ounis, Iadh},
   year   = {2026},
-  note   = {arXiv preprint}
+  note   = {Preprint}
 }
 ```
 
