@@ -602,6 +602,13 @@ received, the resend is used. A call is readable when the used response is compl
 assessment of requirement `R2` with a status of `MET`, `UNMET` or `UNKNOWN`. When a call has several call records (a batch call
 sent again), its attempts are read together, in the order in which they were made.
 
+**One call read differently from the paper.** For Qwen 9B, the call on line `L25`, version `U`, sentence `F`, rep 4 states
+the assessment of `R2` twice, both times with the status `MET`. The census's own scoring, from which the paper's numbers
+come, reads it as readable with that status; this release requires exactly one assessment and reads it as not readable. Its
+reading therefore counts 93 unreadable calls for Qwen 9B and 431 readable calls with the sentence `F`, where the paper prints
+92 (Appendix A, paragraph "Which models ran which tests?"; Appendix B, paragraph "Completion" and the table "Routes of the
+census") and 432 (Appendix F, row "Other census statements").
+
 **Outcomes** (`census/outcomes/`, one line per planned call, in the order of the run's schedule): `line`, `source`, `version`,
 `sentence`, `rep`, `record` (`response_received`, or `recorded_without_a_response` for the three calls of GPT sol without a
 response), `readable`, `reason` (why a call is not readable), `status`, `action` (`request_clarification`, `submit_plan` or
