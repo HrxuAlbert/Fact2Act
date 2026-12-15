@@ -1,4 +1,4 @@
-"""Reading rules of the three supplementary comparisons (folder study6/), fixed before the run, with the reader of one response.
+"""Reading rules of the three supplementary comparisons (folder data/supplementary_comparisons/), fixed before the run, with the reader of one response.
 The comments cite the study's design documents, which are not part of this release.
 
 Verbatim copy (whole source lines) of these names, except the calls of sum (below), copied by the release builder from a file with SHA-256

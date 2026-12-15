@@ -8,17 +8,17 @@ Steps, each reported on one line that starts with its name in brackets:
                an entry .git at the top, a folder __pycache__ at any depth and a file .DS_Store at any depth, with everything
                under them; a path that the manifest lists is always compared. Python may load a compiled file of a __pycache__
                folder in place of a module's source: remove these folders when in doubt
-  names        name_map.json is a map that can be inverted exactly
-  scenarios    rebuild scenarios/materials.json with scenarios/build_materials.py and compare the two byte for byte; with the
+  names        data/name_map.json is a map that can be inverted exactly
+  scenarios    rebuild data/scenarios/materials.json with data/scenarios/build_materials.py and compare the two byte for byte; with the
                original names put back, the materials have the digest of the materials the runs used
-  then, for each study folder of this release in order, the steps of analysis/<folder>_reproduce.py (study6: requests,
+  then, for each part of this release in order, the steps of analysis/<part>_reproduce.py (study6: requests,
   units, readings, tables; study7: the same; study8: the same and reasoning; study9: requests, units, readings, tables;
   census: units, counts, readings, line groups, intervals, gradient figure). A later folder reads what an earlier one
-  recomputed: the tables of study7/ read the recomputed readings of study6/, and the readings of study8/ and study9/ read the
-  records of study7/ and study6/. Each step units also checks that every data folder it reads holds the row files of its
+  recomputed: the tables of data/size_comparison/ read the recomputed readings of data/supplementary_comparisons/, and the readings of data/reasoning_comparison/ and data/setting_instruction_check/ read the
+  records of data/size_comparison/ and data/supplementary_comparisons/. Each step units also checks that every data folder it reads holds the row files of its
   models and no other; each step tables, and the gradient figure, that the bodies listed are exactly the .tex files of the
-  folder and that the makers named are exactly the folder's own; census counts, that the entries of study7/inputs/ are exactly
-  the line versions of part 2 of study7/requests/cells.json, each once. The step reasoning checks that study8/reasoning/
+  folder and that the makers named are exactly the folder's own; census counts, that the entries of data/size_comparison/inputs/ are exactly
+  the line versions of part 2 of data/size_comparison/requests/cells.json, each once. The step reasoning checks that data/reasoning_comparison/reasoning/
   holds, for every model, exactly the calls whose used response returned reasoning text.
 The other steps run whatever the step files finds. The last line says REPRODUCED, with exit status 0, when every step is
 equal; otherwise NOT REPRODUCED and the steps that differ, with exit status 1. Between the lines of the steps, indented lines
@@ -30,7 +30,7 @@ the form that the code expects (a name map that is not a JSON object, for one); 
 step files compares the bytes of every file, and the other comparisons called byte for byte read their files as bytes, so
 another line end is a difference. The run writes no file (no __pycache__ either). Every module of analysis/ adds numbers with
 analysis/common.exact_sum, so that the result is the same on every Python version from 3.9 on; four scripts that rebuild
-materials and requests (scenarios/build_materials.py and the build_requests.py of study6/, study7/ and study8/) also call the
+materials and requests (data/scenarios/build_materials.py and the build_requests.py of data/supplementary_comparisons/, data/size_comparison/ and data/reasoning_comparison/) also call the
 built-in sum, on whole numbers and truth values only.
 """
 import hashlib
@@ -47,17 +47,19 @@ sys.path[:0] = [str(TOP / "analysis")]
 import common as C                  # noqa: E402
 import names as N                   # noqa: E402
 
-STUDIES = ("study6", "study7", "study8", "study9", "census")   # each folder has its steps in analysis/<folder>_reproduce.py
+# The parts of this release and their data folders: study6 data/supplementary_comparisons/, study7 data/size_comparison/,
+# study8 data/reasoning_comparison/, study9 data/setting_instruction_check/, census data/quotation_census/.
+STUDIES = ("study6", "study7", "study8", "study9", "census")   # each part has its steps in analysis/<part>_reproduce.py
 
 
 def scenarios_step(names):
-    done = subprocess.run([sys.executable, "-I", "-B", str(TOP / "scenarios/build_materials.py")], capture_output=True, text=True,
-                          cwd=str(TOP / "scenarios"))
+    done = subprocess.run([sys.executable, "-I", "-B", str(TOP / "data/scenarios/build_materials.py")], capture_output=True, text=True,
+                          cwd=str(TOP / "data/scenarios"))
     printed = [x for x in done.stdout.splitlines() if x.startswith("materials.json sha256:")]
     digest = printed[-1].split(":", 1)[1].strip() if printed else None
-    rebuilt = done.returncode == 0 and digest == C.file_sha256("scenarios/materials.json")
-    original = names.undo(C.text_bytes("scenarios/materials.json"))      # its bytes: another line end is a difference
-    frozen = hashlib.sha256(original.encode("utf-8")).hexdigest() == C.load("scenarios/frozen_sha256.json")["materials.json"]
+    rebuilt = done.returncode == 0 and digest == C.file_sha256("data/scenarios/materials.json")
+    original = names.undo(C.text_bytes("data/scenarios/materials.json"))      # its bytes: another line end is a difference
+    frozen = hashlib.sha256(original.encode("utf-8")).hexdigest() == C.load("data/scenarios/frozen_sha256.json")["materials.json"]
     return rebuilt and frozen, (f"materials.json rebuilt, checks {'PASS' if done.returncode == 0 else 'FAIL'}, "
                                 f"{'equal' if rebuilt else 'DIFFERENT'} byte for byte; with the original names, "
                                 f"{'equal' if frozen else 'DIFFERENT'} to the digest of the materials the runs used")
@@ -82,7 +84,7 @@ def main():
     report("files", not problems, f"{listed:,} files of MANIFEST.sha256, each with its SHA-256, and no other file" if not problems
            else f"{listed:,} paths that MANIFEST.sha256 lists, against the files of this folder: {len(problems):,} problems", problems)
     try:
-        names = N.load(str(TOP / "name_map.json"))
+        names = N.load(str(TOP / "data/name_map.json"))
         report("names", True, f"{len(names.names)} names and {len(names.prefixes)} prefixes; the map can be inverted exactly")
     except (ValueError, KeyError, OSError) as exc:
         report("names", False, str(exc))

@@ -1,7 +1,7 @@
 """The name map of this release.
 
 Six invented names in the scenarios, and two part-number prefixes made from two of them, coincide with names of real
-companies or products. They were replaced after the runs; name_map.json at the top of this release holds the mapping, and
+companies or products. They were replaced after the runs; data/name_map.json holds the mapping, and
 this module applies it in both directions. No reading depends on the names.
 
 Rules
@@ -12,7 +12,7 @@ Rules
     case, or only the first letter in upper case) and no letter or other numeric character follows it (a decimal digit or an
     underscore may); each form becomes the same form of the new name.
   * Any other case form, or a name followed directly by more letters or other numeric characters (a plural, for example), is
-    not replaced: forward() reports it. name_map.json may list such a form under "reviewed_forms", with the replacement a
+    not replaced: forward() reports it. data/name_map.json may list such a form under "reviewed_forms", with the replacement a
     person chose for it.
   * A prefix matches, in any case, followed by its hyphen, only where no letter, decimal digit or other numeric character
     comes directly before it (an underscore, a space or a punctuation mark does not stop the match). The match is replaced
@@ -132,7 +132,7 @@ class NameMap:
 
     def forward(self, text, tally=None):
         """(the text with every name and prefix replaced, the problems): a problem is a match in another case form, or a name
-        followed by letters that name_map.json does not list; it is left unchanged."""
+        followed by letters that data/name_map.json does not list; it is left unchanged."""
         problems = []
 
         def swap(m):

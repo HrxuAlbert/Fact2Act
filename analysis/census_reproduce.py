@@ -1,32 +1,32 @@
-"""The quotation census (folder census/): recompute the counts by service line and source and the reading of the census from the
-files of this release, and compare them with census/counts_by_line_and_source.csv and census/expected/readings.json.
+"""The quotation census (folder data/quotation_census/): recompute the counts by service line and source and the reading of the census from the
+files of this release, and compare them with data/quotation_census/counts_by_line_and_source.csv and data/quotation_census/expected/readings.json.
 
-Called by reproduce.py at the top of the release, after study9/. Six steps, each reported on one line:
-  census units      the row files of census/outcomes/ are exactly those of the eight models (a row file of no model, or a missing
+Called by reproduce.py at the top of the release, after data/setting_instruction_check/. Six steps, each reported on one line:
+  census units      the row files of data/quotation_census/outcomes/ are exactly those of the eight models (a row file of no model, or a missing
                     one, is a difference); the line table holds every line of the cells once, in the census's order, with labels
                     from fixed lists; every model's released outcomes are exactly its planned calls: one row per repetition of
-                    every cell of census/requests/cells.json, each with a record class and the fields of a reading
+                    every cell of data/quotation_census/requests/cells.json, each with a record class and the fields of a reading
   census counts     the counts by model, line, source, version and sentence, derived from the outcomes (common.census_counts_csv),
-                    equal census/counts_by_line_and_source.csv byte for byte; and the entries of the counts of Qwen 3.5 9B in
-                    study7/inputs/ are exactly the line versions of part 2 of study7/requests/cells.json, each once, each with
+                    equal data/quotation_census/counts_by_line_and_source.csv byte for byte; and the entries of the counts of Qwen 3.5 9B in
+                    data/size_comparison/inputs/ are exactly the line versions of part 2 of data/size_comparison/requests/cells.json, each once, each with
                     the kind of its cells, and their counts equal the counts that its census outcomes give
-  census readings   recompute every entry of census/expected/readings.json with the rules of the census, copied from the script
+  census readings   recompute every entry of data/quotation_census/expected/readings.json with the rules of the census, copied from the script
                     that made the reading of record (analysis/census_rules.py); numbers must be exactly equal
-  census line groups  recompute every entry of census/expected/line_groups.json with the functions of the script of the groups
+  census line groups  recompute every entry of data/quotation_census/expected/line_groups.json with the functions of the script of the groups
                     of lines (analysis/census_groups.py)
-  census intervals  recompute every entry of census/expected/intervals.json with the functions of the script of the intervals
+  census intervals  recompute every entry of data/quotation_census/expected/intervals.json with the functions of the script of the intervals
                     (analysis/census_intervals.py), including the 10,000-resample intervals by line and by source
   census gradient figure  from the reading and the groups of lines recomputed above (not computed when either differs):
-                    recompute every entry of census/expected/gradient_33_pairs.json and the figure body of the paper that
-                    census/expected/tables.json lists (analysis/census_gradient.py, which draws with
+                    recompute every entry of data/quotation_census/expected/gradient_33_pairs.json and the figure body of the paper that
+                    data/quotation_census/expected/tables.json lists (analysis/census_gradient.py, which draws with
                     analysis/census_picture.py), the body compared with the printed body from the second line on, byte for
-                    byte; the bodies listed are exactly the .tex files of census/expected/, and the one maker named is that
+                    byte; the bodies listed are exactly the .tex files of data/quotation_census/expected/, and the one maker named is that
                     of FIGURE_MAKERS
 
 The assembly below follows recompute() and the main() of the two other scripts, entry by entry. read_call() of the reading script
 reads the raw attempts of a call, which are not released; here the attempts of each call are its released reading (read_call
 below gives it back unchanged), and the two other scripts reach tables() and load_route() through the name mine (Released below).
-The lines are resampled in the order of census/lines.json and the sources in the sorted order of their anonymized identifiers,
+The lines are resampled in the order of data/quotation_census/lines.json and the sources in the sorted order of their anonymized identifiers,
 which is the sorted order of the census's own. Numbers are added with common.exact_sum, as in the copied rules. Standard library
 only; Python 3.9 or later.
 """
@@ -41,7 +41,7 @@ import common as C
 RESAMPLES = 10000                                        # the intervals' default number of resamples, used for the reading of record
 
 MODELS = ("claude-haiku-5-5", "claude-opus-5-5", "claude-sonnet-5-5", "deepseek/deepseek-v4.1-flash", "gpt-6-luna", "gpt-6.1-sol",
-          "qwen/qwen3.5-9b", "qwen/qwen3.8-27b")             # the keys of census/expected/readings.json, in their order
+          "qwen/qwen3.5-9b", "qwen/qwen3.8-27b")             # the keys of data/quotation_census/expected/readings.json, in their order
 CLASSES = ("response_received", "recorded_without_a_response")
 ACTIONS = ("request_clarification", "submit_plan", "decline_offer")
 STUDY7_MODEL = "qwen/qwen3.5-9b"
@@ -68,21 +68,21 @@ def cell_key(o):
 
 def line_table(cells, problems):
     """The lines as pair_rows() of the reading script reads them (id, pair, edit_direction), in the order of the census."""
-    lines = C.load("census/lines.json")["lines"]
+    lines = C.load("data/quotation_census/lines.json")["lines"]
     ids = [x["line"] for x in lines]
     if sorted(ids) != sorted({c["line"] for c in cells.values()}) or len(set(ids)) != len(ids):
-        problems.append("census/lines.json: the lines are not the lines of the cells, each once")
+        problems.append("data/quotation_census/lines.json: the lines are not the lines of the cells, each once")
     for x in lines:
         bad = [k for k in C.CENSUS_LABELS if not C.census_label_ok(k, x.get(k))]
         if bad:
-            problems.append(f"census/lines.json {x.get('line')}: {bad} outside their fixed values")
+            problems.append(f"data/quotation_census/lines.json {x.get('line')}: {bad} outside their fixed values")
     return [{"id": x["line"], "pair": x["pair"], "edit_direction": x["edit_direction"]} for x in lines]
 
 
 def model_rows(model, cells, problems):
     """The released outcomes of one model, each checked against the cells: every planned call once. A missing file gives no
     outcomes (the step's common.row_file_problems names it)."""
-    rows = C.rows_if_present(f"census/outcomes/{C.row_file(model)}")
+    rows = C.rows_if_present(f"data/quotation_census/outcomes/{C.row_file(model)}")
     seen = collections.Counter()
     for o in rows:
         cell = cells.get(cell_key(o))
@@ -163,38 +163,38 @@ def recompute(model, cells, lines, rows):
 
 
 def study7_line_versions():
-    """{(line, version): the kinds of its cells} for the cells of part 2 of study7/requests/cells.json."""
+    """{(line, version): the kinds of its cells} for the cells of part 2 of data/size_comparison/requests/cells.json."""
     kinds = collections.defaultdict(set)
-    for c in C.load("study7/requests/cells.json")["cells"].values():
+    for c in C.load("data/size_comparison/requests/cells.json")["cells"].values():
         if c.get("part") == 2:
             kinds[(c.get("line"), c.get("version"))].add(c.get("kind"))
     return kinds
 
 
 def study7_inputs(rows):
-    """(entries, line versions, problems): the counts of Qwen 3.5 9B that study7/ reads. Its entries must be exactly the line
-    versions of part 2 of study7/requests/cells.json, each once, each with the kind of its cells (compared as a collection: the
+    """(entries, line versions, problems): the counts of Qwen 3.5 9B that data/size_comparison/ reads. Its entries must be exactly the line
+    versions of part 2 of data/size_comparison/requests/cells.json, each once, each with the kind of its cells (compared as a collection: the
     step study7 readings reads them in the file's order); an entry twice, a line version without an entry, an entry of no line
     version and an entry with another kind are problems that name the line and the version. The counts of each entry are
     compared with the counts that the model's census outcomes give."""
-    entries = C.load("study7/inputs/" + STUDY7_MODEL.replace("/", "__") + "_part2_counts.json")["rows"]
+    entries = C.load("data/size_comparison/inputs/" + STUDY7_MODEL.replace("/", "__") + "_part2_counts.json")["rows"]
     kinds = study7_line_versions()
     counted = collections.Counter((e.get("line"), e.get("version")) for e in entries)
     problems = []
     for line, version in sorted(set(counted) | set(kinds), key=str):
         n = counted[(line, version)]
         if (line, version) not in kinds:
-            problems.append(f"study7/inputs/ {line} {version}: an entry of no line version of part 2 of study7/requests/cells.json")
+            problems.append(f"data/size_comparison/inputs/ {line} {version}: an entry of no line version of part 2 of data/size_comparison/requests/cells.json")
         elif n == 0:
-            problems.append(f"study7/inputs/ {line} {version}: a line version of part 2 of study7/requests/cells.json without an entry")
+            problems.append(f"data/size_comparison/inputs/ {line} {version}: a line version of part 2 of data/size_comparison/requests/cells.json without an entry")
         elif n > 1:
-            problems.append(f"study7/inputs/ {line} {version}: {n} entries, not one")
+            problems.append(f"data/size_comparison/inputs/ {line} {version}: {n} entries, not one")
         if len(kinds.get((line, version), ())) > 1:
-            problems.append(f"study7/requests/cells.json {line} {version}: the cells of the line version have more than one kind")
+            problems.append(f"data/size_comparison/requests/cells.json {line} {version}: the cells of the line version have more than one kind")
     for e in entries:
         want = kinds.get((e.get("line"), e.get("version")), set())
         if len(want) == 1 and e.get("kind") not in want:
-            problems.append(f"study7/inputs/ {e.get('line')} {e.get('version')}: kind {e.get('kind')!r}, not the kind of its cells "
+            problems.append(f"data/size_comparison/inputs/ {e.get('line')} {e.get('version')}: kind {e.get('kind')!r}, not the kind of its cells "
                             f"({next(iter(want))})")
     by = collections.defaultdict(list)
     for o in rows:
@@ -204,12 +204,12 @@ def study7_inputs(rows):
         for sentence in ("N", "U"):
             mine = by.get((e.get("line"), e.get("version"), sentence), [])
             if {s: C.exact_sum(o["status"] == s for o in mine) for s in R.STATUSES} != e.get(sentence):
-                problems.append(f"study7/inputs/ {e.get('line')} {e.get('version')} {sentence}: not the counts of the census outcomes")
+                problems.append(f"data/size_comparison/inputs/ {e.get('line')} {e.get('version')} {sentence}: not the counts of the census outcomes")
     return len(entries), len(kinds), problems
 
 
 FIGURE_STEP = "census gradient figure"
-FIGURE_MAKERS = ("body",)                # the function of census_gradient that makes the body of census/expected/, called below
+FIGURE_MAKERS = ("body",)                # the function of census_gradient that makes the body of data/quotation_census/expected/, called below
 
 
 def figure(report, results, reproduced):
@@ -225,9 +225,9 @@ def figure(report, results, reproduced):
     except (ValueError, KeyError, TypeError) as exc:
         report(FIGURE_STEP, False, f"not computed: {exc!r}")
         return
-    expected = C.load("census/expected/gradient_33_pairs.json")
+    expected = C.load("data/quotation_census/expected/gradient_33_pairs.json")
     diff = C.differences(pairs, expected)
-    same, n, problems = C.compare_bodies("census", lambda maker: {"body": GR.body}[maker](pairs, middle), FIGURE_MAKERS)
+    same, n, problems = C.compare_bodies("data/quotation_census", lambda maker: {"body": GR.body}[maker](pairs, middle), FIGURE_MAKERS)
     report(FIGURE_STEP, not diff and same, f"{C.leaves(expected):,} numbers and labels of the pairs compared exactly; {n} figure body "
                                            f"(the .tex file of expected/, made by its one maker) {'equal' if same else 'DIFFERENT'} "
                                            "from the second line on", diff + problems)
@@ -235,8 +235,8 @@ def figure(report, results, reproduced):
 
 def run(report, names, clock, results=None):
     results = {} if results is None else results
-    cells = C.load("census/requests/cells.json")["cells"]
-    problems = C.row_file_problems("census/outcomes", [C.row_file(m) for m in MODELS])
+    cells = C.load("data/quotation_census/requests/cells.json")["cells"]
+    problems = C.row_file_problems("data/quotation_census/outcomes", [C.row_file(m) for m in MODELS])
     lines = line_table(cells, problems)
     rows_by_model = {}
     for m in MODELS:
@@ -251,33 +251,33 @@ def run(report, names, clock, results=None):
             report(step, False, "not computed, because the released outcomes are not the planned calls")
         return
     derived = C.census_counts_csv(rows_by_model)
-    printed = C.text_bytes("census/counts_by_line_and_source.csv")       # its bytes: another line end is a difference
+    printed = C.text_bytes("data/quotation_census/counts_by_line_and_source.csv")       # its bytes: another line end is a difference
     entries, versions, wrong = study7_inputs(rows_by_model[STUDY7_MODEL])
     same = derived == printed
     report("census counts", same and not wrong, f"{len(derived.splitlines()) - 1:,} rows of counts by model, line, source, version "
                                                 f"and sentence {'equal' if same else 'DIFFERENT'} byte for byte; the {entries} "
-                                                f"entries of study7/inputs/ exactly the {versions} line versions of part 2 of "
-                                                f"study7/requests/cells.json, each once with the kind of its cells, and equal to the "
+                                                f"entries of data/size_comparison/inputs/ exactly the {versions} line versions of part 2 of "
+                                                f"data/size_comparison/requests/cells.json, each once with the kind of its cells, and equal to the "
                                                 f"census outcomes",
-           ([] if same else ["census/counts_by_line_and_source.csv differs from the counts derived from the outcomes"]) + wrong)
+           ([] if same else ["data/quotation_census/counts_by_line_and_source.csv differs from the counts derived from the outcomes"]) + wrong)
     mine = C.plain({m: R.plain(recompute(m, cells, lines, rows_by_model[m])) for m in MODELS})
-    expected = C.load("census/expected/readings.json")
+    expected = C.load("data/quotation_census/expected/readings.json")
     diff = C.differences(mine, expected)
     report("census readings", not diff, f"{C.leaves(expected):,} numbers and labels of the reading compared exactly", diff)
     reproduced = not diff
     results["census"] = mine
     results["census_rows"] = rows_by_model
-    census = census_of(C.load("census/lines.json")["lines"])
+    census = census_of(C.load("data/quotation_census/lines.json")["lines"])
     calls_by_model = {m: released_calls(rows_by_model[m]) for m in MODELS}
     groups = C.plain(line_groups(cells, census, calls_by_model))
-    expected = C.load("census/expected/line_groups.json")
+    expected = C.load("data/quotation_census/expected/line_groups.json")
     diff = C.differences(groups, expected)
     report("census line groups", not diff, f"{C.leaves(expected):,} numbers and labels of the groups of lines compared exactly", diff)
     reproduced = reproduced and not diff
     results["census_groups"] = groups
     print(f"      intervals: {RESAMPLES:,} resamples per interval ({clock()} s)", flush=True)
     mine = C.plain(intervals(cells, census, calls_by_model))
-    expected = C.load("census/expected/intervals.json")
+    expected = C.load("data/quotation_census/expected/intervals.json")
     diff = C.differences(mine, expected)
     report("census intervals", not diff, f"{C.leaves(expected):,} numbers and labels of the intervals compared exactly", diff)
     figure(report, results, reproduced)

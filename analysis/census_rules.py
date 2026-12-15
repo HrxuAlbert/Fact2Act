@@ -1,4 +1,4 @@
-"""Reading rules of the quotation census (folder census/): the tallies per line and version, the pairs and the
+"""Reading rules of the quotation census (folder data/quotation_census/): the tallies per line and version, the pairs and the
 criteria. read_call(), which reads the raw attempts of a call, is not copied; analysis/census_reproduce.py
 gives these functions the released reading of each call instead.
 

@@ -1,4 +1,4 @@
-"""The intervals of the census's pooled rates (census/expected/intervals.json): resampling lines and sources, and
+"""The intervals of the census's pooled rates (data/quotation_census/expected/intervals.json): resampling lines and sources, and
 leaving one source out. analysis/census_reproduce.py gives describe() the tallies of the released calls.
 
 Verbatim copy (whole source lines) of these names, except the calls of sum (below), copied by the release builder from a file with SHA-256

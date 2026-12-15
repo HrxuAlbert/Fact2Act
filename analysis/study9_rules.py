@@ -1,4 +1,4 @@
-"""Reading rules of the setting and instruction check (folder study9/), fixed before the run. setting() and existing_setting()
+"""Reading rules of the setting and instruction check (folder data/setting_instruction_check/), fixed before the run. setting() and existing_setting()
 read raw records through the Study 7 reading script (S7) and through PACKAGE6, and source_of() calls supplementary_started();
 none of these is copied, and analysis/study9_reproduce.py answers them from the released facts. The first version of this
 script, which the unit split imports, has the same arm_record, with_interval, difference, by_unit_count and

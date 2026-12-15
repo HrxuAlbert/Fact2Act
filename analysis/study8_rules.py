@@ -1,4 +1,4 @@
-"""Reading rules of the reasoning comparison (folder study8/), fixed before the run. setting() reads each model's attempt log
+"""Reading rules of the reasoning comparison (folder data/reasoning_comparison/), fixed before the run. setting() reads each model's attempt log
 through two functions of the Study 7 reading script; analysis/study8_reproduce.py answers them from the released facts.
 
 Verbatim copy (whole source lines) of these names, except the calls of sum (below), copied by the release builder from a file with SHA-256

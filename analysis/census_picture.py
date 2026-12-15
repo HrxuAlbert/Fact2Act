@@ -1,4 +1,4 @@
-"""The drawing of the gradient figure of the paper (census/expected/gen_fig_gradient_body.tex): a heading, one row per
+"""The drawing of the gradient figure of the paper (data/quotation_census/expected/gen_fig_gradient_body.tex): a heading, one row per
 model, and in each column a track with a tick for the share without a reviewer sentence, a bar for the share with
 it, and the two shares as labels. analysis/census_gradient.py gives picture() the rows. Only the functions and
 constants that this figure uses are copied.

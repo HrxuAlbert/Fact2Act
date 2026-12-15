@@ -1,5 +1,5 @@
-"""Reading rules of the size comparison (folder study7/), fixed before the run. part1_readings() calls study6(), which the reading
-script defined to import the rules of study6/; analysis/study7_reproduce.py sets it to analysis/study6_rules.py.
+"""Reading rules of the size comparison (folder data/size_comparison/), fixed before the run. part1_readings() calls study6(), which the reading
+script defined to import the rules of data/supplementary_comparisons/; analysis/study7_reproduce.py sets it to analysis/study6_rules.py.
 
 Verbatim copy (whole source lines) of these names, except the calls of sum (below), copied by the release builder from a file with SHA-256
 e91a1b16c41409c413ff7bc98f36bc4f57d3b8f4f83194035639844fccc9b5bc; only the import lines are added:

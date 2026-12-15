@@ -1,7 +1,7 @@
-"""The setting and instruction check (folder study9/): recompute its readings and the post hoc unit split from the files of this
-release, compare them with study9/expected/, and regenerate three table bodies of the paper.
+"""The setting and instruction check (folder data/setting_instruction_check/): recompute its readings and the post hoc unit split from the files of this
+release, compare them with data/setting_instruction_check/expected/, and regenerate three table bodies of the paper.
 
-Called by reproduce.py at the top of the release, after study8/. Four steps, each reported on one line:
+Called by reproduce.py at the top of the release, after data/reasoning_comparison/. Four steps, each reported on one line:
   requests   rebuild the 720 standard and the 720 reduced requests and 10 x 720 bodies; with the original names put back, each equals
              the digest frozen before the run
   units      the row files of outputs/ are exactly those of the ten models, and the only row file of inputs/ is
@@ -9,7 +9,7 @@ Called by reproduce.py at the top of the release, after study8/. Four steps, eac
              records are exactly its 1,296 scheduled calls, each once, with the response text (a call without a response or
              without any record, and a call whose text is not released, is a row without text); the facts of the received
              responses of the existing records of the three models of Part A cover their 1,296 calls each, each once
-  readings   read every call as the reading script does; take the existing arm of each model from study6/ (arm A) or study7/ (part
+  readings   read every call as the reading script does; take the existing arm of each model from data/supplementary_comparisons/ (arm A) or data/size_comparison/ (part
              1); for Part A, take the facts of every received response of both arms for the reasoning setting; recompute every
              entry of expected/readings.json with the rules fixed before the run, and every entry of expected/unit_split.json (the
              same rules on the existing records, split by the number of units the scenario asks for: chosen after the results were
@@ -22,7 +22,7 @@ Called by reproduce.py at the top of the release, after study8/. Four steps, eac
 The assembly below follows the functions that made the values of record (run in the reading script, run in the script of the unit
 split), entry by entry. The reading script reads raw records in three places: the attempt log of a model's new arm and the call
 records of its existing records (Study 6 arm A) for the reasoning setting, and the journal of the supplementary unit for the loading
-rule. Here they are answered from the released facts (Records, and supplementary_started from study9/requests/schedule.json). Numbers
+rule. Here they are answered from the released facts (Records, and supplementary_started from data/setting_instruction_check/requests/schedule.json). Numbers
 are added with common.exact_sum, as in the copied rules. Standard library only; Python 3.9 or later.
 """
 import json
@@ -35,10 +35,10 @@ import study9_rules as R
 import study9_tables as T
 import study9_unit_split as U
 
-B = C.module("study9/requests/build_requests.py", "study9_build_requests")
+B = C.module("data/setting_instruction_check/requests/build_requests.py", "study9_build_requests")
 PACKAGE, SUPPLEMENTARY = "package 0.2", "package 0.3"          # the two run packages, as the loading rule (source_of) names them
 RECORDS = {"study6": "Study 6 arm A", "study7": "Study 7 part 1"}   # the unit split's labels of the existing records (its run())
-FACTS = "study9/inputs/existing_arm_response_facts.jsonl.gz"
+FACTS = "data/setting_instruction_check/inputs/existing_arm_response_facts.jsonl.gz"
 
 
 class Records:
@@ -67,7 +67,7 @@ class Records:
 
 class RequestsFile:
     """The one thing the unit split's classification reads from the frozen requests of the test of the two parts of a doubt
-    (read_text), answered with the requests that study6/requests/build_requests.py rebuilds from this release's files."""
+    (read_text), answered with the requests that data/supplementary_comparisons/requests/build_requests.py rebuilds from this release's files."""
 
     def __init__(self, cells):
         self.text = json.dumps({k: {"arm": "A", "scenario": c["scenario"], "request": c["request"]} for k, c in cells.items()},
@@ -79,12 +79,12 @@ class RequestsFile:
 
 def existing_facts(problems):
     """{model: {call id: the call with its received responses rebuilt}} for the three models of Part A, from the released facts;
-    every call of arm A of study6/ once. A missing file gives no facts (the step's common.row_file_problems names it)."""
+    every call of arm A of data/supplementary_comparisons/ once. A missing file gives no facts (the step's common.row_file_problems names it)."""
     out = {m: {} for m in R.PART_A}
-    calls = {c["call_id"]: c["cell"] for c in C.load("study6/requests/schedule.json")["A"]}
+    calls = {c["call_id"]: c["cell"] for c in C.load("data/supplementary_comparisons/requests/schedule.json")["A"]}
     for r in C.rows_if_present(FACTS):
         if r.get("model") not in out or r.get("call_id") not in calls or r["call_id"] in out[r["model"]] or r.get("cell") != calls[r["call_id"]]:
-            problems.append(f"{r.get('model')} {r.get('call_id')}: not a call of arm A of study6/, or listed twice")
+            problems.append(f"{r.get('model')} {r.get('call_id')}: not a call of arm A of data/supplementary_comparisons/, or listed twice")
             continue
         out[r["model"]][r["call_id"]] = {"cell": r["cell"], "attempts": [C.setting_record(f) for f in r["responses"]]}
     for m, got in out.items():
@@ -105,7 +105,7 @@ def existing_arm(model, results):
 
 
 def readings(plan, rows_by_model, results, started):
-    """The entries of the readings of record that the released fields allow (see study9/expected/excluded.json)."""
+    """The entries of the readings of record that the released fields allow (see data/setting_instruction_check/expected/excluded.json)."""
     models, labels = {}, {}
     for m in R.MODELS:
         before = R.existing_setting(m) if R.PART[m] == "A" else None
@@ -134,10 +134,10 @@ def readings(plan, rows_by_model, results, started):
 
 
 def unit_split(results):
-    """The entries of the unit split of record that the released fields allow (see study9/expected/excluded.json): the seventeen
+    """The entries of the unit split of record that the released fields allow (see data/setting_instruction_check/expected/excluded.json): the seventeen
     models of the paper, the seven that stay with the named line and the ten that follow the refuted doubt (the first version of the
     reading script lists the ten; they are the seven of Part B and the three it leaves out by addendum 3, in that order)."""
-    built = S6P.B.cells(C.load("scenarios/materials.json"), C.load("study6/requests/request_template.json"))
+    built = S6P.B.cells(C.load("data/scenarios/materials.json"), C.load("data/supplementary_comparisons/requests/request_template.json"))
     U.REQUESTS6 = RequestsFile(built)
     units, models = U.classification(), {}
     for group, names in (("stays", U.STAY), ("follows", R.PART_B + R.NOT_RUN_ADDENDUM_3)):
@@ -156,26 +156,26 @@ def unit_split(results):
 
 
 MAKERS = ("request_table", "setting_table", "unit_split_table")   # the functions of study9_tables that make the bodies of
-                                                                   # study9/expected/, called at the end of run()
+                                                                   # data/setting_instruction_check/expected/, called at the end of run()
 
 
 def run(report, names, clock, results=None):
     results = {} if results is None else results
-    listed, routes = C.load("study9/requests/cells.json"), B.routes()
+    listed, routes = C.load("data/setting_instruction_check/requests/cells.json"), B.routes()
     check = B.check(B.cells(), names, listed, routes)
     report("study9 requests", check["ok"], f"{check['standard_equal']} of {check['requests']} standard and {check['reduced_equal']} of "
                                            f"{check['requests']} reduced requests and {C.exact_sum(check['bodies_equal'].values())} of "
                                            f"{len(routes) * check['requests']} bodies of {len(routes)} models equal to the frozen digests")
 
-    schedule = C.load("study9/requests/schedule.json")
+    schedule = C.load("data/setting_instruction_check/requests/schedule.json")
     plan = S7P.plan_of(listed["cells"], schedule)
-    problems = C.row_file_problems("study9/outputs", [C.row_file(m) for m in R.MODELS]) + \
-        C.row_file_problems("study9/inputs", [FACTS.rsplit("/", 1)[1]])
+    problems = C.row_file_problems("data/setting_instruction_check/outputs", [C.row_file(m) for m in R.MODELS]) + \
+        C.row_file_problems("data/setting_instruction_check/inputs", [FACTS.rsplit("/", 1)[1]])
     rows_by_model = {}
     if set(R.MODELS) != set(routes):
         problems.append("the models of routes.json are not the models of the reading rules")
     for m in R.MODELS:
-        rows_by_model[m] = S7P.model_rows("study9", m, plan, problems)
+        rows_by_model[m] = S7P.model_rows("data/setting_instruction_check", m, plan, problems)
         print(f"      {m}: read ({clock()} s)", flush=True)
     existing = existing_facts(problems)
     rows = [r for x in rows_by_model.values() for r in x]
@@ -189,7 +189,7 @@ def run(report, names, clock, results=None):
         report("study9 tables", False, "not regenerated, because the readings were not computed")
         return
     if "study7_rows" not in results:
-        report("study9 readings", False, "not computed, because the records of study7/ were not read")
+        report("study9 readings", False, "not computed, because the records of data/size_comparison/ were not read")
         report("study9 tables", False, "not regenerated, because the readings were not computed")
         return
 
@@ -201,12 +201,12 @@ def run(report, names, clock, results=None):
     R._existing_setting.clear()
     mine = C.plain(readings(plan, rows_by_model, results, started))
     split = C.plain(unit_split(results))
-    expected, expected_split = C.load("study9/expected/readings.json"), C.load("study9/expected/unit_split.json")
+    expected, expected_split = C.load("data/setting_instruction_check/expected/readings.json"), C.load("data/setting_instruction_check/expected/unit_split.json")
     diff = C.differences(mine, expected) + [f"(unit split) {d}" for d in C.differences(split, expected_split)]
     report("study9 readings", not diff, f"{C.leaves(expected):,} numbers and labels of the readings and {C.leaves(expected_split):,} of "
                                         f"the unit split compared exactly", diff)
     results["study9"] = mine
     T.R, T.U = mine, split
-    ok, n, problems = C.compare_bodies("study9", lambda maker: getattr(T, maker)(), MAKERS)
+    ok, n, problems = C.compare_bodies("data/setting_instruction_check", lambda maker: getattr(T, maker)(), MAKERS)
     report("study9 tables", ok, f"{n} table bodies of the paper (the .tex files of expected/, one for each table maker of the folder) "
                                 "regenerated from the recomputed readings, equal from the second line on", problems)

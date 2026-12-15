@@ -1,0 +1,61 @@
+{
+ "excluded": [
+  {
+   "entry": "package",
+   "reason": "the folder of the run package on the machine that ran the study"
+  },
+  {
+   "entry": "data_labels",
+   "reason": "the labels of the run's call records (model outputs rather than a rehearsal); the call records are not released"
+  },
+  {
+   "entry": "script_sha256",
+   "reason": "a digest of the working file of the reading script; the header of analysis/study7_rules.py gives the digest of the file it was copied from"
+  },
+  {
+   "entry": "design_sha256",
+   "reason": "digests of two files of the run package (its requests and schedule); data/size_comparison/requests/ lists the digest of every request instead"
+  },
+  {
+   "entry": "meaning",
+   "reason": "not in English"
+  },
+  {
+   "entry": "models/*/status",
+   "reason": "whether the model's call records are a safe basis for the readings (no call recorded twice or under another cell, and the attempts of each call record equal to the attempt log); the call records are not released, and the builder checked each of these"
+  },
+  {
+   "entry": "models/*/completion/calls_recorded_after_a_resume",
+   "reason": "how many call records a process wrote after the unit was resumed: run procedure"
+  },
+  {
+   "entry": "models/*/completion/calls_read_from_attempts_jsonl_without_a_call_record",
+   "reason": "how many calls the reading script read from the attempt log for want of a call record: run procedure (the builder refuses such a call; there is none)"
+  },
+  {
+   "entry": "models/*/completion/returned_models",
+   "reason": "the model name in the provider's raw response, counted over every received response including those a call did not use; the raw responses are not released (the builder compared these names with this entry)"
+  },
+  {
+   "entry": "models/*/completion/providers",
+   "reason": "the serving provider that the raw responses name: routing"
+  },
+  {
+   "entry": "models/*/completion/interface_checks_passed",
+   "reason": "whether the unit's checks of its first calls passed: run procedure"
+  },
+  {
+   "entry": "models/*/completion/unit_ended",
+   "reason": "whether the unit has its end record: run procedure"
+  },
+  {
+   "entry": "models/*/completion/reported_cost_usd",
+   "reason": "the cost that the provider reported: cost"
+  },
+  {
+   "entry": "models/*/completion/data_labels",
+   "reason": "the label that marks the call records as model outputs rather than a rehearsal; the call records are not released"
+  }
+ ],
+ "identifiers": "Keys under values that name a real quotation line are anonymized line identifiers (L01...), numbered in the sorted order of the census's own identifiers; no value is changed."
+}

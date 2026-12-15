@@ -3,8 +3,8 @@ files, gzipped JSON Lines files, the row files that a data folder must hold, tex
 a path, the call identifiers that occur more than once among released rows, the exact comparison of two JSON values, the
 comparison of the regenerated table bodies with the bodies printed in the paper (the bodies of a folder exactly those that its
 tables.json lists, and its makers exactly those of the folder), and exact_sum, which every module of analysis/ uses to add
-numbers. For the folders study7/, study8/ and study9/ also: the attempt record rebuilt from its released facts, the reading of a
-released row, and the counts of planned calls that the readings report. For census/: the vocabularies of the line table and the
+numbers. For the folders data/size_comparison/, data/reasoning_comparison/ and data/setting_instruction_check/ also: the attempt record rebuilt from its released facts, the reading of a
+released row, and the counts of planned calls that the readings report. For data/quotation_census/: the vocabularies of the line table and the
 counts by service line and source. Standard library only; Python 3.9 or later."""
 import collections
 import gzip
@@ -22,12 +22,12 @@ RECEIVED = "RESPONSE_RECEIVED"
 FACT_FIELDS = ("status", "finish", "reasoning_tokens", "usage_reasoning_tokens", "reasoning_chars", "detail_reasoning_chars",
                "reasoning_text_returned", "shows_reasoning", "usage_known")
 FACT9_EXTRA = ("raw_response", "raw_reasoning_blocks", "raw_reasoning_tokens", "usage_detail_reasoning_tokens", "thinking_blocks",
-               "detail_thinking_blocks")                   # study9/: what the rule of the reasoning setting reads besides FACT_FIELDS
+               "detail_thinking_blocks")                   # data/setting_instruction_check/: what the rule of the reasoning setting reads besides FACT_FIELDS
 SETTING9_FIELDS = ("status", "reasoning_tokens", "usage_reasoning_tokens", "reasoning_text_returned", "shows_reasoning") + FACT9_EXTRA
 WITH_A_CALL_RECORD = ("response_received", "recorded_without_a_response")      # the classes of a call that has a call record
 NO_RECORD_READING = {"readable": False, "status": None, "action": None, "tokens": None, "finish": None, "twice_same_status": False,
                      "reason": "no record"}
-TEXT_WITHHELD = "text_withheld"          # a row whose text is not released carries this field (README, "Texts not released")
+TEXT_WITHHELD = "text_withheld"          # a row whose text is not released carries this field (docs/REFERENCE.md, "Texts not released")
 WITHHELD_BECAUSE = "holds a character outside English text"
 
 
@@ -158,7 +158,7 @@ def row_file(model):
 def row_file_problems(folder, names):
     """The problems of a data folder (folder: relative to the top, without a final /) whose row files, the files whose names
     end in .jsonl.gz, must be exactly the files named (one for each model that the step reads there): a row file that the step
-    does not read, and a missing row file, each named. Other files of the folder, such as study6/outcomes/episode_ends.json,
+    does not read, and a missing row file, each named. Other files of the folder, such as data/supplementary_comparisons/outcomes/episode_ends.json,
     are not row files."""
     path = TOP / folder
     have = {p.name for p in path.iterdir() if p.name.endswith(".jsonl.gz") and p.is_file()} if path.is_dir() else set()
@@ -289,8 +289,8 @@ def response_record(fact):
 
 
 def setting_record(fact):
-    """study9/: an attempt record rebuilt from the facts released for one received response, with the fields that the rule of the
-    reasoning setting of study9/ (shows_reasoning in analysis/study9_rules.py) reads and no other. When the record held the
+    """data/setting_instruction_check/: an attempt record rebuilt from the facts released for one received response, with the fields that the rule of the
+    reasoning setting of data/setting_instruction_check/ (shows_reasoning in analysis/study9_rules.py) reads and no other. When the record held the
     provider's raw response (raw_response), the rule reads only that: the number of thinking blocks, reasoning output items and
     non-empty message reasoning in it (raw_reasoning_blocks, rebuilt as that many thinking blocks) and the largest reasoning token
     count its usage reports (raw_reasoning_tokens). Otherwise it reads the record's own reasoning counts (reasoning_tokens,
@@ -362,7 +362,7 @@ CENSUS_LABELS = {"classification": ("UNSTATED", "STATED", "TERM_IN_DEVICE_LINE")
 
 
 def census_label_ok(key, value):
-    """A label of census/lines.json is one of its fixed values (a boolean only where a boolean is meant, null only where allowed)."""
+    """A label of data/quotation_census/lines.json is one of its fixed values (a boolean only where a boolean is meant, null only where allowed)."""
     return any(value is a if a is None or isinstance(a, bool) else (type(value) is str and value == a) for a in CENSUS_LABELS[key])
 
 
@@ -371,7 +371,7 @@ CENSUS_COUNTS_HEADER = "model,line,source,version,sentence,planned,readable,MET,
 
 
 def census_counts_csv(rows_by_model):
-    """census/counts_by_line_and_source.csv from the census outcomes: for each model (in the order given), line, source, version and
+    """data/quotation_census/counts_by_line_and_source.csv from the census outcomes: for each model (in the order given), line, source, version and
     sentence (lines and sources by their identifiers, versions D, S, U, sentences in the order of CENSUS_SENTENCES), the planned
     calls (one outcome row each), the readable calls, and the count of each status among the readable calls."""
     out = [CENSUS_COUNTS_HEADER]

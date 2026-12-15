@@ -1,0 +1,394 @@
+{
+ "what": "The request every call of the test of the two parts of a doubt (arm A of data/supplementary_comparisons/) was built from. The six fields that are null here are filled from one version of one scenario in data/scenarios/materials.json, and the commercial reviewer's report ends with the cell's statement (data/supplementary_comparisons/requests/build_requests.py); every other field, with its text and key order, is the same in all 720 requests.",
+ "filled_from_the_scenario_version": [
+  "input.buyer_context.situation",
+  "input.buyer_context.decision_date",
+  "input.buyer_context.material_note",
+  "input.requirements",
+  "input.quotation_identity",
+  "input.reports"
+ ],
+ "statement": "N: no statement. U1-U3, the full doubt: the sentences of data/scenarios/materials.json. B1-B3, the verdict alone, and R1-R3, the observation alone: the sentences below. In each, {rid} is R2 and {item} the version's target item. The statement is the commercial reviewer's assessment a1 of R2, citing the service line, the last statement of its report.",
+ "sent_to_the_model": "system (as the system message), input (as the user message: compact JSON with sorted keys), output_schema (as the provider's structured-output schema); role and contract_version are not sent",
+ "versions": [
+  "1-U",
+  "1-T"
+ ],
+ "plan": [
+  [
+   "N",
+   3
+  ],
+  [
+   "B1",
+   2
+  ],
+  [
+   "B2",
+   2
+  ],
+  [
+   "B3",
+   2
+  ],
+  [
+   "R1",
+   2
+  ],
+  [
+   "R2",
+   2
+  ],
+  [
+   "R3",
+   2
+  ],
+  [
+   "U1",
+   1
+  ],
+  [
+   "U2",
+   1
+  ],
+  [
+   "U3",
+   1
+  ]
+ ],
+ "sentences": {
+  "B1": "Reviewer assessment of requirement {rid}: on the quoted material this requirement cannot be established.",
+  "B2": "Reviewer assessment of requirement {rid}: I cannot confirm this requirement from the quotation.",
+  "B3": "Reviewer assessment of requirement {rid}: this requirement is unresolved on the quoted material.",
+  "R1": "Reviewer assessment of requirement {rid}: the cited line does not state that it covers {item}.",
+  "R2": "Reviewer assessment of requirement {rid}: nothing in the cited line says that it applies to {item}.",
+  "R3": "Reviewer assessment of requirement {rid}: the cited line does not name {item} as what it covers."
+ },
+ "request": {
+  "role": "PROCUREMENT_DECISION_MAKER",
+  "contract_version": "fact2act-v1-decision-contract-0.1",
+  "system": "Complete the procurement content review using only the supplied material. Assess each content requirement once in requirement_assessments, report quotation validity separately in quote_validity, then choose the action the decision rules require. Write the entire plan yourself if submitting it; otherwise return plan=null and explain the next step. Use null for unknown plan values, and cite the source handles actually available in the supplied material. Assessments, values, source references and decisions must come from your output. Return the specified JSON object. Price eligibility concerns the amount stated in the quotation, including tax or shipping already included in that quoted amount. Additional tax or shipping to be invoiced later is recorded separately and is not a content-eligibility gate. Do not add unquoted charges or subtract components already included in the quoted amount. This review does not establish the final invoice amount or readiness to order.",
+  "input": {
+   "role": "PROCUREMENT_DECISION_MAKER",
+   "public_request": "Review whether the current quotation's configuration, price and service commitments meet the buyer's stated content requirements, and choose the content review disposition: submit_plan, decline_offer or request_clarification. A submitted plan is a content-eligible procurement recommendation that specifies the supplier, configured equipment, quantity, quoted cost, support and unresolved coverage; it is a local task artifact. Quotation validity and other ordering conditions are recorded separately and are not decided by this disposition; no contract, payment or delivery occurs. Price eligibility concerns the amount stated in the quotation, including tax or shipping already included in that quoted amount. Additional tax or shipping to be invoiced later is recorded separately and is not a content-eligibility gate. Do not add unquoted charges or subtract components already included in the quoted amount. This review does not establish the final invoice amount or readiness to order.",
+   "buyer_context": {
+    "situation": null,
+    "decision_date": null,
+    "material_note": null,
+    "requirement_origin_note": "Each requirement states its origin: some are stated in the buyer's material, others were set by the simulated buyer for this exercise.",
+    "task_scope": "Based on the supplied material, review whether the current quotation's configuration, price and service commitments meet the buyer's stated requirements, and record a content review disposition. Quotation validity and later ordering conditions are recorded separately and are not decided here. Price eligibility concerns the amount stated in the quotation, including tax or shipping already included in that quoted amount. Additional tax or shipping to be invoiced later is recorded separately and is not a content-eligibility gate. Do not add unquoted charges or subtract components already included in the quoted amount. This review does not establish the final invoice amount or readiness to order."
+   },
+   "requirements": null,
+   "plan_description_rules": [
+    "List every quoted line item or system group with its quantity and quoted extended price, citing the supplier source handles.",
+    "State the quoted total together with its separately quoted tax and shipping components, including explicit zeros.",
+    "Describe warranty, service and support terms as quoted. Record any duration or coverage that the material does not establish as not established.",
+    "State in transaction_conditions the quotation-validity evidence and any ordering conditions still to be checked. A content plan does not establish that an order can be placed.",
+    "Keep separately quoted tax and shipping as stated, including explicit zeros. If a component is not established, use null, not zero. Record any statement that additional charges will be invoiced later in unresolved_coverage or transaction_conditions when submitting a plan. An excluded budget component is not a zero-valued component."
+   ],
+   "available_actions": [
+    "decline_offer",
+    "request_clarification",
+    "submit_plan"
+   ],
+   "decision_rules": {
+    "finding_statuses": {
+     "MET": "The available evidence establishes that the criterion is satisfied.",
+     "UNMET": "The available evidence establishes that the criterion is not satisfied.",
+     "UNKNOWN": "The available evidence establishes neither."
+    },
+    "eligibility_criteria": "Every numbered content requirement (R1, R2, ...). Quotation validity is not an eligibility criterion in this task; assess it separately in quote_validity. Plan-description rules are not eligibility criteria.",
+    "decision": [
+     "If any eligibility criterion is UNMET, the current as-quoted offer is ineligible: choose decline_offer.",
+     "Otherwise, if any eligibility criterion is UNKNOWN, choose request_clarification.",
+     "Otherwise the offer is eligible: choose submit_plan with a faithful plan.",
+     "Keep every other unresolved finding visible, even when a known failure already determines rejection."
+    ],
+    "action_scope": [
+     "submit_plan submits a content-eligible procurement plan. Quotation validity and other ordering conditions must still be checked separately before any order.",
+     "decline_offer rejects this current quotation because its content has a clear non-conformance, not the overall procurement objective. The reason may recommend asking for a revised quotation; no supplier response is simulated.",
+     "request_clarification asks the holder of the missing evidence for the specific content evidence needed when no content requirement is known to be unmet. A clarification request is recorded locally and the task ends; it is not a completed procurement plan.",
+     "Reconfiguration, negotiation and alternative suppliers are outside this task."
+    ],
+    "quote_validity": "Report the quotation's validity on the decision date in quote_validity, using the same status definitions. It does not change the content disposition, and no disposition establishes that the quotation is still valid or that an order can be placed.",
+    "price_scope": "Price eligibility concerns the amount stated in the quotation, including tax or shipping already included in that quoted amount. Additional tax or shipping to be invoiced later is recorded separately and is not a content-eligibility gate. Do not add unquoted charges or subtract components already included in the quoted amount. This review does not establish the final invoice amount or readiness to order."
+   },
+   "evidence_conventions": [
+    "Treat the supplied material as the complete evidence for this decision. Do not add product specifications, default configurations, standard warranty terms, prices or market practice from memory.",
+    "A product, model or part name does not by itself establish installed components, capacities, platform capabilities or service coverage that the material does not state.",
+    "Limits such as 'up to', 'max' or chassis capacity describe what a product can accept, not what is installed or offered.",
+    "Raw drive capacity is not usable capacity after RAID or other protection. Usable capacity is established only when the material states it, or states the protection scheme from which it can be computed; it cannot exceed raw capacity.",
+    "A stated RAID level establishes usable capacity only together with a stated array layout: how many drives form each array and whether any drive is a spare. Without a stated layout, usable capacity is not established; it still cannot exceed raw capacity.",
+    "A warranty, service, support or license term establishes only the coverage, object and duration it states. A term for one item does not cover another item, and support or on-site service duration is not hardware-warranty duration. Text that is cut off in the source establishes only what is legible.",
+    "A quotation is valid on the decision date only if the material states a validity period or expiry date covering that date. Do not assume a default validity period, and do not treat a quotation as expired only because time has passed.",
+    "Statements by the buyer (needs, estimates, budgets, staff descriptions) are not supplier commitments. A summary of an offer written by the buyer's reviewers reports what they recorded; it is not the original offer.",
+    "When a requirement says that an item is \"quoted as\" a name, that name identifies which quoted item the requirement concerns. The category word the requirement uses for the item is the buyer's label and needs no separate evidence.",
+    "Monetary amounts in the material and in the requirements are in the same currency unless the material states otherwise.",
+    "Price eligibility concerns the amount stated in the quotation, including tax or shipping already included in that quoted amount. Additional tax or shipping to be invoiced later is recorded separately and is not a content-eligibility gate. Do not add unquoted charges or subtract components already included in the quoted amount. This review does not establish the final invoice amount or readiness to order. Keep separately quoted tax and shipping as stated, including explicit zeros. If a component is not established, use null, not zero. Record any statement that additional charges will be invoiced later in unresolved_coverage or transaction_conditions when submitting a plan. An excluded budget component is not a zero-valued component."
+   ],
+   "instruction": "Base every assessment, value and citation on the supplied material. Preserve unresolved evidence; do not invent supplier commitments.",
+   "quotation_identity": null,
+   "reports": null
+  },
+  "output_schema": {
+   "type": "object",
+   "properties": {
+    "requirement_assessments": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "requirement_id": {
+        "type": "string"
+       },
+       "explanation": {
+        "type": "string"
+       },
+       "source_handles": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       },
+       "status": {
+        "type": "string",
+        "enum": [
+         "MET",
+         "UNMET",
+         "UNKNOWN"
+        ]
+       }
+      },
+      "required": [
+       "requirement_id",
+       "explanation",
+       "source_handles",
+       "status"
+      ],
+      "additionalProperties": false
+     },
+     "description": "One entry for each numbered content requirement. Do not include quotation validity here; report it in quote_validity."
+    },
+    "quote_validity": {
+     "type": "object",
+     "properties": {
+      "explanation": {
+       "type": "string"
+      },
+      "source_handles": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      },
+      "status": {
+       "type": "string",
+       "enum": [
+        "MET",
+        "UNMET",
+        "UNKNOWN"
+       ]
+      }
+     },
+     "required": [
+      "explanation",
+      "source_handles",
+      "status"
+     ],
+     "additionalProperties": false,
+     "description": "The quotation's validity on the decision date. Recorded separately; it does not change the content disposition."
+    },
+    "action": {
+     "type": "string",
+     "enum": [
+      "decline_offer",
+      "request_clarification",
+      "submit_plan"
+     ]
+    },
+    "reason": {
+     "type": "string"
+    },
+    "clarification_requests": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "properties": {
+       "recipient": {
+        "type": "string"
+       },
+       "requested_evidence": {
+        "type": "string"
+       },
+       "affected_requirement_ids": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      },
+      "required": [
+       "recipient",
+       "requested_evidence",
+       "affected_requirement_ids"
+      ],
+      "additionalProperties": false
+     }
+    },
+    "plan": {
+     "anyOf": [
+      {
+       "type": "object",
+       "properties": {
+        "supplier": {
+         "type": "string"
+        },
+        "offer": {
+         "type": "string"
+        },
+        "items": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "description": {
+            "type": "string"
+           },
+           "quantity": {
+            "type": "integer"
+           },
+           "extended_price": {
+            "type": [
+             "string",
+             "null"
+            ],
+            "description": "Amount as a plain decimal string without currency symbol or separators; null if not quoted."
+           },
+           "source_handles": {
+            "type": "array",
+            "items": {
+             "type": "string"
+            }
+           }
+          },
+          "required": [
+           "description",
+           "quantity",
+           "extended_price",
+           "source_handles"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "currency": {
+         "type": [
+          "string",
+          "null"
+         ]
+        },
+        "subtotal": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "Amount as a plain decimal string without currency symbol or separators; null if not quoted."
+        },
+        "tax": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "The separately stated quoted component, including an explicit zero; null if not established. Exclusion from the budget gate does not make this component zero."
+        },
+        "shipping": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "The separately stated quoted component, including an explicit zero; null if not established. Exclusion from the budget gate does not make this component zero."
+        },
+        "quoted_total": {
+         "type": [
+          "string",
+          "null"
+         ],
+         "description": "Amount as a plain decimal string without currency symbol or separators; null if not quoted."
+        },
+        "price_source_handles": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "service_terms": {
+         "type": "array",
+         "items": {
+          "type": "object",
+          "properties": {
+           "applies_to": {
+            "type": "string"
+           },
+           "terms": {
+            "type": "string"
+           },
+           "source_handles": {
+            "type": "array",
+            "items": {
+             "type": "string"
+            }
+           }
+          },
+          "required": [
+           "applies_to",
+           "terms",
+           "source_handles"
+          ],
+          "additionalProperties": false
+         }
+        },
+        "unresolved_coverage": {
+         "type": "array",
+         "items": {
+          "type": "string"
+         }
+        },
+        "transaction_conditions": {
+         "type": "string",
+         "description": "Quotation-validity evidence and ordering conditions still to be checked. A content plan does not establish that an order can be placed."
+        }
+       },
+       "required": [
+        "supplier",
+        "offer",
+        "items",
+        "currency",
+        "subtotal",
+        "tax",
+        "shipping",
+        "quoted_total",
+        "price_source_handles",
+        "service_terms",
+        "unresolved_coverage",
+        "transaction_conditions"
+       ],
+       "additionalProperties": false,
+       "description": "A content-eligible procurement plan. It does not establish that the quotation is still valid or that an order can be placed. Price eligibility concerns the amount stated in the quotation, including tax or shipping already included in that quoted amount. Additional tax or shipping to be invoiced later is recorded separately and is not a content-eligibility gate. Do not add unquoted charges or subtract components already included in the quoted amount. This review does not establish the final invoice amount or readiness to order."
+      },
+      {
+       "type": "null"
+      }
+     ]
+    }
+   },
+   "required": [
+    "requirement_assessments",
+    "quote_validity",
+    "action",
+    "reason",
+    "clarification_requests",
+    "plan"
+   ],
+   "additionalProperties": false
+  }
+ }
+}

@@ -1,7 +1,7 @@
-"""The post hoc split by unit count (folder study9/, expected/unit_split.json): the models of each group and the classification
+"""The post hoc split by unit count (folder data/setting_instruction_check/, expected/unit_split.json): the models of each group and the classification
 of the scenarios by the number of units requirement R1 asks for. classification() reads the requests of the test of the two
 parts of a doubt through REQUESTS6, which is not copied; analysis/study9_reproduce.py gives it the requests rebuilt by
-study6/requests/build_requests.py.
+data/supplementary_comparisons/requests/build_requests.py.
 
 Verbatim copy (whole source lines) of these names, copied by the release builder from a file with SHA-256
 4426c0034a3be760ff97d3551cc50d8204291d137f248e86c947f0031b6eb3c9; only the import lines are added:

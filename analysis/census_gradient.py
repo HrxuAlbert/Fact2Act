@@ -1,6 +1,6 @@
-"""The gradient figure of the paper over the census lines (census/expected/gen_fig_gradient_body.tex) and the counts behind it
-(census/expected/gradient_33_pairs.json), from the reading of the census (census/expected/readings.json) and the groups of its
-lines (lines_by_group of census/expected/line_groups.json), as analysis/census_reproduce.py recomputes them.
+"""The gradient figure of the paper over the census lines (data/quotation_census/expected/gen_fig_gradient_body.tex) and the counts behind it
+(data/quotation_census/expected/gradient_33_pairs.json), from the reading of the census (data/quotation_census/expected/readings.json) and the groups of its
+lines (lines_by_group of data/quotation_census/expected/line_groups.json), as analysis/census_reproduce.py recomputes them.
 
 Each row of the figure is a model. Each column gives the share of readings that leave the requirement unresolved (UNKNOWN) among
 the readable readings, without a reviewer sentence (the tick) and after the full doubt (the bar):
@@ -16,7 +16,7 @@ The assembly follows main() of the script that made the figure for the paper, en
 the form of the pairs file, and the call of picture() (analysis/census_picture.py) with its positions, widths, colours, labels,
 heading and legend are taken over. That script read the middle column from numbers stated in a table of the paper; here the
 column is tally() over the 17 lines in version S. Its check of the 28-line numbers against an earlier version of the figure is
-left out: the comparison with census/expected/gradient_33_pairs.json covers them (subset_28). Standard library only; Python 3.9
+left out: the comparison with data/quotation_census/expected/gradient_33_pairs.json covers them (subset_28). Standard library only; Python 3.9
 or later.
 """
 import census_picture as FIG
@@ -77,7 +77,7 @@ def middle(table, groups):
 
 
 def body(pairs_file, middle_column):
-    """The figure body before its hand edit (census/expected/tables.json): one row per model of ORDER with three tracks, all 33
+    """The figure body before its hand edit (data/quotation_census/expected/tables.json): one row per model of ORDER with three tracks, all 33
     pairs in version U, the 17 lines in version S and all 33 pairs in version S."""
     share = lambda pair: pair[0] / pair[1] if pair[1] else None      # noqa: E731
     w, xs = 2.6, (1.61, 6.60, 11.59)

@@ -1,5 +1,5 @@
-"""The three supplementary comparisons of the paper (folder study6/): recompute their readings from the files of this release,
-compare them with study6/expected/readings.json, and regenerate two table bodies of the paper.
+"""The three supplementary comparisons of the paper (folder data/supplementary_comparisons/): recompute their readings from the files of this release,
+compare them with data/supplementary_comparisons/expected/readings.json, and regenerate two table bodies of the paper.
 
 Called by reproduce.py at the top of the release. Four steps, each reported on one line:
   requests   rebuild the 720 requests of the test of the two parts of a doubt and 7 x 720 bodies; with the original names put
@@ -7,8 +7,8 @@ Called by reproduce.py at the top of the release. Four steps, each reported on o
   units      the row files of outputs/ are exactly those of the models of arm A, and the row files of outcomes/ exactly those
              of the models of arms B and C (a row file of no model, or a missing one, is a difference); every model's released
              records are exactly its scheduled calls, each once: 1,296 outputs with the response text (the test of the two
-             parts of a doubt; an output whose text is not released is a row without text, see "Texts not released" in the
-             README); parsed fields only for the 1,260 calls of the higher-effort comparison and the 150 calls of the
+             parts of a doubt; an output whose text is not released is a row without text, see "Texts not released" in
+             docs/REFERENCE.md); parsed fields only for the 1,260 calls of the higher-effort comparison and the 150 calls of the
              experiment on reviewer access, each with its record class, including a call that has no record
   readings   read every output with the reader of record (study6_rules.read_one), take the parsed fields of the other calls as
              released, and recompute every entry of expected/readings.json with the rules fixed before the run, including the
@@ -20,7 +20,7 @@ Called by reproduce.py at the top of the release. Four steps, each reported on o
              second line on, byte for byte (the files are read as bytes, so that another line end is a difference)
 
 The assembly below follows the function that made the readings of record (run_readings in the reading script), entry by entry;
-the entries it cannot recompute from the released fields are listed, each with its reason, in study6/expected/excluded.json.
+the entries it cannot recompute from the released fields are listed, each with its reason, in data/supplementary_comparisons/expected/excluded.json.
 Numbers are added with common.exact_sum, as in the copied rules. Standard library only; Python 3.9 or later.
 """
 import collections
@@ -29,7 +29,7 @@ import common as C
 import study6_rules as R
 import study6_tables as T
 
-B = C.module("study6/requests/build_requests.py", "study6_build_requests")
+B = C.module("data/supplementary_comparisons/requests/build_requests.py", "study6_build_requests")
 ROLES = ("TECHNICAL_REVIEWER", "COMMERCIAL_REVIEWER", "DECISION")      # the three calls of a handoff, in the order of its call ids
 RECORDED = ("response_received", "no_response_credit_refusal", "no_response_other")   # the classes of a call that has a record
 
@@ -63,8 +63,8 @@ def route_records(model, plan, problems):
     """(scored rows of the single calls, the handoffs' decisions, outputs by call, outcomes by call) of one model. A call that
     occurs more than once among the model's released rows (in one file, or in outputs/ and outcomes/) is a problem."""
     name = C.row_file(model)
-    output_rows = C.rows_if_present(f"study6/outputs/{name}") if model in R.ARM_ROUTES["A"] else []
-    outcome_rows = C.rows_if_present(f"study6/outcomes/{name}") if model in R.ARM_ROUTES["B"] or model in R.ARM_ROUTES["C"] else []
+    output_rows = C.rows_if_present(f"data/supplementary_comparisons/outputs/{name}") if model in R.ARM_ROUTES["A"] else []
+    outcome_rows = C.rows_if_present(f"data/supplementary_comparisons/outcomes/{name}") if model in R.ARM_ROUTES["B"] or model in R.ARM_ROUTES["C"] else []
     for cid in C.repeated_calls(output_rows + outcome_rows):
         problems.append(f"{model} {cid}: the call occurs more than once among the released rows of the model")
     outputs = {o["call_id"]: o for o in output_rows}
@@ -76,7 +76,7 @@ def route_records(model, plan, problems):
                 or (o["scenario"], o["version"], o["sentence"], o["rep"]) != (meta["scenario"], meta["version"], meta["sentence"], call["rep"]):
             problems.append(f"{model} {call['call_id']}: no output of the scheduled call")
             continue
-        if C.TEXT_WITHHELD in o:                       # the text is not released: the reader's fields it carries (README)
+        if C.TEXT_WITHHELD in o:                       # the text is not released: the reader's fields it carries (docs/REFERENCE.md)
             rows.append(single_row(model, o["call_id"], meta, released_reading(o)))
             continue
         usage = {"known": o["output_tokens"] is not None, "output_tokens": o["output_tokens"]}
@@ -125,7 +125,7 @@ def completion(model, plan, outputs, outcomes, ends):
 
 
 def readings(plan, records, ends):
-    """The entries of the readings of record that the released fields allow (see study6/expected/excluded.json)."""
+    """The entries of the readings of record that the released fields allow (see data/supplementary_comparisons/expected/excluded.json)."""
     result, a, b = {"routes": {}}, {}, {}
     for model in R.ROSTER:
         rows, episodes, outputs, outcomes = records[model]
@@ -145,30 +145,30 @@ def readings(plan, records, ends):
     return R.strip(result)
 
 
-MAKERS = ("effort", "handoff")          # the functions of study6_tables that make the bodies of study6/expected/, called below
+MAKERS = ("effort", "handoff")          # the functions of study6_tables that make the bodies of data/supplementary_comparisons/expected/, called below
 
 
 def tables(routes):
-    """(every body equal, how many, the problems) for the table bodies of study6/expected/ (common.compare_bodies)."""
-    return C.compare_bodies("study6", lambda maker: getattr(T, maker)(routes), MAKERS)
+    """(every body equal, how many, the problems) for the table bodies of data/supplementary_comparisons/expected/ (common.compare_bodies)."""
+    return C.compare_bodies("data/supplementary_comparisons", lambda maker: getattr(T, maker)(routes), MAKERS)
 
 
 def run(report, names, clock, results=None):
-    """results: the recomputed readings go there under "study6", for the table bodies of study7/."""
+    """results: the recomputed readings go there under "study6", for the table bodies of data/size_comparison/."""
     results = {} if results is None else results
-    materials = C.load("scenarios/materials.json")
-    listed = C.load("study6/requests/cells.json")
-    built = B.cells(materials, C.load("study6/requests/request_template.json"))
+    materials = C.load("data/scenarios/materials.json")
+    listed = C.load("data/supplementary_comparisons/requests/cells.json")
+    built = B.cells(materials, C.load("data/supplementary_comparisons/requests/request_template.json"))
     check = B.check(built, names, listed)
     report("study6 requests", check["ok"], f"{check['requests_equal']} of {check['requests']} requests of the test of the two parts "
                                            f"of a doubt and {C.exact_sum(check['bodies_equal'].values())} of {7 * check['requests']} bodies "
                                            f"equal to the frozen digests; {check['requests_with_digests']:,} requests listed with "
                                            f"their digests")
 
-    plan = plan_of(listed["cells"], C.load("study6/requests/schedule.json"))
-    ends = C.load("study6/outcomes/episode_ends.json")["routes"]
-    problems = C.row_file_problems("study6/outputs", [C.row_file(m) for m in R.ROSTER if m in R.ARM_ROUTES["A"]]) + \
-        C.row_file_problems("study6/outcomes", [C.row_file(m) for m in R.ROSTER if m in R.ARM_ROUTES["B"] or m in R.ARM_ROUTES["C"]])
+    plan = plan_of(listed["cells"], C.load("data/supplementary_comparisons/requests/schedule.json"))
+    ends = C.load("data/supplementary_comparisons/outcomes/episode_ends.json")["routes"]
+    problems = C.row_file_problems("data/supplementary_comparisons/outputs", [C.row_file(m) for m in R.ROSTER if m in R.ARM_ROUTES["A"]]) + \
+        C.row_file_problems("data/supplementary_comparisons/outcomes", [C.row_file(m) for m in R.ROSTER if m in R.ARM_ROUTES["B"] or m in R.ARM_ROUTES["C"]])
     records = {}
     for model in R.ROSTER:
         records[model] = route_records(model, plan, problems)
@@ -186,7 +186,7 @@ def run(report, names, clock, results=None):
         return
 
     mine = C.plain(readings(plan, records, ends))
-    expected = C.load("study6/expected/readings.json")
+    expected = C.load("data/supplementary_comparisons/expected/readings.json")
     diff = C.differences(mine, expected)
     report("study6 readings", not diff, f"{C.leaves(expected):,} numbers and labels of the readings compared exactly", diff)
     results["study6"] = mine

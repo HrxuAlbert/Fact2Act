@@ -1,19 +1,19 @@
-"""The reasoning setting switched on the same scenario requests (folder study8/): recompute the readings from the files of this
-release, compare them with study8/expected/readings.json, and regenerate two table bodies of the paper.
+"""The reasoning setting switched on the same scenario requests (folder data/reasoning_comparison/): recompute the readings from the files of this
+release, compare them with data/reasoning_comparison/expected/readings.json, and regenerate two table bodies of the paper.
 
-Called by reproduce.py at the top of the release, after study7/. Five steps, each reported on one line:
+Called by reproduce.py at the top of the release, after data/size_comparison/. Five steps, each reported on one line:
   requests   rebuild the 720 scenario requests and 6 x 720 bodies; with the original names put back, each equals the digest frozen
              before the run
   units      the row files of outputs/ are exactly those of the six models (a row file of no model, or a missing one, is a
              difference); every model's released records are exactly its 1,296 scheduled calls, each once, with the response text
              (a call without a response, and a call whose text is not released, is a row without text)
-  reasoning  for every model, the rows of study8/reasoning/ are exactly the calls whose used response (the fact at position
+  reasoning  for every model, the rows of data/reasoning_comparison/reasoning/ are exactly the calls whose used response (the fact at position
              attempt of the row's attempts) returned reasoning text, each once, each with call_id and reasoning_text (null with
              text_withheld) and nothing else; a model with no such call has no file; a missing folder or file is a difference.
              Nothing is computed from these texts
   readings   read every call as the reading script does; take the facts released for every received response (including cut-off
-             first answers) for the reasoning setting; take the existing arm of each model from study7/ (Study 7's part 1) or
-             study6/ (arm A); recompute every entry of expected/readings.json with the rules fixed before the run, including the
+             first answers) for the reasoning setting; take the existing arm of each model from data/size_comparison/ (Study 7's part 1) or
+             data/supplementary_comparisons/ (arm A); recompute every entry of expected/readings.json with the rules fixed before the run, including the
              10,000-resample intervals; numbers must be exactly equal
   tables     the bodies that expected/tables.json lists are exactly the .tex files of expected/, and the makers it names are
              exactly the two of MAKERS, each once; regenerate the paper's two tables on the reasoning setting with the table
@@ -30,7 +30,7 @@ import study7_rules as R7
 import study8_rules as R
 import studies7_8_tables as T
 
-B = C.module("study8/requests/build_requests.py", "study8_build_requests")
+B = C.module("data/reasoning_comparison/requests/build_requests.py", "study8_build_requests")
 
 
 class Records:
@@ -62,7 +62,7 @@ def used_fact(o):
 
 
 def reasoning_text_ok(r):
-    """A row of study8/reasoning/ holds call_id and reasoning_text and no other field, the text a string that is not empty; or
+    """A row of data/reasoning_comparison/reasoning/ holds call_id and reasoning_text and no other field, the text a string that is not empty; or
     call_id, reasoning_text null and text_withheld with its reason."""
     if set(r) == {"call_id", "reasoning_text"}:
         return isinstance(r["reasoning_text"], str) and bool(r["reasoning_text"].strip())
@@ -71,17 +71,17 @@ def reasoning_text_ok(r):
 
 
 def reasoning_rows(models):
-    """(rows, problems): for every model of the folder, the rows of study8/reasoning/<model>.jsonl.gz are exactly the released
+    """(rows, problems): for every model of the folder, the rows of data/reasoning_comparison/reasoning/<model>.jsonl.gz are exactly the released
     calls whose used response returned reasoning text (reasoning_text_returned of the fact at position attempt), each once, each
     with its text or without it (reasoning_text_ok). A model with no such call has no file. A missing folder, a missing file and a
     file of no model are problems."""
-    folder = C.TOP / "study8/reasoning"
+    folder = C.TOP / "data/reasoning_comparison/reasoning"
     if not folder.is_dir():
-        return 0, ["study8/reasoning/ is not in this copy of the release"]
+        return 0, ["data/reasoning_comparison/reasoning/ is not in this copy of the release"]
     files = {m.replace("/", "__") + ".jsonl.gz": m for m in models}
     n, problems = 0, [f"{p.name}: not a file of a model of this folder" for p in sorted(folder.iterdir()) if p.name not in files]
     for name, model in sorted(files.items()):
-        outputs = C.rows_if_present(f"study8/outputs/{name}")          # a missing file: the step units names it
+        outputs = C.rows_if_present(f"data/reasoning_comparison/outputs/{name}")          # a missing file: the step units names it
         expected = []
         for o in outputs:
             f = used_fact(o)
@@ -92,19 +92,19 @@ def reasoning_rows(models):
         path = folder / name
         if not path.is_file():
             if expected:
-                problems.append(f"{model}: no file study8/reasoning/{name}, but {len(expected)} used responses returned reasoning text")
+                problems.append(f"{model}: no file data/reasoning_comparison/reasoning/{name}, but {len(expected)} used responses returned reasoning text")
             continue
-        rows = C.rows(f"study8/reasoning/{name}")
+        rows = C.rows(f"data/reasoning_comparison/reasoning/{name}")
         n += len(rows)
         if not expected:
-            problems.append(f"{model}: a file study8/reasoning/{name}, but no used response returned reasoning text")
+            problems.append(f"{model}: a file data/reasoning_comparison/reasoning/{name}, but no used response returned reasoning text")
         got = [r.get("call_id") if isinstance(r, dict) else None for r in rows]
         for cid in C.repeated_calls(rows):
-            problems.append(f"{model} {cid}: listed more than once in study8/reasoning/")
+            problems.append(f"{model} {cid}: listed more than once in data/reasoning_comparison/reasoning/")
         for cid in sorted(set(got) - set(expected), key=str):
             problems.append(f"{model} {cid}: a reasoning text of a call whose used response returned none")
         for cid in sorted(set(expected) - set(got)):
-            problems.append(f"{model} {cid}: the used response returned reasoning text, and study8/reasoning/ has no row for it")
+            problems.append(f"{model} {cid}: the used response returned reasoning text, and data/reasoning_comparison/reasoning/ has no row for it")
         for r in rows:
             if not (isinstance(r, dict) and reasoning_text_ok(r)):
                 problems.append(f"{model} {r.get('call_id') if isinstance(r, dict) else r!r}: not call_id with a reasoning text, "
@@ -112,24 +112,24 @@ def reasoning_rows(models):
     return n, problems
 
 
-MAKERS = ("tab_study8", "tab_study8_secondary")     # the functions of studies7_8_tables that make the bodies of study8/expected/,
+MAKERS = ("tab_study8", "tab_study8_secondary")     # the functions of studies7_8_tables that make the bodies of data/reasoning_comparison/expected/,
                                                     # called at the end of run()
 
 
 def run(report, names, clock, results=None):
     results = {} if results is None else results
-    listed, routes = C.load("study8/requests/cells.json"), B.routes()
+    listed, routes = C.load("data/reasoning_comparison/requests/cells.json"), B.routes()
     check = B.check(B.cells(), names, listed, routes)
     report("study8 requests", check["ok"], f"{check['requests_equal']} of {check['requests']} scenario requests and "
                                            f"{C.exact_sum(check['bodies_equal'].values())} of {len(routes) * check['requests']} bodies of "
                                            f"{len(routes)} models equal to the frozen digests")
 
-    plan = S7P.plan_of(listed["cells"], C.load("study8/requests/schedule.json"))
-    problems, rows_by_model = C.row_file_problems("study8/outputs", [C.row_file(m) for m in R.MODELS]), {}
+    plan = S7P.plan_of(listed["cells"], C.load("data/reasoning_comparison/requests/schedule.json"))
+    problems, rows_by_model = C.row_file_problems("data/reasoning_comparison/outputs", [C.row_file(m) for m in R.MODELS]), {}
     if set(R.MODELS) != set(routes):
         problems.append("the models of routes.json are not the models of the reading rules")
     for m in R.MODELS:
-        rows_by_model[m] = S7P.model_rows("study8", m, plan, problems)
+        rows_by_model[m] = S7P.model_rows("data/reasoning_comparison", m, plan, problems)
         print(f"      {m}: read ({clock()} s)", flush=True)
     lost = C.exact_sum(r["record"] != "response_received" for rows in rows_by_model.values() for r in rows)
     report("study8 units", not problems, f"{C.exact_sum(len(x) for x in rows_by_model.values()):,} outputs of {len(R.MODELS)} models, each "
@@ -143,7 +143,7 @@ def run(report, names, clock, results=None):
         report("study8 tables", False, "not regenerated, because the readings were not computed")
         return
     if "study7_rows" not in results:
-        report("study8 readings", False, "not computed, because the records of study7/ were not read")
+        report("study8 readings", False, "not computed, because the records of data/size_comparison/ were not read")
         report("study8 tables", False, "not regenerated, because the readings were not computed")
         return
 
@@ -171,10 +171,10 @@ def run(report, names, clock, results=None):
         labels[m] = models[m]["reading"]["reading"]
     mine = C.plain({"models": models, "readings": labels, "statement": R.statement({m: labels[m] for m in R.LADDER}),
                     "deepseek": labels[R.DEEPSEEK], "meaning": R.MEANING})
-    expected = C.load("study8/expected/readings.json")
+    expected = C.load("data/reasoning_comparison/expected/readings.json")
     diff = problems + C.differences(mine, expected)
     report("study8 readings", not diff, f"{C.leaves(expected):,} numbers and labels of the readings compared exactly", diff)
     results["study8"] = mine
-    ok, n, problems = C.compare_bodies("study8", lambda maker: getattr(T, maker)({"study8": mine}), MAKERS)
+    ok, n, problems = C.compare_bodies("data/reasoning_comparison", lambda maker: getattr(T, maker)({"study8": mine}), MAKERS)
     report("study8 tables", ok, f"{n} table bodies of the paper (the .tex files of expected/, one for each table maker of the folder) "
                                 "regenerated from the recomputed readings, equal from the second line on", problems)

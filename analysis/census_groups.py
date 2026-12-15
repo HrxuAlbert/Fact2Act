@@ -1,4 +1,4 @@
-"""The groups of the census's lines and their counts (census/expected/line_groups.json), from the census file's labels
+"""The groups of the census's lines and their counts (data/quotation_census/expected/line_groups.json), from the census file's labels
 and the tallies. route_groups() calls tables() and load_route() of the census's reading script through the name
 mine, which is not imported here; analysis/census_reproduce.py sets it to the released calls.
 

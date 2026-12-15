@@ -1,6 +1,6 @@
 """Table maker of six table bodies of the paper (model size within a family, clarification requests, the parts
 of a doubt, the pooled counts on real lines, the reasoning setting), from the readings and, for the counts on
-real lines, the rows of part 2 of study7/. real_line_counts() imports the Study 7 reading script by name and
+real lines, the rows of part 2 of data/size_comparison/. real_line_counts() imports the Study 7 reading script by name and
 reads D and PACKAGE7, which are not copied; analysis/study7_reproduce.py answers it from the released rows.
 
 Verbatim copy (whole source lines) of these names, except the calls of sum (below), copied by the release builder from a file with SHA-256
